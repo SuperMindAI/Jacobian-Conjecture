@@ -1,5 +1,7 @@
 # Jacobian Conjecture: four manuscripts
 
+**Website:** https://supermindai.github.io/Jacobian-Conjecture/
+
 This repository contains four self-contained research manuscripts by
 **SuperMind** on the two-dimensional Jacobian conjecture.  The manuscript date
 is August 3, 2026.  Each paper includes its own LaTeX source, bibliography, and
