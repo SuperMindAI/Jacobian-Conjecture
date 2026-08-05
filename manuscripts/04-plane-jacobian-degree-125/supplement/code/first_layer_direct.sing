@@ -1,0 +1,131 @@
+// Exact characteristic-zero certificate for the exhaustive first layer.
+//
+// This file intentionally uses liftstd rather than modular reconstruction.
+// In each chart it checks the transformation identity G=I*T coefficient by
+// coefficient.  Thus every displayed standard-basis generator is accompanied
+// by a direct expression in the original rational generators.
+
+//////////////////////////////////////////////////////////////////////////////
+// Chart a0=b0=a1=1, a7 != 0.
+//////////////////////////////////////////////////////////////////////////////
+
+ring normalized = 0,(h,a2,a3,a4,a5,a6,a7),dp;
+option(redSB);
+option(redTail);
+
+list aa = 1,1,a2,a3,a4,a5,a6,a7;
+list bb = 1;
+int n,i,j,lower,upper;
+poly known,tail;
+
+for (n=1; n<=10; n=n+1)
+{
+  known=0;
+  upper=n;
+  if (upper>7) { upper=7; }
+  for (i=1; i<=upper; i=i+1)
+  {
+    known=known+(1+2*n-5*i)*aa[i+1]*bb[n-i+1];
+  }
+  bb[n+1]=-known/(1+2*n);
+}
+
+ideal I;
+for (n=11; n<=16; n=n+1)
+{
+  tail=0;
+  lower=n-10;
+  if (lower<1) { lower=1; }
+  for (i=lower; i<=7; i=i+1)
+  {
+    j=n-i;
+    tail=tail+(1+2*n-5*i)*aa[i+1]*bb[j+1];
+  }
+  I[n-10]=tail;
+}
+I=I,h*a7-1;
+
+matrix T;
+ideal G=liftstd(I,T);
+matrix defect=matrix(G)-matrix(I)*T;
+for (j=1; j<=ncols(defect); j=j+1)
+{
+  if (defect[1,j]!=0)
+  {
+    print("FAIL: the direct standard-basis transformation identity failed");
+    exit(1);
+  }
+}
+if (vdim(G)!=5)
+{
+  print("FAIL: the normalized inverse chart does not have quotient dimension five");
+  exit(1);
+}
+for (i=1; i<=size(I); i=i+1)
+{
+    if (reduce(I[i],G)!=0)
+    {
+      print("FAIL: an original generator does not reduce by the direct standard basis");
+      exit(1);
+  }
+}
+print("PASS a1=1,a7!=0: direct QQ standard basis with quotient dimension 5");
+print("standard_basis_size="+string(size(G)));
+
+//////////////////////////////////////////////////////////////////////////////
+// Chart a0=b0=1, a1=0, normalized by a7=1.
+//////////////////////////////////////////////////////////////////////////////
+
+ring zero_a1 = 0,(a2,a3,a4,a5,a6),dp;
+option(redSB);
+option(redTail);
+
+list aa = 1,0,a2,a3,a4,a5,a6,1;
+list bb = 1;
+int n,i,j,lower,upper;
+poly known,tail;
+
+for (n=1; n<=10; n=n+1)
+{
+  known=0;
+  upper=n;
+  if (upper>7) { upper=7; }
+  for (i=1; i<=upper; i=i+1)
+  {
+    known=known+(1+2*n-5*i)*aa[i+1]*bb[n-i+1];
+  }
+  bb[n+1]=-known/(1+2*n);
+}
+
+ideal I0;
+for (n=11; n<=16; n=n+1)
+{
+  tail=0;
+  lower=n-10;
+  if (lower<1) { lower=1; }
+  for (i=lower; i<=7; i=i+1)
+  {
+    j=n-i;
+    tail=tail+(1+2*n-5*i)*aa[i+1]*bb[j+1];
+  }
+  I0[n-10]=tail;
+}
+
+matrix T0;
+ideal G0=liftstd(I0,T0);
+matrix defect0=matrix(G0)-matrix(I0)*T0;
+for (j=1; j<=ncols(defect0); j=j+1)
+{
+  if (defect0[1,j]!=0)
+  {
+    print("FAIL: the empty-chart transformation identity failed");
+    exit(1);
+  }
+}
+if ((size(G0)!=1) || (leadmonom(G0[1])!=1))
+{
+  print("FAIL: the a1=0,a7=1 chart did not reduce to the unit ideal");
+  exit(1);
+}
+print("PASS a1=0,a7=1: direct QQ lift identity for the unit ideal");
+quit;

@@ -1,0 +1,129 @@
+\section{The one-place branch budget}
+\label{sec:optimization}
+
+\begin{proof}[Proof of Theorem~\ref{thm:intro-branch-budget}]
+Assume for contradiction that
+\begin{equation}
+ N\geq2R+3.                                               \label{eq:contradiction-range}
+\end{equation}
+Since \(R\geq1\), we have \(N\geq5\), which lies in the range of
+Proposition~\ref{prop:published-inputs}.  Put
+\[
+ f_i=2m_i-r_i-2,\qquad u_i=e_i-f_i\geq0,
+\]
+and
+\[
+ S=\sum_i m_i,\qquad
+ Q=\sum_i m_i(m_i-1),\qquad
+ U=\sum_i u_i+\nu.
+\]
+If \(c\) is the number of unibranch singularities, then every
+multibranch point contributes at least one to \(R\), so
+\(c\geq N-R\).  Substitution of the floor
+\eqref{eq:extcodim-floor} into \eqref{eq:BMY-budget} gives, at the
+original feasible singularity data,
+\begin{equation}
+ U\leq p+q-2S+\frac{5N+5R-4}{2},
+ \qquad
+ \mathcal E=Q+\sum_i m_iu_i+d_0\nu.                     \label{eq:feasible-compression}
+\end{equation}
+The differential budget gives a second useful bound.  Every unibranch
+singularity contributes at least one to \(m_i-r_i\); hence
+\begin{equation}
+ p\geq N-R+1.                                            \label{eq:p-floor}
+\end{equation}
+
+Let \(M=\max_i m_i\).  We divide according to whether a finite
+multiplicity or the infinity coefficient dominates \(\mathcal E\).
+
+\subsection*{Case 1: finite multiplicity dominates}
+
+All coefficients of the nonnegative variables \(u_i,\nu\) in
+\(\mathcal E\) are at most \(M\), so
+\(\mathcal E\leq Q+MU\).  Choose an index with multiplicity \(M\) and
+write every other multiplicity as \(m_j=2+a_j\).  Direct expansion of
+\eqref{eq:feasible-compression} gives
+\begin{equation}
+ \mathcal E\leq
+ 2N-2+M\left(p+q-M+\frac{5R-3N+2}{2}\right).             \label{eq:finite-dominant-upper}
+\end{equation}
+The difference between the right side and \(Q+MU\) is
+\[
+ \sum_{j\neq0}a_j(2M-a_j-3)\geq0;
+\]
+thus no singularity has been replaced by a hypothetical ordinary germ.
+
+If the dominant point has \(r_0\) branches, then
+\[
+ \sum_i(m_i-r_i)
+ \geq(M-r_0)+\sum_{i\neq0}(2-r_i)
+ =M+N-R-2.
+\]
+Consequently
+\begin{equation}
+ M\leq P:=p-N+R+1.                                      \label{eq:M-upper}
+\end{equation}
+The quadratic right side of \eqref{eq:finite-dominant-upper} is increasing
+for \(M\leq P\), since its derivative at \(P\) is
+\(q-p+(N+R-2)/2>0\).  Also \(d_0\leq P\).  Replacing \(M,d_0\) by
+their worst allowed values, then lowering \(q\) to \(p+1\) and \(p\) to
+\(N-R+1\), is legitimate: the respective coefficients in the lower
+bound for \(\mathcal D-\mathcal E\) are
+\(N-R-2>0\) and \((3N-5R-8)/2>0\).  The resulting expansion is
+\begin{equation}
+ \mathcal D-\mathcal E\geq
+ N^2-2NR-2N+R^2-2R-3.                                  \label{eq:finite-margin}
+\end{equation}
+At \(N=2R+3\) the right side is \(R^2\), and it increases with \(N\)
+thereafter.  This contradicts \eqref{eq:DE-ineq}.
+
+\subsection*{Case 2: the place at infinity dominates}
+
+Write all multiplicities as \(m_i=2+a_i\).  Since \(m_i<d_0\),
+\(a_i\leq d_0-3\).  The same feasible-point calculation gives
+\begin{equation}
+ \mathcal E\leq
+ 2N+d_0\left(p+q+\frac{5R-3N-4}{2}\right),              \label{eq:infinity-dominant-upper}
+\end{equation}
+where the discarded nonnegative amount is
+\(\sum_i a_i(2d_0-a_i-3)\).
+
+Here
+\begin{equation}
+ 3\leq d_0\leq p/2,\qquad q\geq p+d_0.                 \label{eq:d0-range}
+\end{equation}
+Indeed, \(d_0\mid p\), while \(p\nmid q\) implies \(d_0<p\), and
+\(d_0\mid(q-p)\).  The coefficient of \(q\) in the lower bound for
+\(\mathcal D-\mathcal E\) is \(p-1-d_0>0\), so set
+\(q=p+d_0\).  The resulting expression is a concave quadratic in
+\(d_0\); it suffices to evaluate the endpoints of the interval in
+\eqref{eq:d0-range}.  They are
+\begin{align}
+ L_3&=\frac{5N-15R+2p^2-10p-14}{2},                     \label{eq:L3}\\
+ L_{p/2}&=\frac{3Np-8N-5Rp+p^2-8p+8}{4}.               \label{eq:Lhalf}
+\end{align}
+Both increase with \(p\) in the range under consideration.  At the lower
+bound \(p=N-R+1\), their numerators become
+\begin{align*}
+ A&=2N^2-4NR-N+2R^2-9R-22,\\
+ B&=4N^2-10NR-11N+6R^2+R+1.
+\end{align*}
+They increase with \(N\geq2R+3\), and at equality are respectively
+\(2R^2+R-7\) and \(2R^2-3R+4\), positive for \(R\geq2\).
+
+The only formal exception is \((R,N,p)=(1,5,5)\), but then no integer
+\(d_0\) satisfies \eqref{eq:d0-range} and divides \(p\).  Thus
+\(p\geq6\) in this branch; at \((R,N,p)=(1,5,6)\) both endpoint bounds
+equal \(4\).  Again \(\mathcal D-\mathcal E>0\), contrary to
+\eqref{eq:DE-ineq}.  Both cases are impossible, proving
+\(N\leq2R+2\).
+\end{proof}
+
+\begin{remark}
+The two estimates \eqref{eq:finite-dominant-upper} and
+\eqref{eq:infinity-dominant-upper} are inequalities evaluated at the
+curve's original feasible data.  The argument moves no branch number and
+does not postulate the existence of a new curve with modified
+singularities.  This is the point at which the proof differs from the
+unsafe boundary exchange in \cite{Borodzik2009}.
+\end{remark}

@@ -1,0 +1,121 @@
+\section{An all-degree obstruction on the ends}
+\label{sec:end-orbits}
+
+Let \(\Gamma\) act on \(\Omega\), with permutations \(A,B,S,T\) satisfying
+\eqref{eq:PL-relations}.  Put
+\[
+ C=[A,B]=ABA^{-1}B^{-1}.
+\]
+The cycles of \(C\) are the points over infinity in the compactification
+of the generic vertical cover.
+
+\begin{lemma}[Fixed-support bound]
+\label{lem:fixed-support}
+Let \(\sigma,\tau\) generate a transitive permutation group on \(r>1\)
+letters.  Suppose both have a fixed letter, and let \(p_\sigma,p_\tau\)
+be their numbers of fixed letters.  Then
+\[
+ p_\sigma+p_\tau\leq r-1.
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(c_\sigma,c_\tau\) be the numbers of cycles.  Choose a spanning tree
+inside every cycle of each permutation.  The union is connected because
+the two permutations generate a transitive group, hence
+\[
+ (r-c_\sigma)+(r-c_\tau)\geq r-1.
+\]
+Neither permutation is the identity: otherwise the other would be an
+\(r\)-cycle and could not have a fixed letter.  Thus each has a nontrivial
+cycle and \(c_\sigma\geq p_\sigma+1\),
+\(c_\tau\geq p_\tau+1\).  Substitution proves the claim.
+\end{proof}
+
+\begin{theorem}[At least two end orbits]
+\label{thm:end-orbits}
+Suppose \(d=|\Omega|>1\), \(\langle A,B\rangle\) is transitive, and
+there are nonempty sets
+\[
+ A_0^{\rm act}\subseteq\Fix(S),\qquad
+ A_1^{\rm act}\subseteq\Fix(T)
+\]
+whose cardinalities satisfy
+\begin{equation}
+ |A_0^{\rm act}|+|A_1^{\rm act}|+1-d\geq0.              \label{eq:end-euler}
+\end{equation}
+Then the action of \(\langle S,T\rangle\) on the cycles of \(C=[A,B]\)
+has at least two orbits.
+\end{theorem}
+
+\begin{proof}
+The two automorphisms in \eqref{eq:PL-relations} preserve the commutator
+word exactly:
+\[
+ [A,BA]=[A,B],\qquad [AB^{-1},B]=[A,B].
+\]
+Hence \(S\) and \(T\) commute with \(C\), permute its cycles, and preserve
+their lengths.  If a permutation commuting with \(C\) preserves one
+\(C\)-cycle setwise, its restriction is a rotation.  A rotation with a
+fixed sheet is the identity.  Thus \(\Fix(S)\) and \(\Fix(T)\) are unions
+of pointwise-fixed \(C\)-cycles.
+
+Assume, toward a contradiction, that \(\langle S,T\rangle\) is transitive
+on the \(C\)-cycles.  All cycles then have one length \(\ell\).  Let
+\(r=d/\ell\) be their number and let \(p_s,p_t\geq1\) be the numbers of
+pointwise-fixed cycles for \(S,T\).  If \(r=1\), commuting with the single
+transitive cycle and fixing a sheet makes \(S=T=1\).  The relations then
+give \(A=B=1\), contrary to vertical transitivity.
+
+Thus \(r>1\), and Lemma~\ref{lem:fixed-support} applied to the induced end
+permutations gives \(p_s+p_t\leq r-1\).  Equation
+\eqref{eq:end-euler} yields
+\begin{equation}
+ d-1
+ \leq |A_0^{\rm act}|+|A_1^{\rm act}|
+ \leq \ell(p_s+p_t)
+ \leq \ell(r-1)=d-\ell.                                 \label{eq:end-chain}
+\end{equation}
+Therefore \(\ell=1\), with equality throughout.  In particular
+\begin{equation}
+ C=1,\qquad
+ |\Fix S|+|\Fix T|=d-1.                                 \label{eq:unit-end-equality}
+\end{equation}
+
+The transitive abelian group \(Q=\langle A,B\rangle\) is regular.  Write
+\(Q=\Z^2/L\).  Conjugation by \(S,T\) induces the elementary shears
+\[
+ U(x,y)=(x+y,y),\qquad V(x,y)=(x,y-x),
+\]
+so \(L\) is invariant under both and their inverses.  We claim
+\(L=n\Z^2\).  Indeed, from \((x,y)\in L\) one obtains
+\((y,0),(0,-x)\in L\).  The two coordinate ideals
+\[
+ I=\{m:(m,0)\in L\},\qquad J=\{m:(0,m)\in L\}
+\]
+are equal by the same shear differences, say to \(n\Z\), and the preceding
+coordinate extraction gives both inclusions \(L=n\Z^2\).
+
+It follows that \(Q\simeq(\Z/n)^2\) and \(d=n^2\).  Since \(d>1\),
+\(n\geq2\).  After choosing an origin in the regular \(Q\)-torsor, \(S,T\)
+are affine maps with linear parts \(U,V\).  An affine shear with a fixed
+point has a fixed set that is a coset of the kernel of its linear part
+minus the identity, hence has exactly \(n\) points.  Equation
+\eqref{eq:unit-end-equality} would require
+\[
+ 2n=n^2-1,
+\]
+which has no integral solution.  This contradiction proves the theorem.
+\end{proof}
+
+\begin{remark}[Why the theorem does not fill the source]
+The reduced permutation module on the set of end orbits has positive
+coinvariant rank by Theorem~\ref{thm:end-orbits}.  The map from this
+boundary module to the Pencil--Fox module of the punctured source need not
+be injective after coinvariants: coinvariants are not left exact.  An exact
+degree-twelve abstract action has four end orbits but a three-dimensional
+boundary coinvariant whose image in the vertical Fox quotient has dimension
+one.  Its proposed actual marking also fails peripheral invariance.  Thus
+the end-orbit theorem is uniform and geometric, but it is not an all-degree
+source-filling theorem.
+\end{remark}

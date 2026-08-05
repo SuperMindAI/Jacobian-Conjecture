@@ -1,0 +1,83 @@
+\section{Nonproper components, pages, and Suzuki's formula}
+\label{sec:preliminaries}
+
+All varieties are complex.  The \emph{generic degree} of \(F\) is
+\[
+ d=[\C(x,y):\C(P,Q)].
+\]
+Since \(F\) is étale, it is quasi-finite.  Let \(\overline X\to\A^2\)
+be the normalization of the target in \(\C(x,y)\).  Zariski's Main
+Theorem factors \(F\) as an open immersion
+\(\A^2\hookrightarrow\overline X\) followed by a finite morphism.
+The complement of the open immersion is the deleted boundary.  This
+finite normalization is used only to define the generic page data; it is
+never identified with the affine source.
+
+Let \(T_i\) be an irreducible component of \(\cS_F\).  The height-one
+primes of \(\overline X\) above \(T_i\) split into two classes.  An
+\emph{actual page} has generic point in the affine source; since \(F\) is
+étale, its ramification index is one.  A \emph{deleted page} lies in
+\(\overline X\setminus\A^2\) and may have arbitrary ramification index.
+If \(f_{ij}\) are the residue degrees of the actual pages, their total
+generic affine degree is
+\[
+ a_i=\sum_{j\ {\rm actual}}f_{ij}.
+\]
+A deleted page of ramification index one is fixed by inertia but does not
+contribute to \(a_i\).  Thus actual affine pages cannot be recovered from
+fixed-letter counts alone.
+
+We shall use three established facts about \(\cS_F\).  Each component has
+a polynomial parametrization, its normalization is \(\A^1\), and the
+projective closure of the whole set has one common point at infinity
+\cite{Chau2003Nonproper,Chau2003Remarks}.  Moreover, no component is a
+smooth affine line \cite{Chau2003Remarks}.  The first assertion also
+follows from Jelonek's description of nonproper values combined with the
+Keller condition \cite{Jelonek1993}.
+
+We recall the portion of Suzuki's formula that will be used
+\cite[\S2, Theorem~1; \S3, Theorem~2]{Suzuki1974}.  Let
+\(H:\A^2\to\A^1\) be primitive.  If a generic
+fibre has smooth compactification of genus \(g\) and \(n_\infty\) points
+at infinity, put
+\[
+ B=2g+n_\infty-1.
+\]
+For every value \(c\), Suzuki associates a nonnegative contribution
+\(\Delta_c\), and
+\begin{equation}
+ \sum_c\Delta_c=B.                                      \label{eq:suzuki-global}
+\end{equation}
+If \(H^{-1}(c)\) is irreducible, reduced, of order one, and has
+normalization \(\A^1\), write
+\[
+ R_c=\sum_{z\in\Sing H^{-1}(c)}(r_z-1).
+\]
+Normalization gluing gives \(\chi_c(H^{-1}(c))=1-R_c\), and Suzuki's
+local formula becomes
+\begin{equation}
+ B-R_c=M_c^{\rm aff}+M_c^\infty,                         \label{eq:suzuki-local}
+\end{equation}
+where
+\[
+ M_c^{\rm aff}=\sum_{z\in\Sing H^{-1}(c)}\mu_z,
+ \qquad M_c^\infty\geq0.
+\]
+Indeed, Suzuki's finite index is the first Betti number of the local
+Milnor fibre and hence is \(\mu_z\); his index at infinity is the first
+Betti number of the corresponding tail of a nearby fibre.  The extra
+component-order correction in the general formula vanishes here because
+the fibre is irreducible and of order one.
+For a reduced plane-curve germ with \(r\) branches,
+\begin{equation}
+ \mu=2\delta-r+1\geq r-1.                               \label{eq:milnor-branch}
+\end{equation}
+We will use both the nonnegativity in
+\eqref{eq:suzuki-global} and the termwise equality conditions in
+\eqref{eq:suzuki-local}.
+
+Finally, a polynomial \(G:\A^2\to\A^1\) is called \emph{primitive} if
+its generic fibre is connected, equivalently if \(\C(G)\) is relatively
+algebraically closed in \(\C(x,y)\).  Suzuki's primitive decomposition
+writes \(G=\varphi(g)\) with \(g\) primitive and
+\(\varphi\in\C[z]\).

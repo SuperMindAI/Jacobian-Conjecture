@@ -1,0 +1,8 @@
+python=3.13.12
+sympy=1.14.0
+PASS quintic: displayed mod-5 and mod-23 irreducibility certificate
+PASS first layer Hurwitz count: exact weighted orbit count = 5
+PASS first layer: 18 exact coefficients and nonzero endpoints
+PASS Case II: ranks 16,17,11; seven conditions; quartic Bezout identity
+PASS Case I input: square, two charts, and common-quadratic structural division
+case_i_program_sha256=6722623b82dd61bad90e53c55881a353727a51d3d1c6263d59c78fc2bd82ebae

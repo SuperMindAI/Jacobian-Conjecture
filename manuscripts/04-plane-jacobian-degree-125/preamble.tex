@@ -1,0 +1,45 @@
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathtools,mathrsfs}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{microtype}
+
+\raggedbottom
+
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{convention}[theorem]{Convention}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\A}{\mathbb A}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\K}{\Bbbk}
+\newcommand{\N}{\mathcal N}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\LM}{\operatorname{LM}}
+\newcommand{\Span}{\operatorname{span}}
+\DeclareMathOperator{\charac}{char}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\vdim}{vdim}
+
+\setlist[enumerate]{label=\textup{(\roman*)},leftmargin=*}
+\setlist[itemize]{leftmargin=*}
+
+\pdfstringdefDisableCommands{\def\unskip{}}
+
+\copyrightnote{}
+\fancypagestyle{firstpage}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+\AtBeginDocument{\pagestyle{empty}\gdef\addresses{}}

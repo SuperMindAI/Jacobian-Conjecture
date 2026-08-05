@@ -1,0 +1,20 @@
+.DS_Store
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.rpi
+*.synctex.gz
+*.toc
+
+# Finished article PDFs live only in publication/.
+/manuscripts/**/main.pdf

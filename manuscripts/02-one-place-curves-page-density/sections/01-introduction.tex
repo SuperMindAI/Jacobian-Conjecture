@@ -1,0 +1,82 @@
+\section{Introduction}
+
+Rational curves with one place at infinity occupy a recurring boundary
+between the topology of polynomial maps and the local geometry of plane
+singularities.  For the plane Jacobian problem, every irreducible component
+of the nonproper value set of a hypothetical counterexample has
+normalization \(\A^1\) \cite{Chau2003Nonproper,Chau2003Remarks}.  This
+makes a global bound on its finite singularities directly relevant, but
+only if the bound retains arbitrary local branch inventories.
+
+Let \(\overline C\subset\Pj^2\) be irreducible and rational, with exactly
+one point and one branch at infinity.  For its affine singular points put
+\[
+ N=\#\Sing(C),\qquad
+ R=\sum_{z\in\Sing(C)}(r_z-1),
+\]
+where \(r_z\) is the number of analytic branches.  Our curve theorem is
+as follows.
+
+\begin{theorem}[One-place branch budget]
+\label{thm:intro-branch-budget}
+If \(R\geq1\), then
+\begin{equation}
+ N\leq2R+2.                                               \label{eq:intro-branch-budget}
+\end{equation}
+\end{theorem}
+
+For \(R=1\), the branch inventory necessarily consists of one two-branch
+singularity and otherwise unibranch singularities, and the theorem gives
+\(N\leq4\).  The local singularities are not assumed ordinary, and their
+multiplicities, tangencies, and branch singularities are retained.
+
+Borodzik's preprint \cite{Borodzik2009} states a stronger numerical bound
+but its printed general extremization contains an acknowledged gap and a
+boundary exchange that does not preserve the singularity inventory.  We do
+not use that extremization.  Instead, Section~\ref{sec:local-codimension}
+derives a many-branch local inequality from the published
+Borodzik--Zoladek estimates \cite{BZ2007,BZ2008}; Section
+\ref{sec:optimization} optimizes directly on the original feasible point
+provided by the curve.  The global inputs are the published
+differential-divisor, logarithmic Kodaira dimension, and logarithmic-BMY
+inequalities \cite{BZ2007,BZ2008,Wakabayashi1978,Fujita1982,KNS1989}.
+
+The second theorem concerns a plane Keller map
+\[
+ F=(P,Q):\A^2\longrightarrow\A^2,
+ \qquad J(P,Q)\in\C^\times.
+\]
+Assume that its whole reduced nonproper value set is one irreducible curve
+\(C\), with normalization \(\A^1\).  Let \(d\) be the generic degree of
+\(F\), and let \(a\) be the total generic actual affine degree over \(C\),
+counting residue-degree sheets separately.
+
+\begin{theorem}[Actual-page density]
+\label{thm:intro-page-density}
+If \(F\) is not invertible, then \(R=b_1(C)\geq1\) and
+\begin{equation}
+ (d-3a)R\leq a+1,\qquad
+ d\leq3a+\left\lfloor\frac{a+1}{R}\right\rfloor.        \label{eq:intro-page-density}
+\end{equation}
+In particular, \(a=1\) forces \(d\leq5\); hence the published
+topological-degree-at-most-five theorem \cite{Zoladek2008} excludes a
+noninvertible map in the one-component, unique-actual-page sector.
+\end{theorem}
+
+The bridge from curves to pages has two parts.  Euler characteristic gives
+the exact total sheet loss
+\[
+ \Lambda=(d-a)R+a-1.
+\]
+A smooth point of the whole nonproper support cannot lose an actual
+geometric page: after a tame Kummer base change, its trivial local factor
+would otherwise intersect the affine source in a punctured spectrum of a
+two-dimensional normal local scheme, which is not affine.  Thus
+\(\Lambda\leq aN\), and Theorem~\ref{thm:intro-branch-budget} gives
+\eqref{eq:intro-page-density}.
+
+This is not a reduction of the general Jacobian conjecture.  With several
+nonproper components the exact Euler formula contains signed open-stratum
+terms; component intersections and actual-page overlaps cannot be removed.
+Section~\ref{sec:multicomponent} records that identity to make the boundary
+of the theorem explicit.

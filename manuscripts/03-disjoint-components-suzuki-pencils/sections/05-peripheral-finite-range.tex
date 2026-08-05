@@ -1,0 +1,135 @@
+\section{Peripheral actual pages and the finite-range obstruction}
+\label{sec:finite-range}
+
+Let \(C\) be a nodal component of the nonproper set, and let
+\(C^\circ\subset C^{\rm sm}\) be a connected open subset contained in the
+smooth locus of the \emph{whole} reduced nonproper support.  For the
+affine-disjoint pair considered below one may take \(C^\circ=C^{\rm sm}\).
+Fix a smooth normal transversal and identify the generic sheets of the
+proper-locus cover with a set \(\Omega\).  The inertia-fixed letters include
+the actual affine pages, but may also include deleted pages of ramification
+index one.
+
+\begin{lemma}[Peripheral actual-page lemma]
+\label{lem:peripheral-pages}
+Suppose \(C^\circ\) is as in the preceding paragraph.  The actual affine
+pages over \(C^\circ\) form a finite étale cover of \(C^\circ\).
+Consequently their fibre is invariant under every peripheral longitude in
+\(\pi_1(C^\circ)\).
+\end{lemma}
+
+\begin{proof}
+The base change \(F^{-1}(C^\circ)\to C^\circ\) is quasi-finite and étale.
+Zariski's Main Theorem embeds each component into a curve finite over
+\(C^\circ\).  The number of actual geometric points is constant on the
+smooth locus: locally this is the pagewise extension statement for an
+étale map across a smooth point of the whole nonproper support.  A missing
+point in the finite completion would lower that cardinality over its image;
+ramification would lower the number of distinct geometric points.  Neither
+can occur.  Removing finite-cover components that do not meet the affine
+source leaves a finite étale cover.  Its fibre is a monodromy-invariant
+subset, which is the required longitude invariance.
+\end{proof}
+
+At a node, let \(\mu_+,\mu_-\) be the two commuting local branch
+meridians.  A loop around the missing node along the punctured
+\(+\)-branch has normal push-off \(\mu_-\), up to a framing power of
+\(\mu_+\).  On \(\Fix(\mu_+)\) the latter power is trivial.  Thus the
+peripheral longitude on one branch is the other branch meridian.
+
+Let \(A,B,S,T\in S_\Omega\) be the images of \(a,b,s,t\) in
+\eqref{eq:semidirect-presentation}.  The four exact relations are
+\begin{equation}
+ SAS^{-1}=A,\quad SBS^{-1}=BA,\quad
+ TAT^{-1}=AB^{-1},\quad TBT^{-1}=B.                       \label{eq:PL-relations}
+\end{equation}
+The vertical group \(\langle A,B\rangle\) must be transitive.  In the
+adapted local words \eqref{eq:node-words-zero}--\eqref{eq:node-words-one},
+write
+\[
+ A_0^{\rm act}\subseteq\Fix(S),
+ \qquad A_1^{\rm act}\subseteq\Fix(T).
+\]
+Lemma~\ref{lem:peripheral-pages} gives the missing decomposition-group
+conditions
+\begin{equation}
+ A(A_0^{\rm act})=A_0^{\rm act},\qquad
+ B(A_1^{\rm act})=A_1^{\rm act}.                         \label{eq:peripheral-invariance}
+\end{equation}
+Changing access paths conjugates the inertia, longitude, and marked set
+simultaneously, so \eqref{eq:peripheral-invariance} is marking independent.
+
+The second branch sets are transported as
+\[
+ B^{-1}A_0^{\rm act},\qquad A^{-1}A_1^{\rm act}.
+\]
+Every source point over a node supplies one actual page on both local
+branches.  Hence, with \(a_i=|A_i^{\rm act}|\),
+\begin{equation}
+ n_0\leq|A_0^{\rm act}\cap B^{-1}A_0^{\rm act}|,
+ \qquad
+ n_1\leq|A_1^{\rm act}\cap A^{-1}A_1^{\rm act}|.        \label{eq:ferrand-capacity}
+\end{equation}
+Together, \eqref{eq:node-euler-ledger},
+\eqref{eq:PL-relations}, vertical transitivity,
+\eqref{eq:peripheral-invariance}, and \eqref{eq:ferrand-capacity} are
+lossless necessary conditions for the marked finite packet.
+
+\begin{theorem}[Exhaustive range \(2\leq d\leq9\)]
+\label{thm:finite-range}
+There is no marked permutation packet of degree \(2\leq d\leq9\)
+satisfying all the necessary conditions in the preceding paragraph.
+Consequently the nodal-cubic pair \eqref{eq:cubic-pencil} cannot be the
+whole reduced nonproper set of a plane Keller map in this degree range.
+\end{theorem}
+
+\begin{proof}
+We describe the exhaustive normalization and report all positive
+intermediate rows.  Simultaneous relabelling permits \(A\) to be chosen
+from one representative of each cycle type.  For \(d\leq4\), enumerate
+all \(B,S,T\in S_d\), retain vertical transitivity and the four equations
+\eqref{eq:PL-relations}, and then enumerate every nonempty subset of
+\(\Fix(S)\) and \(\Fix(T)\).  For \(5\leq d\leq9\), enumerate \(B\)
+and recover all possible \(S,T\) as simultaneous intertwiners.  Since
+\(\langle A,B\rangle\) is transitive, an intertwiner is determined by the
+image of one sheet; testing those \(d\) images is exhaustive.
+
+Degrees two and three have no normalized relation tuple admitting both
+nonempty fixed rows.  In degree four, eight fixed-page relation tuples
+remain.  Across them there are \(72\) nonempty raw markings; exactly eight
+are peripheral invariant, and none satisfies the Euler equation together
+with \eqref{eq:ferrand-capacity}.  Degrees five, six, and seven have no
+vertically transitive relation tuple with both required fixed rows.
+
+In degree eight there are sixteen normalized relation tuples of the only
+surviving profile.  They have
+\[
+ (|\Fix S|,|\Fix T|;
+ |\Fix S\cap\Fix A|,|\Fix T\cap\Fix B|)=(4,4;0,0).
+\]
+There are \(3600\) nonempty raw markings, exactly sixteen peripheral
+invariant ones, and no coherent invariant marking.  Indeed, the invariant
+choice in each tuple is the full pair of fixed sets, so
+\(a_0+a_1=d\) and \eqref{eq:node-euler-ledger} requires one node, while
+both capacities in \eqref{eq:ferrand-capacity} vanish.
+
+In degree nine, the exhaustive relation row has fixed capacities
+\((3,3)\).  Thus \(a_0+a_1\leq6<8=d-1\), already contradicting
+\eqref{eq:node-euler-ledger}.  These cases exhaust the stated range.
+\end{proof}
+
+\begin{remark}[Correction of two abstract markings]
+The previously useful degree-four and degree-eight group actions chose,
+respectively,
+\[
+ A=(01)(23),\quad A_0^{\rm act}=\{0\},
+\]
+and
+\[
+ A=(0123)(4567),\quad A_0^{\rm act}=\{0,1,2\}.
+\]
+Neither marked subset is \(A\)-invariant.  Their group relations and later
+Schreier--Smith calculations remain correct abstract computations, but the
+markings are not the decomposition data of a Keller preimage.  They are
+not counterexamples to Theorem~\ref{thm:finite-range}.
+\end{remark}

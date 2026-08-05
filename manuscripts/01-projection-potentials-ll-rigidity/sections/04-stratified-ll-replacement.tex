@@ -1,0 +1,243 @@
+\section{Stratified Lyashko--Looijenga replacement}
+\label{sec:ll-construction}
+
+We isolate the finite-cover statement underlying the zero-potential
+theorem.  All meridians in this section are chosen from one global Cauchy
+section, and all sheet labels are transported in that marking.
+
+\subsection{The replacement theorem}
+
+Let
+\begin{equation}
+ T=\bigcup_{i=1}^sT_i\subset\A^2_{X,Y}
+\end{equation}
+be a reduced curve such that every projection \(T_i\to\A^1_X\) is finite.
+Choose its irreducible equations \(P_i(X,Y)\), monic in \(Y\), and put
+\begin{equation}
+ n_i=\deg_Y P_i.
+\end{equation}
+Let \(U=\A^2\setminus T\) and let \(V\to U\) be a connected finite étale
+cover of degree \(d\).  At a general vertical intersection with \(T_i\),
+let \(g_i\in S_d\) be the meridian image and put
+\begin{equation}
+ \rho_i=\ind(g_i).
+\end{equation}
+
+\begin{theorem}[Stratified LL replacement]\label{thm:ll-replacement}
+Assume
+\begin{equation}
+ \sum_i n_i\rho_i=d-1.
+ \label{eq:minimal-index}
+\end{equation}
+Then there is a polynomial \(Q(X,w)\in\C[X,w]\), monic of \(w\)-degree
+\(d\), such that the finite map
+\begin{equation}
+ \Phi:\A^2_{X,w}\longrightarrow\A^2_{X,Y},
+ \qquad (X,w)\longmapsto(X,Q(X,w))
+\end{equation}
+satisfies
+\begin{align}
+ d^{-d}\Res_w(Q_w,Y-Q)
+ &=\prod_{\rho_i>0}P_i(X,Y)^{\rho_i},
+ \label{eq:weighted-resultant}\\
+ \Phi^{-1}(U)&\simeq V
+ \quad\text{as covers of }U.
+ \label{eq:cover-replacement}
+\end{align}
+\end{theorem}
+
+The exponent in \eqref{eq:weighted-resultant} is a permutation index, not
+the number of reduced points in a vertical fibre.  This is what permits
+higher cycles, several cycles over one value, and collided critical
+values.
+
+\subsection{The weighted critical-value family}
+
+Define
+\begin{equation}
+ D(X,Y)=\prod_{\rho_i>0}P_i(X,Y)^{\rho_i}.
+\end{equation}
+By \eqref{eq:minimal-index}, \(D\) is monic of \(Y\)-degree \(d-1\).
+Its vertical roots with multiplicity define a polynomial map
+\begin{equation}
+ \chi:\A^1_X\longrightarrow\operatorname{Mult}_{d-1}(\C),
+\end{equation}
+where the target is the affine coefficient space of monic polynomials of
+degree \(d-1\).
+
+Fix a regular value \(X_*\).  The standard vertical meridian tuple,
+including identity entries, will be denoted
+\begin{equation}
+ \boldsymbol g=(g_1,\ldots,g_r).
+\end{equation}
+It is transitive, and
+\begin{equation}
+ \sum_{a=1}^r\ind(g_a)=d-1.
+\end{equation}
+Let \(c=g_1\cdots g_r\).  The Riemann existence theorem completes this
+tuple to a connected cover of \(\Pj^1_Y\), with monodromy \(c^{-1}\) at
+infinity.  Riemann--Hurwitz gives
+\begin{equation}
+ 2g-2=-2d+(d-1)+\ind(c).
+\end{equation}
+Since \(\ind(c)\le d-1\), the right side is at most \(-2\); since \(g\)
+is a nonnegative integer, equality is forced.  Hence
+\begin{equation}
+ g=0,\qquad \ind(c)=d-1,
+\end{equation}
+so \(c\) is a \(d\)-cycle.  The completed cover is therefore a map
+\(\Pj^1_w\to\Pj^1_Y\) with a unique point over infinity.  After an affine
+change of \(w\), it is represented by a monic centered polynomial
+\begin{equation}
+ p_*(w)=w^d+a_2w^{d-2}+\cdots+a_d.
+\end{equation}
+Choose the remaining \(d\)-th-root normalization so that its asymptotic
+sheet labels agree with the fixed labels of \(\boldsymbol g\).
+
+Every cycle of length \(e\) in an entry of \(\boldsymbol g\) corresponds
+to a critical point of multiplicity \(e-1\).  Record all these
+multiplicities in a partition
+\begin{equation}
+ \lambda\vdash d-1.
+\end{equation}
+Group precisely the parts belonging to the same target puncture; the sums
+of the blocks form the branch-value partition
+\begin{equation}
+ \mu=\prod_{\rho_i>0}\rho_i^{\,n_i}\vdash d-1.
+\end{equation}
+We retain the particular grouping arrow
+\begin{equation}
+ \lambda\longrightarrow\mu,
+ \label{eq:grouping-arrow}
+\end{equation}
+not merely its endpoint partitions.
+
+Delete from the \(X\)-line the finite set at which vertical points collide
+or a generic inertia profile changes, and denote the complement by
+\(X^\circ\).  Analytic continuation along \(X^\circ\) preserves every
+irreducible component \(T_i\), transports its labeled cycles, and groups
+exactly the cycles lying over the same moving puncture.  Thus
+\eqref{eq:grouping-arrow} is locally constant.  Equal-weight points on
+different components may become indistinguishable after their colors are
+forgotten, but the actual path remains in the subgroup preserving the
+hidden factorwise coloring.  No exchange of internal profiles is thereby
+introduced.
+
+Let \(\operatorname{Polym}^{mt}_{\lambda\to\mu}\) be the corresponding
+space of monic degree-\(d\) polynomials modulo source translation, with
+this fixed critical-point/value grouping, and let
+\(\operatorname{Mult}_\mu(\C)\) be the indicated critical-value stratum.
+The stratified theorem of Dougherty--McCammond gives a covering
+\begin{equation}
+ \LL:
+ \operatorname{Polym}^{mt}_{\lambda\to\mu}
+ \longrightarrow\operatorname{Mult}_\mu(\C)
+ \label{eq:stratified-ll}
+\end{equation}
+\cite[Theorem~7.14 and Theorem~A.7]{DoughertyMcCammond2026}.
+The polynomial \(p_*\) proves that the required stratum is nonempty.
+
+\subsection{Exact fixedness and the sheet marking}
+
+Let
+\begin{equation}
+ R(X,Y)=\prod_iP_i(X,Y)
+ \label{eq:reduced-support-equation}
+\end{equation}
+be the reduced equation of all of \(T\), including the components with
+\(\rho_i=0\).  It is monic in \(Y\).  The affine-monic
+Zariski--van Kampen theorem, using a global Cauchy-bound section, gives
+\begin{equation}
+ \pi_1(U)=
+ \left\langle f_1,\ldots,f_r\ \middle|\
+ f_a=\beta(f_a)\text{ for every geometric braid }\beta
+ \right\rangle
+ \label{eq:affine-zvk}
+\end{equation}
+\cite[Lemma~4.3 and Theorem~4.4]{Bessis2015}.  A loop in \(X^\circ\)
+contracts in the full \(X\)-line, and its lift along the global Cauchy
+section contracts in \(U\).  Applying the cover monodromy to
+\eqref{eq:affine-zvk} gives literal equality
+\begin{equation}
+ \boldsymbol g\cdot\beta=\boldsymbol g,
+ \label{eq:exact-fixedness}
+\end{equation}
+not equality only up to simultaneous conjugacy.
+
+There remains a genuine marking issue: a monic polynomial has canonical
+labels at infinity, whereas \eqref{eq:exact-fixedness} starts with labels
+on the given cover.  It is resolved uniformly.  For a compact loop in
+\(X^\circ\), choose a spanning disk in the full \(X\)-line.  Monicity of
+\eqref{eq:reduced-support-equation} gives one constant point \(Y_0\), sufficiently
+far out on a ray, above all vertical roots over that disk.  The lifted LL
+path is compact in coefficient space; increasing \(|Y_0|\) if necessary,
+the roots of \(p_X(w)=Y_0\) remain in disjoint asymptotic
+\(d\)-th-root sectors throughout the path.  Label the roots by those
+sectors and make the initial labels agree with the cover labels.  The
+constant \(Y_0\)-section trivializes the actual labels over the disk, and
+the disjoint sectors trivialize the polynomial labels.  Hence they return
+literally equal.
+
+\begin{lemma}[Marked polynomial uniqueness]\label{lem:marked-uniqueness}
+Two monic centered degree-\(d\) polynomials with the same critical-value
+multiset and the same monodromy homomorphism in the canonical asymptotic
+marking are equal.
+\end{lemma}
+
+\begin{proof}
+Equality of the labeled monodromy data gives an isomorphism of the
+branched covers by the Riemann existence theorem.  It extends over the
+unique point above infinity and is affine on the source, say
+\(w\mapsto aw+b\).  Centering gives \(b=0\), and monicity gives
+\(a^d=1\).  If \(a\ne1\), the asymptotic sectors are cyclically
+relabelled.  Exact equality in the canonical marking therefore gives
+\(a=1\).  This is also the content of
+\cite[Proposition~11.6]{DoughertyMcCammond2026}.
+\end{proof}
+
+Deleting the identity entries from \(\boldsymbol g\), relation
+\eqref{eq:exact-fixedness}, the marking comparison, and
+Lemma~\ref{lem:marked-uniqueness} show that \(p_*\) has a singleton
+monodromy orbit in the pullback of \eqref{eq:stratified-ll} along
+\(\chi|_{X^\circ}\).  Notice that a root-of-unity change
+\(p(w)\mapsto p(\zeta w)\) would preserve the unmarked cover but rotate
+the canonical labels; exact marking is precisely what removes this
+ambiguity.
+
+\subsection{Algebraic extension across collisions}
+
+Let \(\operatorname{Polym}^{mc}_d\simeq\A^{d-1}\) be the affine space of
+monic centered degree-\(d\) polynomials
+\begin{equation}
+ w^d+b_2w^{d-2}+\cdots+b_d.
+\end{equation}
+The full Lyashko--Looijenga map
+\begin{equation}
+ \LL:\operatorname{Polym}^{mc}_d
+ \longrightarrow\operatorname{Mult}_{d-1}(\C)
+ \label{eq:full-ll}
+\end{equation}
+is polynomial and finite
+\cite[Theorem~7.3 and Definition~7.4]{DoughertyMcCammond2026};
+see also the type-\(A\) construction in \cite{Bessis2015}.  Form the
+algebraic fibre product
+\begin{equation}
+ Z=\A^1_X
+ \mathop{\times}_{\chi,\operatorname{Mult}_{d-1},\LL}
+ \operatorname{Polym}^{mc}_d.
+\end{equation}
+It is finite over \(\A^1_X\).  Over \(X^\circ\), the singleton orbit
+selects a degree-one component.  Take its reduced horizontal closure
+\(C\subset Z\) and normalize.  The induced map
+\begin{equation}
+ C^\nu\longrightarrow\A^1_X
+\end{equation}
+is finite and generically degree one.  Since \(\A^1\) is normal, it is an
+isomorphism.  Projection to coefficient space gives polynomials
+\(b_j(X)\) and hence
+\begin{equation}
+ Q(X,w)=w^d+b_2(X)w^{d-2}+\cdots+b_d(X)\in\C[X,w].
+\end{equation}
+The use of the full finite map in \eqref{eq:full-ll}, rather than
+the possibly nonclosed individual stratum, is what extends the family
+across every caustic and Maxwell collision.

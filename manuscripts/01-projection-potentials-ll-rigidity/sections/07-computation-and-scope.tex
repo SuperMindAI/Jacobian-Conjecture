@@ -1,0 +1,101 @@
+\section{Exact computation, provenance, and scope}
+\label{sec:computation}
+
+\subsection{What is computer-assisted}
+
+The proof uses finite computation only at explicitly bounded interfaces.
+No floating-point arithmetic or random sampling occurs.
+
+\begin{enumerate}
+\item The integer atlases enumerate multisets of atoms \((m_i,k_i)\) with
+      \(\sum_i m_i k_i=b-q\), followed by all nonnegative
+      \(\rho_i\) satisfying
+      \(0<\sum_i\rho_i\le q\).  Assignments are quotiented only under
+      permutations of identical atoms.  Direct substitution verifies
+      \(d=1+\sum_i m_i\rho_i-q>1\).
+\item For Proposition~\ref{prop:quartic-six}, the first 3-cycle is fixed
+      by simultaneous conjugacy.  All ordered pairs of the remaining
+      3-cycles in \(S_6\) are enumerated, transitivity is tested exactly,
+      and each local word in \eqref{eq:quartic-local-words} is applied under
+      the displayed Hurwitz
+      convention.  This gives \(576\) transitive triples and the stated
+      fixed-subset counts.  The complement presentation
+      \eqref{eq:quartic-b4-presentation} is checked independently.
+\item For Proposition~\ref{prop:two-infinity-rows}, all remaining
+      \(e\)-cycles are enumerated after one canonical first cycle.  The
+      spaces have the exact cardinalities shown in
+      \eqref{eq:infinity-search-counts}.  The fixed tuple and
+      generated-orbit histograms are part of the certificate output.
+\item The zero-potential certificate enumerates small-degree transitive
+      arbitrary-inertia tuples of total index \(d-1\), checks the
+      \(d\)-cycle boundary product, and symbolically verifies representative
+      weighted resultants.  It is a regression for the general proof, not
+      a finite proof of Theorem~\ref{thm:ll-replacement}.
+\end{enumerate}
+
+The finite calculations are specified in the preceding sections without
+reference to a particular implementation: the underlying sets are
+explicit conjugacy-normalized tuples of cycles, the Hurwitz action is
+\eqref{eq:hurwitz-convention}, and the two largest Cartesian products have
+the cardinalities displayed in \eqref{eq:infinity-search-counts}.  Thus
+the calculation can be reproduced independently from the mathematical
+description alone.  The general zero-potential theorem does not depend on
+this finite calculation.  A supplementary source archive provides the exact
+integer and permutation routines, a verification entry point, checksums, and
+the expected output.  Its accompanying documentation gives an independent
+reimplementation recipe matching the normalization and exhaustive lists
+above.
+
+\subsection{External inputs}
+
+Four external interfaces are load-bearing.
+
+\begin{enumerate}
+\item The structure and common point at infinity of the nonproper value
+      set, and the exclusion of affine-line components, are used in
+      Sections~\ref{sec:leaf-topology} and \ref{sec:potential}
+      \cite{Jelonek1993,Chau2003Nonproper,Chau2003Remarks}.
+\item The affine-monic Cauchy section and exact Zariski--van Kamp
+      presentation are used to obtain fixedness in one marking
+      \cite[Lemma~4.3 and Theorem~4.4]{Bessis2015}.
+\item The full finite polynomial LL map and the arbitrary-profile
+      critical-point/value stratum covering are used separately:
+      finiteness closes the algebraic section across collisions, while the
+      stratum theorem supplies path lifting
+      \cite[Theorems~7.3, 7.14 and A.7]{DoughertyMcCammond2026}.
+\item The low-degree rows use the theorem that the plane Jacobian
+      conjecture holds in generic topological degree at most five
+      \cite{Zoladek2008}.  The primary text has been checked directly:
+      this is Theorem~6.12 on page~461.  In Section~6 the topological
+      degree is computed as the number of preimages of a general point,
+      so for the dominant Keller map here it is exactly the function-field
+      degree \(d\), not a total polynomial degree.
+\end{enumerate}
+
+Thus the fourth item introduces no hidden extension of scope: throughout
+this paper \emph{generic degree} is the degree of the function-field
+extension, equivalently the number of sheets over a regular value.
+
+\subsection{Truth boundary}
+
+Theorem~\ref{thm:zero-potential-replacement} closes every zero-potential
+packet, with arbitrary generic inertia profile and any number of
+nonproper components.  Theorem~\ref{thm:betti-nine} closes only the finite
+range \(b_1\le8\).  Neither statement provides one of the following
+missing global implications:
+\begin{equation}
+\begin{split}
+ &q_{\mathrm{coord}}(F)>0
+ \Longrightarrow
+ \text{a lossless polynomial-coordinate descent to }q=0,\\
+ &\text{or}\qquad
+ q_{\mathrm{coord}}(F)>0
+ \Longrightarrow
+ \text{a different properness terminal}.
+\end{split}
+\end{equation}
+The potential can absorb arbitrarily large positive inertia-hypergraph
+nullity, and the present low-Betti enumeration does not iterate.  In
+particular, no reduction from an arbitrary Keller map to one component,
+to a minimal transposition tree, or to any bounded degree is asserted.
+The two-dimensional Jacobian conjecture therefore remains open.

@@ -1,0 +1,140 @@
+\section{Introduction}
+
+Let
+\[
+ F=(P,Q):\A^2_{\C}\longrightarrow\A^2_{\C},
+ \qquad J(P,Q)\in\C^\times,
+\]
+and let \(\cS_F\) be its nonproper value set.  If \(F\) is not an
+automorphism, then \(\cS_F\) is a nonempty curve whose irreducible
+components are rational and polynomially parametrized
+\cite{Jelonek1993,Chau2003Nonproper,Chau2003Remarks}.  The present paper
+starts from a geometric configuration that is visible without choosing a
+compactification: two components of \(\cS_F\) do not meet in the affine
+target.
+
+The first conclusion is unexpectedly rigid.  Affine disjointness is not
+merely an incidence condition; it forces the two defining equations to
+differ by an affine change of value.  Suzuki's global and local formulas
+then leave no slack.  Our main target-side theorem is the following.
+
+\begin{theorem}[Common-pencil and saturation theorem]
+\label{thm:intro-common-pencil}
+Let \(C_0,C_1\) be distinct irreducible components of \(\cS_F\), and
+assume \(C_0\cap C_1=\varnothing\) in \(\A^2\).  There are a primitive
+polynomial \(H\in\C[u,v]\) and distinct values \(c_0,c_1\in\C\) such
+that
+\[
+ C_i=H^{-1}(c_i)\qquad(i=0,1)
+\]
+as complete irreducible reduced fibres.  There is an integer \(N\geq1\)
+such that each \(C_i\) has exactly \(N\) affine ordinary nodes and no
+other affine singularity, while a generic \(H\)-fibre has
+\[
+ 2g+n_\infty-1=2N.
+\]
+The two values have zero Suzuki jump at infinity and exhaust the global
+bifurcation budget.  Every other irreducible component of \(\cS_F\) is
+horizontal for \(H\) and meets both \(C_0\) and \(C_1\).  In particular,
+the graph joining affine-disjoint components of \(\cS_F\) is a matching.
+Finally, \(H(P,Q)\) is primitive and has connected generic fibre.
+\end{theorem}
+
+The theorem is sharp on the target.  For every \(N\geq1\), the Chebyshev
+pencil
+\[
+ y^2-T_{2N+1}(x)
+\]
+has two irreducible rational critical fibres with \(N\) nodes each, no
+other critical value, and a generic fibre with first Betti number \(2N\).
+These pencils are not asserted to arise from Keller maps.
+
+The rank-one case is nevertheless sufficiently explicit to retain the
+full finite-cover marking.  Its two fibres are, up to affine equivalence,
+\[
+ H^{-1}(0),\quad H^{-1}(-4/27),
+ \qquad H=y^2-x(x-1)^2.
+\]
+The complement is a once-punctured elliptic fibration over a twice-punctured
+line, with group
+\[
+ \Gamma=\langle a,b,s,t\mid
+ sas^{-1}=a,\ sbs^{-1}=ba,\
+ tat^{-1}=ab^{-1},\ tbt^{-1}=b\rangle.
+\]
+Here \(a,b\) are fibre generators and \(s,t\) lift the two
+Picard--Lefschetz transformations.
+
+A crucial distinction is that an inertia-fixed sheet need not be present
+in the affine source: a deleted page of ramification index one is also
+fixed.  Conversely, actual pages are not arbitrary fixed subsets.  They
+vary as a finite étale cover over the smooth locus of a nonproper
+component, hence are invariant under its full decomposition group.  For
+the above presentation this gives, with \(C=[A,B]\),
+\[
+ A(A_0^{\rm act})=C(A_0^{\rm act})=A_0^{\rm act},\qquad
+ B(A_1^{\rm act})=C(A_1^{\rm act})=A_1^{\rm act},
+\]
+where capitals denote sheet permutations.  Strict-Henselian Hartogs at the
+ordinary nodes identifies common actual labels with affine source points,
+so the earlier specialization capacity is an equality.  These facts give
+the all-degree consequence.
+
+\begin{theorem}[All-degree cubic-pencil obstruction]
+\label{thm:intro-all-degree-cubic}
+Suppose the whole reduced nonproper value set of a degree-\(d>1\) plane
+Keller map is the preceding affine-disjoint nodal-cubic pair.  Then no such
+map exists.
+\end{theorem}
+
+The proof first excludes disjoint actual-page sets.  A common actual page
+kills the Nielsen braid defect, so \(STS=TST\).  Four forced copies of the
+common set compress the Euler equation to a one-node tail or a zero-node
+tail.  A fixed-set injection and the conjugacy of \(S,T\) exclude the
+one-node tail and all four zero-node cases.
+
+For independent calibration, the weaker peripheral and capacity conditions
+already admit an exhaustive finite classification.
+
+\begin{theorem}[Finite-range cubic-pencil obstruction]
+\label{thm:intro-finite-range}
+Suppose the whole reduced nonproper value set of a degree-\(d\) plane
+Keller map is the preceding affine-disjoint nodal-cubic pair.  Then
+\(d\notin\{2,\ldots,9\}\).
+\end{theorem}
+
+This second proof is computer assisted only after a finite,
+simultaneous-conjugacy
+normalization.  The exact counts and the completeness argument are given
+in Section~\ref{sec:finite-range}.  Earlier candidate markings in degrees
+four and eight fail peripheral invariance and therefore do not represent
+Keller decomposition data.
+
+There is also a uniform statement beyond the finite search.  If
+\(C=[A,B]\), its cycles are the ends of the generic vertical cover.
+
+\begin{theorem}[All-degree end-orbit obstruction]
+\label{thm:intro-end-orbits}
+In every degree \(d>1\), a transitive sheet action satisfying the four
+Picard--Lefschetz relations and admitting nonempty actual markings that
+satisfy the Keller Euler equation has at least two
+\(\langle S,T\rangle\)-orbits on the cycles of \(C=[A,B]\).
+\end{theorem}
+
+This last theorem is an independent obstruction at infinity; its boundary
+class need not survive source filling.  Nor do we prove that every
+hypothetical Keller map contains an affine-disjoint pair.  Thus the
+all-degree cubic theorem closes one exact support stratum, not the
+two-dimensional Jacobian conjecture.
+
+\paragraph{Organization.}
+Section~\ref{sec:preliminaries} fixes normalization, page, and Suzuki
+conventions.  Section~\ref{sec:common-pencil} proves
+Theorem~\ref{thm:intro-common-pencil}.  Section~\ref{sec:cubic-pencil}
+classifies the nodal-cubic pair and its complement.  Section
+\ref{sec:finite-range} proves peripheral invariance and retains the
+finite-range classification.  Section~\ref{sec:all-degree-pages} restores
+full decomposition invariance and strict SNC specialization and proves the
+all-degree cubic exclusion.  Section~\ref{sec:end-orbits} proves the
+independent all-degree orbit obstruction.  The final section records
+computation interfaces and the precise open boundary.

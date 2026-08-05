@@ -1,0 +1,410 @@
+\section{All-degree exclusion of the nodal-cubic support}
+\label{sec:all-degree-pages}
+
+We now restore two pieces of geometric information that are deliberately
+not needed by the finite enumeration of Section~\ref{sec:finite-range}:
+the full decomposition group of an actual page and exact specialization at
+an ordinary node.  Together they turn the finite-range obstruction into an
+all-degree theorem.
+
+Retain the notation of Sections~\ref{sec:cubic-pencil} and
+\ref{sec:finite-range}.  Put
+\[
+ X=A_0^{\rm act},\qquad Y=A_1^{\rm act},\qquad C=[A,B],
+\]
+so that \(X\subseteq\Fix(S)\), \(Y\subseteq\Fix(T)\), and
+\(\langle A,B\rangle\) is transitive on the \(d>1\) sheets.
+
+\subsection{Full decomposition invariance and exact nodes}
+
+\begin{lemma}[Full decomposition groups]
+\label{lem:full-decomposition}
+The images of the smooth-component fundamental groups in the vertical
+group are
+\[
+ \operatorname{im}\pi_1(C_0^{\rm sm})=\langle a,c\rangle,
+ \qquad
+ \operatorname{im}\pi_1(C_1^{\rm sm})=\langle b,c\rangle,
+ \qquad c=[a,b].
+\]
+Consequently the actual-page sets satisfy
+\begin{equation}
+ A(X)=C(X)=X,\qquad B(Y)=C(Y)=Y.                         \label{eq:full-decomposition}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+A smooth fibre of \(H\) is a once-punctured torus with fundamental group
+\(F(a,b)\) and boundary word \(c=[a,b]\).  Cutting it along the first
+vanishing cycle \(a\) gives a pair of pants.  In the based marking of
+Proposition~\ref{prop:cubic-group}, two boundary words are
+\[
+ a,\qquad ba^{-1}b^{-1}=a^{-1}c,
+\]
+and the third is \(c^{-1}\).  The image is therefore
+\(\langle a,c\rangle\).  Cutting along \(b\) gives boundary words
+\[
+ b,\qquad ab^{-1}a^{-1}=b^{-1}c^{-1},
+\]
+and image \(\langle b,c\rangle\).  Orientation reversal or a change of
+access path merely inverts or simultaneously conjugates the displayed
+generators.
+
+By Lemma~\ref{lem:peripheral-pages}, the actual pages are unions of
+connected components of the finite étale decomposition cover of each
+smooth component.  Its complete monodromy image, rather than only one node
+longitude, therefore preserves the corresponding fibre.  This gives
+\eqref{eq:full-decomposition}.
+\end{proof}
+
+\begin{lemma}[Strict SNC specialization]
+\label{lem:strict-snc-specialization}
+At the two nodes one has the exact equalities
+\begin{equation}
+ n_0=|X\cap B^{-1}X|,\qquad
+ n_1=|Y\cap A^{-1}Y|.                                  \label{eq:strict-snc-specialization}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Work over the strict Henselization of the regular local target at one of
+the nodes.  Its two support branches are ordinary normal crossings, even
+though they belong to the same global irreducible fibre.  After a tame
+Kummer base change killing the two inertia orders, normalization and purity
+split the finite cover into copies of the strictly Henselian regular local
+scheme.
+
+A label in the intersection on the right of
+\eqref{eq:strict-snc-specialization} is actual at the generic point of both
+branches and on the proper-locus complement.  In the corresponding split
+local copy, its intersection with the base-changed affine source is a
+clopen subscheme of the base-changed affine source, hence is affine.  It contains
+every height-one point: the generic points of the two support branches by
+the common-label hypothesis, and every other height-one point because it
+lies over the proper locus.  Thus, if this open subset omitted the closed
+point, it would be exactly the punctured spectrum of a normal depth-two
+local ring.  Hartogs gives the same ring of global functions as on the
+whole spectrum, so the punctured spectrum cannot be affine.  The closed
+point is therefore present, and it is unique in that copy.  Conversely, an
+affine source point over the node gives an actual label on both punctured
+branches because the source map is étale.  This is a bijection between
+common actual labels and affine source points, proving the two equalities.
+\end{proof}
+
+Combining Lemma~\ref{lem:strict-snc-specialization} with
+\eqref{eq:node-euler-ledger} gives
+\begin{equation}
+ |X\cap B^{-1}X|+|Y\cap A^{-1}Y|
+ =|X|+|Y|+1-d.                                         \label{eq:exact-page-euler}
+\end{equation}
+This is the exact Euler--SNC identity used below.
+
+\subsection{The disjoint-page branch}
+
+\begin{proposition}[Disjoint actual pages are impossible]
+\label{prop:disjoint-pages-impossible}
+Under \eqref{eq:PL-relations}, \eqref{eq:full-decomposition}, and
+\eqref{eq:exact-page-euler}, one has \(X\cap Y\ne\varnothing\).
+\end{proposition}
+
+\begin{proof}
+Suppose \(X\cap Y=\varnothing\).  Equation
+\eqref{eq:exact-page-euler} gives
+\[
+ d-1\leq |X|+|Y|\leq d.
+\]
+If the upper equality holds, \(X\sqcup Y=\Omega\).  Since \(A\)
+preserves \(X\), it also preserves \(Y\); since \(B\) preserves \(Y\),
+it also preserves \(X\).  This contradicts transitivity of
+\(\langle A,B\rangle\).
+
+Hence \(|X|+|Y|=d-1\), and both intersections on the left of
+\eqref{eq:exact-page-euler} are empty.  Write
+\(\Omega=X\sqcup Y\sqcup\{z\}\).  The \(A\)-invariance of \(X\)
+and the equality \(Y\cap A^{-1}Y=\varnothing\) imply
+\(A(Y)\subseteq\{z\}\), so injectivity gives \(|Y|=1\).
+Symmetrically, \(|X|=1\), and \(d=3\).  If
+\(X=\{x\}\) and \(Y=\{y\}\), bijectivity forces
+\[
+ A=(y\ z),\qquad B=(x\ z).
+\]
+But \(B\) is a transposition while \(BA\) is a three-cycle, contradicting
+the Picard--Lefschetz conjugacy \(SBS^{-1}=BA\).
+\end{proof}
+
+\subsection{A common page and the braid relation}
+
+Let \(\alpha,\beta\in\operatorname{Aut}F(a,b)\) be the Nielsen
+automorphisms induced by \(s,t\):
+\[
+ \alpha(a)=a,\quad \alpha(b)=ba,
+ \qquad
+ \beta(a)=ab^{-1},\quad \beta(b)=b.
+\]
+Direct substitution gives
+\[
+ \alpha\beta\alpha(a)=\beta\alpha\beta(a)=b^{-1},
+ \qquad
+ \alpha\beta\alpha(b)=\beta\alpha\beta(b)=bab^{-1}.
+\]
+
+\begin{lemma}[Braid and formal-fixed injection]
+\label{lem:braid-fixed-injection}
+One has
+\begin{equation}
+ STS=TST.                                                \label{eq:sheet-braid}
+\end{equation}
+If \(\mathcal F=\Fix(S)\cap\Fix(T)\), then \(A\) induces an injection
+\begin{equation}
+ A:\mathcal F\longrightarrow
+ \Fix(S)\setminus\Fix(T).                              \label{eq:formal-fixed-injection}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The displayed Nielsen identity says that
+\(D=STS(TST)^{-1}\) centralizes \(A\) and \(B\).  By
+Proposition~\ref{prop:disjoint-pages-impossible}, choose \(p\in X\cap Y\).
+Both \(S\) and \(T\) fix \(p\), so \(D\) fixes \(p\).  A permutation that
+centralizes a transitive group and fixes one point fixes every point; hence
+\(D=1\), proving \eqref{eq:sheet-braid}.
+
+For \(q\in\mathcal F\), the relation \(SAS^{-1}=A\) shows that
+\(Aq\in\Fix(S)\).  If also \(Aq\in\Fix(T)\), then
+\(TA=AB^{-1}T\) gives \(Bq=q\).  Evaluating \(SB=BA S\) at \(q\)
+then gives \(BAq=q\); since \(Bq=q\), it follows that \(Aq=q\).
+Thus \(q\) would be fixed by the transitive vertical group, which is
+impossible for \(d>1\).  Therefore the image avoids
+\(\Fix(T)\), and injectivity follows from bijectivity of \(A\).
+\end{proof}
+
+Put \(\Pi=ST\).  The braid and Picard--Lefschetz relations give
+\begin{equation}
+ \Pi S\Pi^{-1}=T,\qquad
+ \Pi A\Pi^{-1}=B^{-1}.                                 \label{eq:Pi-conjugacies}
+\end{equation}
+
+\subsection{Cardinality compression}
+
+Set
+\[
+ H_*=X\cap Y,\qquad U=X\setminus Y,\qquad
+ V=Y\setminus X,\qquad O=\Omega\setminus(X\cup Y),
+\]
+and write their cardinalities as \(h,u,v,o\), respectively.  By
+Proposition~\ref{prop:disjoint-pages-impossible}, \(h\geq1\).
+
+\begin{lemma}[Four forced copies]
+\label{lem:four-forced-copies}
+The four sets
+\[
+ H_*,\qquad AH_*,\qquad BH_*,\qquad BAH_*
+\]
+lie in the four mutually disjoint regions \(H_*,U,V,O\), respectively.
+In particular \(u,v,o\geq h\), and exactly one of the following occurs:
+\begin{equation}
+\begin{array}{c|c|c}
+ &o&|X\cap B^{-1}X|+|Y\cap A^{-1}Y|\\ \hline
+ \text{one-node tail}&h&1\\
+ \text{zero-node tail}&h+1&0.
+\end{array}                                             \label{eq:tail-dichotomy}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Since \(A(X)=X\), one has \(AH_*\subseteq X\).  If \(p\in H_*\)
+and \(Ap\in Y\), then \(p,Ap\in\Fix(T)\).  The relation
+\(TA=AB^{-1}T\) gives \(Bp=p\).  Evaluating \(SB=BA S\) at \(p\)
+then gives \(BAp=p\), so \(Ap=p\), contradicting vertical
+transitivity.  Thus \(AH_*\subset U\).  If instead \(Bp\in X\),
+then \(p,Bp\in\Fix(S)\), and \(SB=BA S\) gives \(Ap=p\).
+Evaluating \(TA=AB^{-1}T\) at \(p\) now gives \(Bp=p\), the same
+contradiction.  Hence \(BH_*\subset V\).
+
+For \(p\in H_*\), put \(q=Ap\in U\).  Since \(B\) preserves \(Y\),
+one has \(Bq\notin Y\).  If \(Bq\in X\), then \(q,Bq\in\Fix(S)\),
+and \(S(Bq)=BAq\) forces \(Aq=q\), hence \(Ap=p\), again impossible.
+Therefore \(BAH_*\subset O\).  Similarly, if \(q=Bp\in BH_*\)
+and \(Aq\in Y\), then \(q,Aq\in\Fix(T)\), and
+\(T(Aq)=AB^{-1}q=Aq\) forces \(Bq=q\), hence \(Bp=p\), a
+contradiction.  Thus \(ABH_*\subset O\).  The cardinality inequalities
+follow.
+
+Finally,
+\[
+ |X|=h+u,\qquad |Y|=h+v,\qquad d=h+u+v+o,
+\]
+so the right side of \eqref{eq:exact-page-euler} is \(h+1-o\).
+It is nonnegative, while \(o\geq h\), proving
+\eqref{eq:tail-dichotomy}.
+\end{proof}
+
+\subsection{Excluding the two tails}
+
+\begin{proposition}[The one-node tail is empty]
+\label{prop:one-node-tail}
+The first row of \eqref{eq:tail-dichotomy} is impossible.
+\end{proposition}
+
+\begin{proof}
+Suppose \(o=h\).  Then the two injections into \(O\) are surjective:
+\[
+ BAH_*=ABH_*=O.
+\]
+For \(x\in U\setminus AH_*\), invariance of \(Y\) gives
+\(Bx\notin Y\), while bijectivity and \(B(AH_*)=O\) give
+\(Bx\notin O\).  Hence \(Bx\in U\).  Since both \(x\) and \(Bx\)
+are fixed by \(S\), the relation \(SB=BA S\) forces \(Ax=x\).
+No point of \(H_*\cup AH_*\) contributes to
+\(|X\cap B^{-1}X|\), so
+\[
+ |X\cap B^{-1}X|=u-h.
+\]
+The companion count gives
+\(|Y\cap A^{-1}Y|=v-h\).  The exact Euler identity therefore says
+\((u-h)+(v-h)=1\).
+
+First suppose \(u=h+1\), \(v=h\), and write
+\(U=AH_*\sqcup\{r\}\).  The preceding count gives \(Ar=r\).
+Moreover \(Y=H_*\sqcup BH_*\), while
+\(AY=AH_*\sqcup O\).  These are disjoint \(T\)-invariant sets whose
+union has singleton complement \(\{r\}\), so \(Tr=r\).  Since
+\(r\in X\), also \(Sr=r\).  Thus \(\Pi r=r\), and the second identity
+in \eqref{eq:Pi-conjugacies} gives \(Br=r\), contradicting vertical
+transitivity.
+
+If \(u=h\), \(v=h+1\), write \(V=BH_*\sqcup\{r\}\).  Then \(Br=r\).
+The two \(S\)-invariant sets \(X\) and \(BX\) have singleton complement
+\(\{r\}\), so \(Sr=r\); also \(Tr=r\) because \(r\in Y\).
+Equation \eqref{eq:Pi-conjugacies} now gives \(Ar=r\), the same
+contradiction.
+\end{proof}
+
+It remains to exclude the zero-node row.  There
+\begin{equation}
+ o=h+1,\qquad X\cap B^{-1}X=Y\cap A^{-1}Y=\varnothing.  \label{eq:zero-node-data}
+\end{equation}
+The two vanishing intersections imply
+\[
+ B(U)\subseteq O,\qquad A(V)\subseteq O.
+\]
+Together with Lemma~\ref{lem:four-forced-copies}, this gives
+\begin{equation}
+ u=h+\epsilon_0,\qquad v=h+\epsilon_1,
+ \qquad \epsilon_0,\epsilon_1\in\{0,1\}.               \label{eq:zero-node-bits}
+\end{equation}
+On the disjoint sets \(X\) and \(BX\), the action of \(S\) is
+\begin{equation}
+ S|_X=1,\qquad S|_{BX}=B(A|_X)B^{-1};                   \label{eq:S-two-blocks}
+\end{equation}
+similarly,
+\begin{equation}
+ T|_Y=1,\qquad T|_{AY}=A(B^{-1}|_Y)A^{-1}.              \label{eq:T-two-blocks}
+\end{equation}
+No point of \(H_*\cup AH_*\) is fixed by \(A\).  Thus the number
+\(\kappa_A\) of fixed points of \(A|_X\) is zero or one, and a fixed
+point can only be the possible extra point of \(U\setminus AH_*\).
+Define \(\kappa_B\) symmetrically.  By
+\eqref{eq:Pi-conjugacies}, \(S\) and \(T\) have the same cycle type.
+
+\begin{proposition}[The four zero-node cases are empty]
+\label{prop:zero-node-tail}
+None of the four pairs in \eqref{eq:zero-node-bits} is possible.
+\end{proposition}
+
+\begin{proof}
+If \((\epsilon_0,\epsilon_1)=(0,0)\), then
+\[
+ U=AH_*,\qquad V=BH_*,\qquad
+ BU=O\setminus\{s_0\},\qquad AV=O\setminus\{t_0\}.
+\]
+The permutation \(A\) exchanges \(H_*\) and \(U=AH_*\): it maps the
+first set bijectively onto the second, preserves their union \(X\), and
+has no fixed point there.  Similarly, \(B\) exchanges \(H_*\) and
+\(V=BH_*\).
+Equations \eqref{eq:S-two-blocks}--\eqref{eq:T-two-blocks} give
+\[
+ \Fix(S)=X\sqcup\{s_0\},\qquad
+ \Fix(T)=Y\sqcup\{t_0\}.
+\]
+The identities \eqref{eq:Pi-conjugacies} imply
+\(\Pi(U)=V\), while
+\(T(U)=AV\) and \(S^{-1}(V)=BU\).  Hence \(AV=BU\), so
+\(s_0=t_0=:q\).  Therefore
+\[
+ \mathcal F=H_*\sqcup\{q\},\qquad
+ \Fix(S)\setminus\Fix(T)=U.
+\]
+The injection \eqref{eq:formal-fixed-injection} would send \(h+1\)
+points into \(h\) points, a contradiction.
+
+Suppose \((\epsilon_0,\epsilon_1)=(1,0)\), and write
+\(U=AH_*\sqcup\{r\}\), \(V=BH_*\).  Now \(BU=O\), so
+\(\Omega=X\sqcup BX\), and
+\[
+ |\Fix(S)|=2h+1+\kappa_A.
+\]
+The disjoint \(T\)-invariant sets \(Y\) and \(AY\) each have \(2h\)
+points.  The action on \(AY\) has no fixed point, and the remaining
+two-point set is
+\[
+ \Omega\setminus(Y\sqcup AY)
+ =\{r\}\sqcup\bigl(O\setminus AV\bigr)
+\]
+and contributes either zero or two fixed points.  Hence
+\[
+ |\Fix(T)|=2h+\tau,\qquad \tau\in\{0,2\}.
+\]
+Equality of the two fixed-point counts forces
+\(\kappa_A=1\) and \(\tau=2\).  Thus \(A\) fixes the only possible
+fixed point \(r\in U\setminus AH_*\), while \(T\) fixes both points of
+the displayed complement, including \(r\).  Since \(r\in X\), it is
+also fixed by \(S\); \eqref{eq:Pi-conjugacies} makes it \(B\)-fixed as
+well, contrary to transitivity.  The case \((0,1)\) is the direct
+companion: fixed-point equality forces the extra point of
+\(V\setminus BH_*\) to be fixed by \(B,S,T\), and then by \(A\).
+
+Finally suppose \((\epsilon_0,\epsilon_1)=(1,1)\), and write
+\[
+ U=AH_*\sqcup\{r\},\qquad V=BH_*\sqcup\{q\}.
+\]
+Here \(BU=AV=O\).  The complements of \(X\sqcup BX\) and
+\(Y\sqcup AY\) are the singletons \(\{q\}\) and \(\{r\}\), so
+\[
+ |\Fix(S)|=2h+2+\kappa_A,
+ \qquad
+ |\Fix(T)|=2h+2+\kappa_B.
+\]
+Thus \(\kappa_A=\kappa_B\).  If their common value is one, \(r\) is
+fixed by \(A,S,T\), and hence by \(B\), a contradiction.  If it is
+zero, then
+\[
+ \Fix(S)=X\sqcup\{q\},\qquad
+ \Fix(T)=Y\sqcup\{r\},
+\]
+so
+\[
+ \mathcal F=H_*\sqcup\{r,q\},\qquad
+ \Fix(S)\setminus\Fix(T)=AH_*.
+\]
+Again \eqref{eq:formal-fixed-injection} is impossible, now because it
+would inject \(h+2\) points into \(h\) points.
+\end{proof}
+
+\begin{theorem}[All-degree nodal-cubic exclusion]
+\label{thm:all-degree-cubic}
+No degree-\(d>1\) plane Keller map has whole reduced nonproper value set
+equal to the affine-disjoint nodal-cubic pair \eqref{eq:cubic-pencil}.
+\end{theorem}
+
+\begin{proof}
+Proposition~\ref{prop:disjoint-pages-impossible} forces a common actual
+page.  Lemma~\ref{lem:four-forced-copies} reduces every common-page packet
+to one of the two rows in \eqref{eq:tail-dichotomy}.  Propositions
+\ref{prop:one-node-tail} and \ref{prop:zero-node-tail} exclude both rows.
+\end{proof}
+
+The theorem concerns one exact whole-support stratum.  It does not force an
+arbitrary Keller map to contain an affine-disjoint pair, does not treat
+higher nodal rank or horizontal extra components, and does not supply a
+reduction of the two-dimensional Jacobian conjecture to this pencil.

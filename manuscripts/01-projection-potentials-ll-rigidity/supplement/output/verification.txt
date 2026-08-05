@@ -1,0 +1,11 @@
+Paper 1 finite-certificate verification: PASS
+b1=7 atlas rows: 12
+quartic degree-six transitive triples: 576
+quartic degree-six fixed counts: 0,72,0,0,0
+B4 relation triples / transitive triples: 10 / 0
+b1=8 scalar rows / high-degree rows: 20 / 8
+defect-one search spaces: 571536,1404928
+defect-one fixed tuples: 429,421
+defect-one transitive fixed tuples: 0,0
+defect-one orbit histograms: 4:9,5:20,6:160,8:240 / 3:1,5:60,6:360
+JC2 conclusion: none

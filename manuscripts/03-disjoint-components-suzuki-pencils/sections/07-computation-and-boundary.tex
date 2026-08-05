@@ -1,0 +1,88 @@
+\section{Computational certificate and truth boundary}
+\label{sec:computation}
+
+Only Theorem~\ref{thm:finite-range} is computer assisted.  The all-degree
+Theorem~\ref{thm:all-degree-cubic} is independent of that enumeration.
+The finite search is
+finite for a mathematical reason stated before enumeration: simultaneous
+sheet relabelling puts \(A\) into a fixed representative of its cycle
+type, and transitivity makes every simultaneous intertwiner determined by
+one sheet image.  The certificate then uses exact tuples of integers for
+permutations; no floating-point continuation or probabilistic sampling is
+involved.
+
+The complete fixed-page profile table is
+\begin{center}
+\small
+\begin{tabular}{c|c|c|c|c|c}
+$d$ & type of $A,B$ & $\langle A,B\rangle$
+    & retained & $(|\Fix S|,|\Fix T|)$ & fixed overlaps\\ \hline
+$2,3$ & --- & --- & $0$ & --- & ---\\
+$4$ & $(2^2,2^2)$ & $C_2^2$ & $8$ & $(2,2)$ & $(0,0)$\\
+$5,6,7$ & --- & --- & $0$ & --- & ---\\
+$8$ & $(4^2,4^2)$ & $Q_8$ & $16$ & $(4,4)$ & $(0,0)$\\
+$9$ & $(3^3,3^3)$ & $C_3^2$ & $162$ & $(3,3)$ & $(0,0)$
+\end{tabular}
+\end{center}
+Here retained means normalized relation tuples with vertical transitivity
+and nonempty proper fixed rows, and the last column records the two
+longitude overlaps
+\[
+ \bigl(|\Fix S\cap\Fix A|,\ |\Fix T\cap\Fix B|\bigr).
+\]
+For degrees four and eight, \(A\) is transitive on \(\Fix S\) and \(B\)
+is transitive on \(\Fix T\).  Thus the only nonempty peripheral-invariant
+marking is the full pair of fixed sets.  The marking counts before this
+last observation are
+\begin{center}
+\small
+\begin{tabular}{c|rrrr}
+$d$ & normalized & raw & peripheral & coherent\\
+    & tuples & markings & markings & markings\\ \hline
+$4$ & $8$ & $72$ & $8$ & $0$\\
+$8$ & $16$ & $3600$ & $16$ & $0$
+\end{tabular}
+\end{center}
+Degrees two and three have no fixed-page relation tuple; degrees five,
+six, and seven have no vertically transitive relation tuple with both fixed
+rows.  In degree nine the two fixed rows contain at most six actual pages
+in total, below the Euler minimum eight; this is a cardinality bound, not
+the zero fixed-overlap pair in the last column.
+The normalization and intertwiner reconstruction in the proof of
+Theorem~\ref{thm:finite-range} determine this table without reference to a
+particular program.  A reader may reproduce it by listing the partitions
+of \(d\), choosing the associated representative for \(A\), and testing
+the at most \(d\) possible images of one sheet for each simultaneous
+intertwiner.  Every retained tuple and marking is then checked by literal
+composition of finite permutations and set intersection.  A supplementary
+source archive contains the exact routines, a dependency pin, checksums, a
+verification entry point, and expected output.  Its documentation restates
+the complete enumeration independently of the implementation.
+
+\subsection*{What has and has not been proved}
+
+The following conclusions are unconditional under the stated Keller
+hypotheses:
+\begin{itemize}
+\item any affine-disjoint pair lies in a common primitive pencil and is
+Suzuki-saturated by equal nonzero nodal fibres;
+\item the disjointness graph is a matching and the pullback pencil is
+primitive;
+\item the clean nodal-cubic pair has the unique form
+\eqref{eq:cubic-pencil} and the exact semidirect presentation
+\eqref{eq:semidirect-presentation};
+\item actual pages are invariant under the full decomposition groups, strict
+SNC specialization is exact, and the clean affine-disjoint nodal-cubic
+support is impossible in every degree \(d>1\);
+\item independently, the weaker peripheral/capacity packet has no survivor
+in the certified range \(2\leq d\leq9\);
+\item in every degree \(d>1\), the action on infinity ends has at least two
+orbits under the hypotheses of Theorem~\ref{thm:end-orbits}.
+\end{itemize}
+
+We have not proved that a hypothetical noninvertible Keller map contains an
+affine-disjoint pair, that a higher-nodal or nonclean support reduces to the
+rank-one pencil, or that the independent boundary coinvariant survives all
+actual-divisor fillings.  Additional horizontal nonproper components are
+allowed by the common-pencil theorem.  Therefore the two-dimensional
+Jacobian conjecture remains open.

@@ -1,0 +1,99 @@
+\section{The small-degree reduction}
+\label{sec:small-degree}
+
+We isolate the two statements imported from
+\cite{Guccione2022Degree}.  This makes clear both the force and the limit of
+the finite calculation below.
+
+There is no hidden restriction on the algebraically closed
+characteristic-zero ground field.  Indeed, the finitely many coefficients of
+a putative Keller counterexample lie in a finitely generated extension
+\(E/\Q\), and \(E\) embeds in \(\mathbb C\).  The pair remains a
+counterexample after this extension: if its complex base change were a
+polynomial automorphism, then the corresponding affine \(E\)-morphism would
+be an isomorphism, since isomorphisms descend along the faithfully flat
+extension \(E\subset\mathbb C\).  We may therefore apply the quoted complex
+reduction; excluding its target configurations over \(\mathbb C\) already
+rules out the original pair.  The exact exclusions below are, in fact,
+stable under every algebraically closed characteristic-zero base change.
+
+\begin{theorem}[Small-degree theorem]
+\label{thm:GGHV-small}
+If a plane Keller pair is a counterexample to the Jacobian conjecture, then
+either its maximum component degree is at least \(125\), or its degree pair
+belongs to
+\[
+ \{(72,108),(108,72)\}.
+\]
+\end{theorem}
+
+This is exactly Theorem~2.1 of \cite{Guccione2022Degree}.  In particular,
+\(125\) is a bound on polynomial degree; it is not a statement about
+dimension.  After interchanging the two components, it is enough to
+consider the ordered pair \((72,108)\).
+
+The last pair occurs in the source's corner denoted \((8,28)\).  Write
+\[
+ L^{(1)}:=\K[x,x^{-1},y].
+\]
+For a Laurent polynomial \(H\), let \(\N(H)\) denote the convex hull of its
+support.  Proposition~4.3 of \cite{Guccione2022Degree} gives the following
+one-way implication.
+
+\begin{proposition}[Residual-support reduction]
+\label{prop:residual-supports}
+If there is a counterexample in the unresolved \((8,28)\) corner of the
+degree pair \((72,108)\), then there are \(P,Q\in L^{(1)}\) satisfying
+\[
+ [P,Q]=x^2
+\]
+and one of the following alternatives.
+
+\smallskip
+\noindent\textup{Case I:}
+\[
+\begin{aligned}
+ \N(P)&=\operatorname{conv}\{(0,0),(1,0),(8,14),(8,16),(0,8)\},\\
+ \N(Q)&=\operatorname{conv}\{(0,0),(2,1),(12,21),(12,24),(0,12)\}.
+\end{aligned}
+\]
+
+\smallskip
+\noindent\textup{Case II:}
+\[
+\begin{aligned}
+ \N(P)&=\operatorname{conv}\{(0,0),(1,0),(8,14),(8,16)\},\\
+ \N(Q)&=\operatorname{conv}\{(0,0),(2,1),(12,21),(12,24)\}.
+\end{aligned}
+\]
+\end{proposition}
+
+Here equality means equality of Newton polygons, so every displayed vertex
+has a nonzero coefficient.  The source reaches these alternatives through
+automorphisms of Laurent polynomial rings and a final monomial
+transformation.  Its chain-rule calculation produces the bracket \(x^2\).
+For the present argument no converse is needed: excluding every Laurent
+pair in the two target configurations excludes every polynomial
+counterexample that could have produced one.
+
+\begin{lemma}
+\label{lem:logic-of-reduction}
+If Cases I and II in Proposition~\ref{prop:residual-supports} have no
+solutions over any algebraically closed field of characteristic zero, then
+Corollary~\ref{cor:exceptional-pair} and
+Theorem~\ref{thm:main} follow.
+\end{lemma}
+
+\begin{proof}
+Proposition~\ref{prop:residual-supports} excludes the \((72,108)\) pair
+once both alternatives are impossible.  Interchanging \(P\) and \(Q\),
+and rescaling one component if needed to restore the bracket sign, excludes
+\((108,72)\).  Theorem~\ref{thm:GGHV-small} then leaves only
+maximum component degree at least \(125\).
+\end{proof}
+
+It remains to prove the two exact nonexistence statements.  Nothing in the
+following sections assumes that an arbitrary Keller pair has one of these
+supports; that global entry is supplied precisely by
+Proposition~\ref{prop:residual-supports} for the unique exceptional
+small-degree pair.

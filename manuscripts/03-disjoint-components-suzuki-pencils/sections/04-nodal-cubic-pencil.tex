@@ -1,0 +1,156 @@
+\section{The affine-disjoint nodal-cubic pencil}
+\label{sec:cubic-pencil}
+
+We now specialize to \(N=1\) and degree-three target components.  This is
+the smallest target pencil allowed by Theorem~\ref{thm:suzuki-saturation}.
+
+\begin{proposition}[Unique affine normal form]
+\label{prop:cubic-normal-form}
+Let \(C_0,C_1\subset\A^2\) be distinct irreducible cubics.  Suppose each
+has one affine ordinary node, one point and one branch at infinity, and
+that \(C_0\cap C_1=\varnothing\).  Up to a common affine change of
+coordinates, rescaling the equations, and interchanging the curves,
+\begin{equation}
+ H=y^2-x(x-1)^2,\qquad
+ C_0=H^{-1}(0),\quad C_1=H^{-1}(-4/27).                  \label{eq:cubic-pencil}
+\end{equation}
+Their projective intersection is concentrated at infinity with contact
+packet \((3,3,9)\).
+\end{proposition}
+
+\begin{proof}
+An affine Weierstrass normalization sends the first curve to
+\(H=0\), with normalization
+\[
+ \nu(t)=(t^2,t(t^2-1)).
+\]
+If \(h_1\) defines the second cubic, affine disjointness makes
+\(h_1\circ\nu\) a nowhere-zero polynomial, hence a nonzero constant.
+Equal degrees therefore give \(h_1=\lambda H+c\).  The critical locus
+\[
+ H_x=-(x-1)(3x-1),\qquad H_y=2y
+\]
+has exactly two points: \((1,0)\) over \(0\) and \((1/3,0)\) over
+\(-4/27\), both Morse.  Thus the only distinct singular fibre is the
+second one in \eqref{eq:cubic-pencil}.
+
+After homogenization the two equations differ by \((4/27)Z^3\).  In the
+projective normalization near infinity one may use
+\([X:Y:Z]=[u:1-u^2:u^3]\); the difference restricts to
+\((4/27)u^9\).  This gives contacts \((3,3,9)\).
+\end{proof}
+
+Put
+\[
+ M=\A^2\setminus(C_0\cup C_1),
+ \qquad B=\C\setminus\{0,-4/27\}.
+\]
+
+\begin{proposition}[Complement fibration and group]
+\label{prop:cubic-group}
+The restriction \(H:M\to B\) is a locally trivial fibration with fibre a
+once-punctured torus.  Its fundamental group has the presentation
+\begin{equation}
+ \Gamma=\left\langle a,b,s,t\ \middle|\
+ \begin{aligned}
+ sas^{-1}&=a,& sbs^{-1}&=ba,\\
+ tat^{-1}&=ab^{-1},& tbt^{-1}&=b
+ \end{aligned}\right\rangle
+ \simeq F(a,b)\rtimes F(s,t).                             \label{eq:semidirect-presentation}
+\end{equation}
+Both base automorphisms preserve \(c=[a,b]\) exactly.
+\end{proposition}
+
+\begin{proof}
+The gradient
+\(\nabla H=(-(x-1)(3x-1),2y)\) is proper.  On the inverse image of a
+compact subset of \(B\), its norm is bounded below, so the usual
+horizontal lift divided by \(\lVert\nabla H\rVert^2\) is complete over
+compact paths.  Hence \(H:M\to B\) is locally trivial.  A smooth
+projective fibre is a cubic with one point removed, and therefore has
+fundamental group \(F_2\); the base also has group \(F_2\).  The extension
+splits because the base group is free.
+
+Choose vanishing cycles \(a,b\) intersecting once.  Positive Dehn twists
+about them act by
+\[
+ a\mapsto a,\quad b\mapsto ba,
+ \qquad
+ a\mapsto ab^{-1},\quad b\mapsto b,
+\]
+which gives \eqref{eq:semidirect-presentation}.  Direct substitution shows
+\([a,ba]=[a,b]=[ab^{-1},b]\).
+\end{proof}
+
+For later use we record the local meridian words.  In a thimble-adapted
+marking, the two branches at the node of \(C_0\) have meridians
+\begin{equation}
+ (s,as)=(s,b^{-1}sb),                                    \label{eq:node-words-zero}
+\end{equation}
+and those at the node of \(C_1\) have meridians
+\begin{equation}
+ (t,b^{-1}t)=(t,a^{-1}ta).                               \label{eq:node-words-one}
+\end{equation}
+Each pair commutes.  These words can also be obtained from affine
+Zariski--van Kampen \cite[Theorem~4.4]{Bessis2015} by pulling the two vanishing half twists back along
+the cubic covering \(x\mapsto x(x-1)^2\); this gives the same presentation
+and fixes the access paths, rather than only the abstract isomorphism type.
+
+Assume for the remainder of this section that a hypothetical Keller map
+has whole reduced nonproper set \(C_0\sqcup C_1\), and set
+\(G=H(P,Q)\).  Let \(a_i\) be the generic number of actual geometric
+pages over \(C_i^{\rm sm}\), and let \(n_i\) be the number of source
+points over its node.
+
+\begin{proposition}[Exact fibration ledger]
+\label{prop:cubic-ledger}
+The generic fibre of \(G\) is connected and
+\begin{equation}
+ \chi_c(G^{-1}(t))=-d.                                  \label{eq:generic-source-euler}
+\end{equation}
+Moreover,
+\begin{equation}
+ n_0+n_1=a_0+a_1+1-d.                                  \label{eq:node-euler-ledger}
+\end{equation}
+If the compact generic source fibre has \(r\) points over the unique target
+point at infinity, then its genus is
+\begin{equation}
+ g=1+\frac{d-r}{2}.                                     \label{eq:source-genus}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Primitivity follows from Proposition~\ref{prop:pullback-primitive}.  Over a
+regular value, the source fibre is a connected degree-\(d\) finite étale
+cover of a once-punctured elliptic curve, proving
+\eqref{eq:generic-source-euler}.  Compactification is ramified only above
+the puncture.  If the ramification indices there are \(e_1,\ldots,e_r\),
+Riemann--Hurwitz gives
+\(2g-2=\sum(e_j-1)=d-r\), proving \eqref{eq:source-genus}.
+
+The smooth locus of a nodal rational affine cubic has compactly supported
+Euler characteristic \(-1\).  Euler integration of the quasi-finite
+restriction over the critical fibre gives
+\[
+ \chi_c(G^{-1}(c_i))=n_i-a_i.
+\]
+Since \(\chi_c(B)=-1\), integration over \(G:\A^2\to\A^1\) yields
+\[
+ 1=d+(n_0-a_0)+(n_1-a_1),
+\]
+which is \eqref{eq:node-euler-ledger}.
+\end{proof}
+
+The Keller coframe adds no independent scalar budget here.  On a smooth
+target fibre,
+\[
+ \omega_H=\frac{du}{H_v},\qquad
+ \omega_G=\frac{dx}{G_y}
+\]
+satisfy
+\begin{equation}
+ F_t^*\omega_H=J(F)\,\omega_G.                            \label{eq:coframe}
+\end{equation}
+Its zero divisor is precisely the ramification above infinity, so
+\eqref{eq:coframe} reproduces \eqref{eq:source-genus}; it does not force
+\(d=1\).

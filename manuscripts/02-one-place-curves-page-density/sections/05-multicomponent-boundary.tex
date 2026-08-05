@@ -1,0 +1,103 @@
+\section{The signed multicomponent ledger}
+\label{sec:multicomponent}
+
+The one-component hypothesis in Theorem~\ref{thm:intro-page-density} is
+load-bearing.  This section records the exact formula that replaces
+\eqref{eq:sheet-loss} when the reduced nonproper value set
+\(S=\bigcup_{\alpha=1}^s C_\alpha\) is reducible.
+
+Choose a finite set \(Z\subset S\) containing every component
+intersection, every singular point, and every point where an actual fibre
+cardinality jumps.  Put
+\[
+ C_\alpha^\circ=C_\alpha\setminus Z.
+\]
+Let \(a_\alpha\) be the constant actual degree over
+\(C_\alpha^\circ\), and let \(n_z=\#F^{-1}(z)\).  Stratifying both \(S\)
+and \(F^{-1}(S)\) gives
+\[
+ \chi_c(S)=\sum_\alpha\chi_c(C_\alpha^\circ)+\#Z,
+ \qquad
+ \chi_c(F^{-1}(S))
+ =\sum_\alpha a_\alpha\chi_c(C_\alpha^\circ)+\sum_{z\in Z}n_z.
+\]
+The complementary map is finite étale of degree \(d\).  Euler additivity
+therefore proves the following identity.
+
+\begin{proposition}[Signed Euler identity]
+\label{prop:signed-euler}
+One has
+\begin{equation}
+ \sum_\alpha(d-a_\alpha)\chi_c(C_\alpha^\circ)
+ +\sum_{z\in Z}(d-n_z)=d-1.                          \label{eq:signed-euler}
+\end{equation}
+\end{proposition}
+
+The first sum in \eqref{eq:signed-euler} has no fixed sign because the
+open curve \(C_\alpha^\circ\) may have negative Euler characteristic.
+There is therefore no legitimate componentwise summation of the
+one-component sheet-loss inequality.
+
+The cancellation can be made completely explicit.  At \(z\), let
+\(I_z=\{\alpha:z\in C_\alpha\}\), and let \(r_{\alpha,z}\) be the
+number of analytic branches of \(C_\alpha\) at \(z\).  In one common
+geometric sheet set \(\Omega\), denote by \(A_{z,b}\) the actual labels
+along a punctured local branch \(b\), and set
+\[
+ m_z=\left|\bigcap_{b\ni z}A_{z,b}\right|,
+ \qquad \phi_z=m_z-n_z\geq0.
+\]
+For the deleted sets \(D_{z,b}=\Omega\setminus A_{z,b}\), put
+\[
+ \kappa_z=\sum_{b\ni z}|D_{z,b}|
+ -\left|\bigcup_{b\ni z}D_{z,b}\right|\geq0.
+\]
+Thus \(\phi_z\) measures a specialization or Ferrand deficit, while
+\(\kappa_z\) measures repeated counting of the same deleted label on
+different branches.  Inclusion--exclusion gives
+\begin{equation}
+ d-n_z
+ =\sum_{\alpha\in I_z}r_{\alpha,z}(d-a_\alpha)
+   +\phi_z-\kappa_z.                                  \label{eq:local-overlap}
+\end{equation}
+Equivalently, for
+\(\epsilon_z=d-n_z-\sum_{\alpha\in I_z}(d-a_\alpha)\),
+\begin{equation}
+ \epsilon_z=
+ \sum_{\alpha\in I_z}(r_{\alpha,z}-1)(d-a_\alpha)
+ +\phi_z-\kappa_z.                                    \label{eq:local-correction}
+\end{equation}
+
+Every nonproper component has normalization \(\A^1\)
+\cite{Chau2003Nonproper}.  Consequently
+\[
+ \chi_c(C_\alpha^\circ)
+ =1-\sum_{z\in Z\cap C_\alpha}r_{\alpha,z}.
+\]
+Substitution of \eqref{eq:local-overlap} into
+\eqref{eq:signed-euler} cancels all branch-number terms and yields the
+global normal form.
+
+\begin{corollary}[Ferrand--overlap ledger]
+\label{cor:ferrand-overlap}
+With \(\Phi=\sum_z\phi_z\) and
+\(\mathsf K=\sum_z\kappa_z\),
+\begin{equation}
+ d-1=\sum_{\alpha=1}^s(d-a_\alpha)+\Phi-\mathsf K.
+                                                               \label{eq:global-overlap}
+\end{equation}
+\end{corollary}
+
+At a smooth or ordinary normal-crossing support point, the strict-Henselian
+argument of Lemma~\ref{lem:smooth-support-extension}, applied
+simultaneously to all local branches, gives \(n_z=m_z\) and hence
+\(\phi_z=0\).  It does not imply \(\kappa_z=0\): one unramified deleted
+page may be fixed along several branches.  This is precisely why inertia,
+actual-page data, and conductor specialization cannot be interchanged.
+
+Formula \eqref{eq:global-overlap} is an equality, not a positivity
+theorem.  The negative overlap term can cancel the apparent sum of missing
+degrees.  Closing the reducible case requires a marked incidence or
+peripheral theorem that controls \(\Phi-\mathsf K\) while retaining the
+same affine source and Keller coframe.  No such general theorem is asserted
+here.

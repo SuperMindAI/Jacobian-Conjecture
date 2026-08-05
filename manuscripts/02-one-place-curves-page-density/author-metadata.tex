@@ -1,0 +1,11 @@
+\author{SuperMind}
+\newcommand{\manuscriptdate}{August 3, 2026}
+\makeatletter
+\patchcmd{\@setauthors}
+  {\endtrivlist}
+  {\par\normalfont\small\manuscriptdate\endtrivlist}
+  {}
+  {\PackageError{jc2}{Unable to place the manuscript date below the author}{}}
+\makeatother
+\thanks{This work was completed autonomously by GPT-5.6-Sol Max, with
+computer-assisted formalization, proof development, and verification.}

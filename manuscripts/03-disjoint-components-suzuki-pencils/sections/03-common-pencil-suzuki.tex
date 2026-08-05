@@ -1,0 +1,219 @@
+\section{The common pencil and Suzuki saturation}
+\label{sec:common-pencil}
+
+\subsection{Affine disjointness forces a common pencil}
+
+\begin{lemma}[Units on a nonproper component]
+\label{lem:component-units}
+If \(C\) is an irreducible component of \(\cS_F\), then its finite
+normalization is \(\nu:\A^1\to C\), and
+\(\cO(C)^\times=\C^\times\).
+\end{lemma}
+
+\begin{proof}
+The polynomial parametrization of \(C\) has rational function field by
+Lueroth's theorem.  If one coordinate of the parametrization is
+nonconstant, the parameter is integral over the polynomial ring generated
+by that coordinate after scaling its leading coefficient.  Thus the
+projective normalization has a single point above the affine complement,
+and its affine part is \(\A^1\).  The coordinate ring \(\cO(C)\) is an
+integral subring of \(\C[t]\).  If \(u\in\cO(C)\) is a unit, then \(u\)
+and \(u^{-1}\) are mutually inverse polynomials in \(t\), hence both are
+constant.
+\end{proof}
+
+\begin{proposition}[Common-pencil identity]
+\label{prop:common-pencil}
+Let \(C_0=V(h_0)\) and \(C_1=V(h_1)\) be distinct irreducible
+components of \(\cS_F\).  If \(C_0\cap C_1=\varnothing\), then
+\begin{equation}
+ h_1=\alpha h_0+\beta
+ \qquad(\alpha,\beta\in\C^\times).                       \label{eq:common-pencil}
+\end{equation}
+Consequently the two curves are complete irreducible reduced fibres of the
+primitive polynomial \(H=h_0\).
+\end{proposition}
+
+\begin{proof}
+The restriction of \(h_1\) to \(C_0\) is a unit, hence is a nonzero
+constant \(c_1\) by Lemma~\ref{lem:component-units}.  Irreducibility gives
+\[
+ h_1-c_1=a h_0
+\]
+for some nonzero polynomial \(a\).  Interchanging the curves gives
+\(h_0-c_0=b h_1\).  Subtracting a constant from a nonconstant polynomial
+does not change its total degree, so
+\[
+ \deg h_1=\deg a+\deg h_0,
+ \qquad
+ \deg h_0=\deg b+\deg h_1.
+\]
+Thus \(\deg a+\deg b=0\), and both \(a,b\) are nonzero constants.  This
+proves \eqref{eq:common-pencil}; its constant term is nonzero because the
+fibres are distinct.  The equations themselves show that the two curves
+are whole fibres.  An irreducible order-one fibre makes \(H\) primitive in
+Suzuki's sense.
+\end{proof}
+
+The same proof, with \(C_0\) fixed, shows that any collection of pairwise
+affine-disjoint components consists of distinct complete fibres of one
+polynomial \(H\).
+
+\subsection{Equality throughout Suzuki's formula}
+
+\begin{theorem}[Suzuki saturation]
+\label{thm:suzuki-saturation}
+For the pair in Proposition~\ref{prop:common-pencil}, there is an integer
+\(N\geq1\) such that both fibres have exactly \(N\) ordinary affine nodes
+and no other affine singularity.  If a generic \(H\)-fibre has type
+\((g,n_\infty)\), then
+\begin{equation}
+ 2g+n_\infty-1=2N.                                      \label{eq:saturated-B}
+\end{equation}
+The two fibres have zero Suzuki contribution at infinity and consume all
+of \eqref{eq:suzuki-global}; hence no other value is Suzuki-atypical.
+There cannot be three pairwise affine-disjoint irreducible components of
+\(\cS_F\).
+\end{theorem}
+
+\begin{proof}
+Suppose first that \(C_0,\ldots,C_{s-1}\) are pairwise disjoint.  They
+are order-one fibres of one primitive \(H\).  Put
+\[
+ R_i=\sum_{z\in\Sing C_i}(r_{i,z}-1).
+\]
+Equations \eqref{eq:suzuki-local} and \eqref{eq:milnor-branch} give
+\[
+ B-R_i\geq R_i,
+ \qquad\text{hence}\qquad R_i\leq B/2.                  \label{eq:Ri-upper}
+\]
+Keeping only these \(s\) nonnegative contributions in
+\eqref{eq:suzuki-global} gives
+\[
+ \sum_{i=0}^{s-1}(B-R_i)\leq B,
+ \qquad\text{or}\qquad
+ (s-1)B\leq\sum_iR_i.                                  \label{eq:suzuki-squeeze-left}
+\]
+Together with \eqref{eq:Ri-upper},
+\begin{equation}
+ (s-1)B\leq\sum_iR_i\leq \frac{sB}{2}.                 \label{eq:suzuki-squeeze}
+\end{equation}
+If \(B=0\), the local formula forces every \(C_i\) to be smooth and
+equal to its normalization \(\A^1\), contrary to the no-affine-line
+theorem.  Thus \(B>0\), and \eqref{eq:suzuki-squeeze} implies \(s\leq2\).
+
+For \(s=2\), equality holds everywhere:
+\[
+ R_0=R_1=B/2=:N,
+ \qquad M_i^{\rm aff}=R_i,
+ \qquad M_i^\infty=0.                                  \label{eq:suzuki-equalities}
+\]
+Moreover, the two displayed contributions add to the entire right side of
+\eqref{eq:suzuki-global}, so every other contribution vanishes.
+
+It remains to classify equality in \eqref{eq:milnor-branch}.  A singular
+unibranch germ has \(\mu=2\delta>0=r-1\).  If \(r\geq3\), pairwise
+intersection multiplicities give
+\[
+ \delta\geq\binom r2,
+ \qquad \mu=2\delta-r+1\geq(r-1)^2>r-1.
+\]
+For \(r=2\), equality is equivalent to \(\delta=1\), so both branches
+are smooth and transverse.  Thus all singularities are ordinary nodes,
+their number is \(R_i=N\), and \eqref{eq:saturated-B} follows.  Positivity
+of \(N\) again follows from the no-affine-line theorem.
+\end{proof}
+
+\subsection{The global matching and the pullback pencil}
+
+\begin{corollary}[Matching theorem]
+\label{cor:matching}
+Join two irreducible components of \(\cS_F\) when they are affine-disjoint.
+Every vertex has degree at most one.  If \(C_0,C_1\) form an edge, every
+other component is horizontal for their common polynomial \(H\) and meets
+both fibres.
+\end{corollary}
+
+\begin{proof}
+A further vertical component cannot lie in either of the two complete
+irreducible fibres.  At another value, a reducible fibre has a positive
+excess-component contribution in Suzuki's formula.  An irreducible
+order-one reduced fibre with zero contribution has no affine Milnor mass;
+if it were a nonproper component its normalization would then make it a
+smooth \(\A^1\), which is forbidden.  Thus every remaining component
+\(D\) is horizontal.  The nonconstant polynomial
+\(H\circ\nu_D:\A^1\to\A^1\) is surjective, so \(D\) meets both special
+fibres.
+
+If one component were disjoint from two others, Proposition
+\ref{prop:common-pencil} would place all three on distinct fibres of the
+same polynomial, so they would be pairwise disjoint.  This contradicts
+Theorem~\ref{thm:suzuki-saturation}.
+\end{proof}
+
+\begin{proposition}[Primitivity after Keller pullback]
+\label{prop:pullback-primitive}
+Set \(G=H(P,Q)\).  Then \(G\) is primitive and its generic fibre is
+connected.  If \(D_j\) are the remaining horizontal components, if
+\(m_j=\deg(H\circ\nu_{D_j})\), and if \(a_j\) is their generic actual
+degree, then for general \(t\)
+\begin{equation}
+ \chi_c(G^{-1}(t))
+ =d(1-2N)-\sum_jm_j(d-a_j).                              \label{eq:generic-euler-horizontal}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+By Theorem~\ref{thm:suzuki-saturation}, the only affine critical points of
+\(H\) are the \(2N\) nodes, all Morse.  Since \(DF\) is invertible,
+\[
+ \Crit(G)=F^{-1}(\Crit(H))
+\]
+is finite.  If \(G=\varphi(g)\) with \(\deg\varphi>1\), then a zero of
+\(\varphi'\) makes a nonempty curve \(g^{-1}(c)\) critical, a
+contradiction.  Thus \(G\) is primitive.
+
+For general \(t\), delete \(H^{-1}(t)\cap\cS_F\) and its inverse image.
+The resulting map is a connected finite étale cover of degree \(d\).
+The target fibre has compactly supported Euler characteristic \(1-2N\).
+At each of the \(m_j\) intersections with \(D_j\), the full \(d\)-sheet
+cover has only \(a_j\) actual points in the affine source.  Additivity of
+\(\chi_c\) gives \eqref{eq:generic-euler-horizontal}.
+\end{proof}
+
+\subsection{Sharp target pencils}
+
+\begin{proposition}[Chebyshev sharpness]
+\label{prop:chebyshev}
+For every \(N\geq1\), let \(T_{2N+1}\) be the Chebyshev polynomial and
+put
+\[
+ H_N(x,y)=y^2-T_{2N+1}(x).
+\]
+The fibres over \(1\) and \(-1\) are irreducible rational curves with
+\(N\) ordinary nodes each.  They are the only critical fibres, their
+infinity jumps vanish, and a generic fibre has genus \(N\), one point at
+infinity, and first Betti number \(2N\).
+\end{proposition}
+
+\begin{proof}
+The standard factorizations
+\[
+ T_{2N+1}(x)-1=c_+(x-1)A_N(x)^2,
+ \qquad
+ T_{2N+1}(x)+1=c_-(x+1)B_N(x)^2
+\]
+have \(A_N,B_N\) squarefree of degree \(N\).  They give the claimed
+normalizations and nodes.  Since
+\[
+ \nabla H_N=(-(2N+1)U_{2N}(x),2y),
+\]
+the \(2N\) simple roots of \(U_{2N}\) yield precisely \(N\) Morse
+points over each of the two values.  The gradient map is proper, so there
+is no additional critical value at infinity.  A generic fibre is the
+odd-degree hyperelliptic curve of genus \(N\) with one point removed.
+\end{proof}
+
+Proposition~\ref{prop:chebyshev} is a target-side calibration.  It does not
+construct a Keller map and shows why Suzuki saturation alone cannot close
+the disjoint-component case.

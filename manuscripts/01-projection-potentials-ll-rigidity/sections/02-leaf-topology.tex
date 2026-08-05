@@ -1,0 +1,192 @@
+\section{Finite normalization and exact leaf topology}
+\label{sec:leaf-topology}
+
+\subsection{The proper-locus cover and page data}
+
+Let
+\begin{equation}
+ U=\A^2\setminus\cS_F,\qquad V=F^{-1}(U).
+\end{equation}
+The restriction \(V\to U\) is a connected finite étale cover of degree
+\(d\).  It is finite by the definition of the nonproper value set, étale
+by the Keller equation, and connected because \(V\) is a nonempty open
+subset of the irreducible source.
+
+Let \(L=\C(x,y)\), viewed as a finite extension of
+\(\C(P,Q)\), and let \(B\) be the integral closure of
+\(\C[P,Q]\) in \(L\).  Zariski Main gives a factorization
+\begin{equation}
+ \A^2\lhook\joinrel\longrightarrow \Spec B
+ \longrightarrow\A^2
+\end{equation}
+with the first map an open immersion and the second finite.  Above the
+generic point of \(T_i\), the prime divisors of \(\Spec B\) omitted by
+the source are denoted \(D_{ij}\).  Their ramification and residue degrees
+are \(e_{ij}\) and \(f_{ij}\).  We retain the notation
+\begin{equation}
+ k_i=\sum_jf_{ij},\qquad
+ L_i=\sum_je_{ij}f_{ij},\qquad
+ \rho_i=\sum_jf_{ij}(e_{ij}-1).
+\end{equation}
+After geometric specialization at a general smooth point of \(T_i\), a
+positive meridian acts on the \(d\) sheets by \(f_{ij}\) disjoint cycles
+of length \(e_{ij}\), for every \(j\), and fixes all remaining sheets.
+Consequently
+\begin{equation}
+ \rho_i=\ind(g_i)
+ =d-\#\{\text{cycles of }g_i\}.
+\end{equation}
+This is an equality about deleted divisors in the finite normalization.
+The fixed letters are actual affine sheets and possible deleted
+unramified sheets; the two must not be identified.
+
+\subsection{Connectedness of every linear slice}
+
+\begin{lemma}\label{lem:linear-fibre-connected}
+For every nonzero linear form
+\begin{equation}
+ H=uP+vQ
+\end{equation}
+on the target, the geometric generic fibre of \(H:\A^2\to\A^1\) is
+irreducible.
+\end{lemma}
+
+\begin{proof}
+Complete \(H\) to a linear target frame.  The Keller coframe gives
+\(dH\ne0\) at every point of \(\A^2\).  Suppose that \(H=\phi(G)\) with
+\(\deg\phi>1\).  Choose a zero \(c\) of \(\phi'\).  Since \(G-c\) is a
+nonconstant polynomial over an algebraically closed field, it has a zero
+in \(\A^2\).  At such a point \(dH=\phi'(G)dG=0\), a contradiction.
+Thus \(H\) is not composite.  The Bertini--Krull compositeness criterion
+then implies that \(H-z\) is absolutely irreducible over
+\(\overline{\C(z)}\).
+\end{proof}
+
+For every component put
+\begin{equation}
+ n_i(H)=\deg(H\circ\gamma_i).
+\end{equation}
+This integer is positive.  Otherwise \(T_i\) would be contained in an
+affine line and, being an irreducible curve, would equal that line,
+contrary to Chau's no-line theorem \cite{Chau2003Remarks}.  It follows
+that \(T_i\to\A^1_H\) is finite.
+
+Choose a general value \(h\) avoiding the singular and intersection
+points of \(\cS_F\), the branch values of all \(D_{ij}\to T_i\), and the
+finite complement of the image of \(F\).  Set
+\begin{equation}
+ \ell^\circ=\{H=h\}\setminus\cS_F,\qquad
+ C_H^\circ=F^{-1}(\ell^\circ),\qquad
+ C_H=H^{-1}(h).
+\end{equation}
+Lemma~\ref{lem:linear-fibre-connected} makes \(C_H\) a connected smooth
+affine curve for general \(h\).  Deleting finitely many points preserves
+connectedness, so
+\begin{equation}
+ C_H^\circ\longrightarrow\ell^\circ
+ \label{eq:slice-cover}
+\end{equation}
+is a connected finite étale cover of degree \(d\).
+
+\subsection{The moving-sheet identity}
+
+\begin{theorem}\label{thm:moving-sheet}
+For every nonzero target-linear coordinate \(H\),
+\begin{equation}
+ b_1(C_H)=\sum_i n_i(H)L_i-d+1.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The line \(\ell^\circ\) is an affine line with
+\begin{equation}
+ c(H)=\sum_i n_i(H)
+\end{equation}
+punctures.  Since \eqref{eq:slice-cover} is a degree-\(d\) unramified
+cover, multiplicativity of Euler characteristic gives
+\begin{equation}
+ b_1(C_H^\circ)=1+d\bigl(c(H)-1\bigr).
+\end{equation}
+At a general intersection with \(T_i\), the deleted part of the finite
+normalization has total local degree \(L_i\).  Every page present in the
+affine source is unramified, because \(F\) is étale.  Thus exactly
+\(d-L_i\) actual affine points lie over that target point.  Hence
+\(C_H^\circ\) is obtained from \(C_H\) by deleting
+\begin{equation}
+ N(H)=\sum_i n_i(H)(d-L_i)
+\end{equation}
+points.  Removing one point from a connected noncompact smooth complex
+curve raises its first Betti number by one.  Therefore
+\begin{equation}
+ \begin{aligned}
+ b_1(C_H)
+ &=1+d\bigl(c(H)-1\bigr)-N(H)\\
+ &=\sum_i n_i(H)L_i-d+1.
+ \end{aligned}
+\end{equation}
+\end{proof}
+
+\subsection{Finite-value and pole ends}
+
+Complete \(C_H\) smoothly to \(\overline C_H\).  A point at infinity is a
+\emph{finite-value end} if the mate \(S\) has a finite limit there, and a
+\emph{pole end} otherwise.  At every one of the \(n_i(H)\) general
+intersections with \(T_i\), the deleted primes provide
+\(\sum_jf_{ij}=k_i\) geometric finite-value ends.  Thus
+\begin{equation}
+ k(H)=\sum_i n_i(H)k_i.
+\end{equation}
+If \(g(H)\) is the genus of \(\overline C_H\), the elementary topology of
+a punctured compact Riemann surface gives
+\begin{equation}
+ b_1(C_H)
+ =2g(H)+r_\infty(H)-1+\sum_i n_i(H)k_i.
+ \label{eq:leaf-ends}
+\end{equation}
+
+\begin{corollary}\label{cor:potential-identity}
+For every nonzero target-linear coordinate \(H\),
+\begin{equation}
+ q(H):=2g(H)+r_\infty(H)-1
+ =\sum_i n_i(H)\rho_i-(d-1)\geq0.
+ \label{eq:potential-identity}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Subtract \eqref{eq:leaf-ends} from Theorem~\ref{thm:moving-sheet}
+and use \(L_i=k_i+\rho_i\).  Nonnegativity follows directly from
+\(g(H)\ge0\) and \(r_\infty(H)\ge1\).
+\end{proof}
+
+\begin{remark}\label{rem:zero-not-a1}
+The affine topology in \eqref{eq:potential-identity} is essential.  The
+equality \(q(H)=0\) forces \((g(H),r_\infty(H))=(0,1)\), but
+\(k(H)\) may be positive.  For example, on the selected fibre \(K=0\) of
+\begin{equation}
+ K=x^{e+1}y-1,\qquad H=-\frac{xy}{e},
+ \qquad J(H,K)=1+K,
+\end{equation}
+one has \(C\simeq\Gm\) and \(H=-1/(ex^e)\).  This leaf has one pole end,
+one finite-value end, and \(q=0\).  The ambient Jacobian is not constant,
+so this is a sharp local model, not a Keller counterexample.
+\end{remark}
+
+For a general target direction, let
+\begin{equation}
+ m_i=\max\{\deg P\circ\gamma_i,\deg Q\circ\gamma_i\}.
+\end{equation}
+Then \(m_i\ge3\).  Indeed \(m_i=1\) would give a line.  If \(m_i=2\), a
+linear combination cancelling the common quadratic leading coefficient
+has degree one and recovers the normalization parameter; this again makes
+\(T_i\simeq\A^1\), contrary to \cite{Chau2003Remarks}.  For such a general
+direction, writing \(g=g(H)\) and \(r_\infty=r_\infty(H)\),
+Theorem~\ref{thm:moving-sheet} and
+Corollary~\ref{cor:potential-identity} specialize to
+\begin{equation}
+ b_1(C_H)
+ =2g+r_\infty-1+\sum_i m_i k_i,
+ \qquad
+ d-1=\sum_i m_i\rho_i-(2g+r_\infty-1).
+ \label{eq:generic-leaf-identities}
+\end{equation}

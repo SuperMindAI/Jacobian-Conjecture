@@ -1,0 +1,160 @@
+\section{Introduction}
+
+The two-dimensional Jacobian conjecture asks whether a polynomial map
+\begin{equation}
+ F=(P,Q):\A^2_{\C}\longrightarrow\A^2_{\C},
+ \qquad J(P,Q)\in\C^\times,
+ \label{eq:keller-map-intro}
+\end{equation}
+must be a polynomial automorphism.  We study the topology forced on a
+hypothetical nonproper map by projecting its nonproper value set in every
+target direction.  Throughout the paper
+\begin{equation}
+ d=[\C(x,y):\C(P,Q)]>1
+\end{equation}
+denotes the generic sheet number, not a polynomial degree.
+
+Write the reduced nonproper value set as
+\begin{equation}
+ \cS_F=\bigcup_{i=1}^sT_i.
+\end{equation}
+Results of Jelonek and Chau imply that its components are polynomial
+curves with normalizations
+\(
+ \gamma_i:\A^1\to T_i
+\)
+and that no component is an affine line
+\cite{Jelonek1993,Chau2003Nonproper,Chau2003Remarks}.  In the finite
+normalization of the target in the source function field, let \(D_{ij}\)
+be the deleted prime divisors above the generic point of \(T_i\), with
+ramification and residue degrees \(e_{ij}\) and \(f_{ij}\).  The three
+quantities
+\begin{equation}
+ k_i=\sum_jf_{ij},\qquad
+ L_i=\sum_je_{ij}f_{ij},\qquad
+ \rho_i=L_i-k_i=\sum_jf_{ij}(e_{ij}-1)
+\end{equation}
+play different roles.  The number \(k_i\) counts deleted geometric ends,
+\(L_i\) is the sheet loss, and \(\rho_i\) is the permutation index of a
+smooth meridian about \(T_i\).
+
+Let \(H=uP+vQ\) be a nonzero target-linear coordinate and complete it to
+a determinant-one target frame \((H,S)\).  For a general value \(h\), the
+leaf \(C_H=H^{-1}(h)\) is a smooth connected affine curve.  If its smooth
+projective completion has genus \(g(H)\), and if \(S|_{C_H}\) has
+\(r_\infty(H)\) pole ends, define
+\begin{equation}
+ q(H)=2g(H)+r_\infty(H)-1.
+\end{equation}
+Our first result identifies this topology exactly with an inertia defect.
+
+\begin{theorem}[Exact projection potential]\label{thm:intro-potential}
+For every nonzero target-linear coordinate \(H\), put
+\(
+ n_i(H)=\deg(H\circ\gamma_i)
+\).
+Then
+\begin{align}
+ b_1(C_H)&=\sum_i n_i(H)L_i-d+1,
+ \label{eq:intro-moving}\\
+ q(H)&=\sum_i n_i(H)\rho_i-(d-1)\geq0.
+ \label{eq:intro-potential}
+\end{align}
+If \(H_0\) is a general target direction and
+\(m_i=n_i(H_0)\), then
+\begin{equation}
+ q(H_0)-q(H)
+ =\sum_i\bigl(m_i-n_i(H)\bigr)\rho_i.
+\end{equation}
+Moreover, \(q(H)\) is the cycle rank of the incidence graph of the
+inertia hypergraph of the vertical slice cover.
+\end{theorem}
+
+The equality is stronger than the usual transitivity estimate.  It also
+prevents a common misinterpretation: \(q(H)=0\) says that the completed
+leaf has genus zero and one pole end, but finite-value ends may remain, so
+the affine leaf need not be \(\A^1\).
+
+Our main structural theorem nevertheless closes the entire zero-potential
+wall.  Its proof is not restricted to transposition inertia.
+
+\begin{theorem}[Zero-potential rigidity]\label{thm:intro-zero-wall}
+Let \(F\) be as in \eqref{eq:keller-map-intro}.  Then
+\begin{equation}
+ q(H)\geq1
+\end{equation}
+for every nonzero target-linear coordinate \(H\).  More generally, after
+any polynomial target automorphism, every target-linear coordinate in the
+new frame has positive potential.  Equivalently,
+\begin{equation}
+ q_{\mathrm{coord}}(F):=
+ \min_{X\ \mathrm{a\ polynomial\ target\ coordinate}}q(X)\geq1.
+\end{equation}
+\end{theorem}
+
+The argument starts from the weighted branch-value polynomial
+\begin{equation}
+ D_H(X,Y)=\prod_{\rho_i>0}P_i(X,Y)^{\rho_i},
+\end{equation}
+where \(P_i\) is monic in the coordinate complementary to \(H=X\).
+At \(q(X)=0\), its vertical degree is \(d-1\).  The generic slice cover is
+a genus-zero cover with one point over infinity, hence a degree-\(d\)
+polynomial cover.  Its full inertia cycle structure selects one
+critical-point/critical-value stratum of the polynomial
+Lyashko--Looijenga map.  The stratified covering theorem of
+Dougherty--McCammond \cite{DoughertyMcCammond2026}, together with the
+affine-monic Zariski--van Kamp marking and the full finite LL map
+\cite{Bessis2015,DoughertyMcCammond2026}, turns this slice polynomial into
+a polynomial family \(Q(X,w)\).  The normalized resultant identity is
+\begin{equation}
+ d^{-d}\Res_w(Q_w,Y-Q)=D_H.
+\end{equation}
+Exact agreement of all marked meridians, including the identity meridians
+omitted from \(D_H\), identifies the two complement covers.  The finite
+normalization is therefore \(\A^2_{X,w}\); Zariski Main and
+Ax--Grothendieck then contradict the nonconstant factor \(Q_w\) in the
+Jacobian chain rule.
+
+The zero-potential theorem has a bounded but concrete consequence.  For a
+general target-linear direction put \(C=C_{H_0}\) and let \(E_{H_0}\) be
+the escape number normalized by
+\(
+ b_1(C)=E_{H_0}-d+1
+\).
+
+\begin{theorem}[Low-Betti exclusion]\label{thm:intro-betti-nine}
+Every hypothetical nonproper plane Keller map satisfies
+\begin{equation}
+ b_1(C)\geq9,\qquad E_{H_0}\geq d+8.
+\end{equation}
+\end{theorem}
+
+The proof is finite but not merely numerical.  Chau's common point at
+infinity gives one direction lowering the degree of every \(T_i\), hence
+\(
+ \sum_i\rho_i\le q(H_0)
+\).
+The exact potential then produces complete integer atlases for
+\(b_1\le8\).  Plane-curve singularity budgets, local braid fixedness, the
+zero-potential replacement theorem, and two exhaustive Hurwitz searches
+remove the high-degree rows.  The remaining generic degrees at most five
+are covered by the theorem of \.{Z}o\l{}\k{a}dek
+\cite{Zoladek2008}.  Section~\ref{sec:low-betti} displays every load-bearing
+row and states the finite search spaces and outputs.
+
+The scope limitation is essential.  Theorems
+\ref{thm:intro-potential}--\ref{thm:intro-betti-nine} give no upper bound on
+positive potential, and no lossless polynomial-coordinate descent from
+positive potential to zero is known.  Thus the results establish necessary
+conditions for a counterexample, not a proof or disproof of the Jacobian
+conjecture.
+
+\subsection*{Organization}
+
+Section~\ref{sec:leaf-topology} proves the moving-sheet and end identities.
+Section~\ref{sec:potential} derives wall crossing, the hypergraph model, and
+the common-infinity budget.  Sections~\ref{sec:ll-construction} and
+\ref{sec:keller-terminal} prove the stratified LL replacement and its
+Keller contradiction.  Section~\ref{sec:low-betti} gives the complete
+low-Betti exclusion, and Section~\ref{sec:computation} records the exact
+computational boundary and the unresolved positive-potential frontier.

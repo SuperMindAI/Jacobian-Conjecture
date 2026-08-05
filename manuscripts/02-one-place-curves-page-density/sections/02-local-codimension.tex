@@ -1,0 +1,168 @@
+\section{An arbitrary-branch external-codimension inequality}
+\label{sec:local-codimension}
+
+Let \(A=A_1+\cdots+A_r\) be a reduced plane-curve germ.  Choose one
+generic local coordinate \(x\) for all branches and write
+\[
+ m_j=\operatorname{mult}A_j,
+ \qquad e_j=\operatorname{extcodim}(A_j),
+ \qquad \nu_j=e_j-m_j+2.
+\]
+For a smooth branch we use \(e_j=-1\) and \(\nu_j=0\).  Let
+\(\tau_{jk}\) denote the tangency codimension of the two branches.  The
+published branch and two-branch estimates are
+\begin{align}
+ 2\delta(A_j)&\leq m_j\nu_j,                              \label{eq:branch-estimate}\\
+ 2I(A_j,A_k)&\leq
+ m_j(\nu_k+\tau_{jk}+1)+m_k(\nu_j+\tau_{jk}+1).           \label{eq:pair-estimate}
+\end{align}
+The arbitrary-branch recursion is
+\begin{equation}
+ e(A)=\sum_je_j+T+2r-2,
+ \qquad
+ T=\sum_{k=2}^r\max_{j<k}\tau_{jk},                      \label{eq:extcodim-recursion}
+\end{equation}
+and the value of \(T\) is independent of the ordering of the branches
+\cite{BZ2007,BZ2008}.
+
+\begin{lemma}[Many-branch local estimate]
+\label{lem:many-branch}
+With \(m(A)=\sum_jm_j\),
+\begin{equation}
+ 2\delta(A)\leq
+ m(A)\bigl(e(A)-m(A)+r+1\bigr).                          \label{eq:many-branch}
+\end{equation}
+Consequently
+\begin{equation}
+ e(A)\geq2m(A)-r-2.                                      \label{eq:extcodim-floor}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Fix \(j\) and order the branches with \(A_j\) first.  Every maximum in
+\eqref{eq:extcodim-recursion} contains the edge from \(A_j\) to the newly
+added branch, hence
+\[
+ T\geq\sum_{k\neq j}\tau_{jk}.
+\]
+Summing \eqref{eq:branch-estimate} and
+\eqref{eq:pair-estimate} over all branches and unordered pairs gives
+\begin{align*}
+ 2\delta(A)
+ &\leq\sum_jm_j\left(
+       \sum_k\nu_k+\sum_{k\neq j}\tau_{jk}+r-1\right)\\
+ &\leq\sum_jm_j\bigl(e(A)-m(A)+r+1\bigr),
+\end{align*}
+where \eqref{eq:extcodim-recursion} was used in the second line.  This is
+\eqref{eq:many-branch}.
+
+On the other hand, the multiplicity-sequence and intersection bounds give
+\[
+ 2\delta(A_j)\geq m_j(m_j-1),
+ \qquad I(A_j,A_k)\geq m_jm_k.
+\]
+After summation,
+\(2\delta(A)\geq m(A)(m(A)-1)\).  Comparing with
+\eqref{eq:many-branch} and dividing by \(m(A)>0\) proves
+\eqref{eq:extcodim-floor}.
+\end{proof}
+
+We now state the global input in the exact form used below.  Choose
+one-place coordinates so that the two coordinate pole orders of the
+normalization at infinity are
+\[
+ p<q,\qquad p\nmid q,\qquad d_0=\gcd(p,q).
+\]
+For the affine singularities write \(m_i,r_i,e_i\) for total
+multiplicity, branch number, and external codimension; let \(\eta_i\) be
+the excess at a unibranch point, and let \(\nu\geq0\) be the subtle
+codimension at infinity.
+
+\begin{proposition}[One-place inequalities]
+\label{prop:published-inputs}
+If \(N\geq5\), as in the contradiction range used in the proof of
+Theorem~\ref{thm:intro-branch-budget}, the following hold:
+\begin{align}
+ \sum_i(m_i-r_i)&\leq p-1,                               \label{eq:differential-budget}\\
+ \mathcal D&=(p-1)(q-1)-d_0+1,                          \label{eq:D-def}\\
+ \mathcal E&=\sum_i m_i(e_i-m_i+r_i+1)+d_0\nu,
+ \qquad \mathcal D-\mathcal E\leq0,                    \label{eq:DE-ineq}\\
+ \sum_i e_i+\nu&\leq
+ p+q-2+R-\sum_{r_i=1}\eta_i,
+ \qquad \eta_i\geq\frac12.                            \label{eq:BMY-budget}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+The divisor of \(dx\) on the normalization gives
+\eqref{eq:differential-budget}.  The Poincar\'e--Hopf identity at finite
+distance and at the unique place at infinity gives
+\eqref{eq:D-def}; the local Milnor--codimension estimates, including the
+infinity estimate, give \eqref{eq:DE-ineq}.  These are the calculations of
+\cite{BZ2007,BZ2008}.
+
+We spell out the logarithmic-BMY calculation because two different
+quantities denoted by \(R\) occur in the literature.  Let
+\(\overline C\subset\Pj^2\) be the projective closure, let
+\(L_\infty\) be the line at infinity, and resolve the reduced divisor
+\(\overline C+L_\infty\):
+\[
+ \pi:X\longrightarrow\Pj^2,
+ \qquad
+ D=\bigl(\pi^{-1}(\overline C+L_\infty)\bigr)_{\rm red}.
+\]
+Since \(N\geq5\), Wakabayashi's criterion gives
+\(\overline\kappa(X\setminus D)=2\)
+\cite{Wakabayashi1978}.  Apply the relative-minimal reduction and the
+Zariski--Fujita/log-BMY inequality in
+\cite[\S4, especially Theorem~4.1]{BZ2008}; see also
+\cite{Fujita1982,KNS1989}.  If \(K_X+D=P+Z\) is the Zariski
+decomposition, the negative part contains the local unibranch excesses,
+so
+\begin{equation}
+ (K_X+D)^2\leq3\chi_c(\A^2\setminus C)
+       -\sum_{r_i=1}\eta_i
+ =3R-\sum_{r_i=1}\eta_i.                              \label{eq:log-BMY-expanded}
+\end{equation}
+Here the last equality uses \(\chi_c(C)=1-R\).
+
+The dual graph of \(D\) gives the point at which the notation matters.
+The strict transform of \(\overline C\), and every other component of
+\(D\), is rational.  The resolution tree over a point with \(r_i\)
+affine branches creates exactly \(r_i-1\) independent graph cycles, while
+the unique branch at infinity creates none.  Hence
+\[
+ p_a(D)=b_1(\Gamma_D)=\sum_i(r_i-1)=R,
+ \qquad D(K_X+D)=2R-2.
+\]
+Subtracting this adjunction identity from
+\eqref{eq:log-BMY-expanded} yields
+\begin{equation}
+ K_X(K_X+D)\leq R+2-\sum_{r_i=1}\eta_i.                \label{eq:canonical-BMY-expanded}
+\end{equation}
+
+Decompose the intersection form into the line class, the finite
+resolution blocks, and the infinity block.  For a generic local
+coordinate the rough \(M\)-number of the finite block equals the
+external codimension \(e_i\), by
+\cite[\S\S2.1--2.3]{BZ2008}; the line block is \(6-3q\); and the infinity
+calculation is
+\(2q-p-2+\nu\), by \cite[Lemma~4.13]{BZ2008}.  Therefore
+\[
+ K_X(K_X+D)
+ =\sum_i e_i+\nu+4-p-q.
+\]
+Together with \eqref{eq:canonical-BMY-expanded}, this proves
+\eqref{eq:BMY-budget}.  The lower bound
+\(\eta_i\geq\tfrac12\) for a unibranch point is the local twig estimate
+of \cite[Corollary~4.2]{BZ2008}.  This completes all four inequalities.
+\end{proof}
+
+Formula \eqref{eq:BMY-budget} deliberately retains the \(+R\) term.
+The \(R\) here is the branch excess, equivalently the first Betti number
+of the affine curve and of the boundary dual graph; it is not the
+arithmetic-genus parameter bearing the same letter in
+\cite[Theorem~4.2]{BZ2008}.  A later displayed formula in
+\cite{Borodzik2009} drops this \(+R\) after the preceding derivation.
+The proof below subtracts excess only at unibranch points and does not use
+the preprint's general extremization.

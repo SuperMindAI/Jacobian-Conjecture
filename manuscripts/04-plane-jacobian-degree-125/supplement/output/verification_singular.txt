@@ -1,0 +1,18 @@
+python=3.13.12
+sympy=1.14.0
+PASS quintic: displayed mod-5 and mod-23 irreducibility certificate
+PASS first layer Hurwitz count: exact weighted orbit count = 5
+PASS first layer: 18 exact coefficients and nonzero endpoints
+PASS Case II: ranks 16,17,11; seven conditions; quartic Bezout identity
+PASS Case I input: square, two charts, and common-quadratic structural division
+case_i_program_sha256=6722623b82dd61bad90e53c55881a353727a51d3d1c6263d59c78fc2bd82ebae
+PASS Case I A1=0 chart: direct characteristic-zero lift identity
+PASS Case I structural core: basis=23 quotient=52
+quotient_basis=w*r^4,r^5,w^4*xi,w^3*r*xi,w^2*r^2*xi,w*r^3*xi,r^4*xi,w^3*xi^2,w^2*r*xi^2,w*r^2*xi^2,r^3*xi^2,w^2*xi^3,w*r*xi^3,r^2*xi^3,w*xi^4,r*xi^4,xi^5,w^4,w^3*r,w^2*r^2,w*r^3,r^4,w^3*xi,w^2*r*xi,w*r^2*xi,r^3*xi,w^2*xi^2,w*r*xi^2,r^2*xi^2,w*xi^3,r*xi^3,xi^4,w^3,w^2*r,w*r^2,r^3,w^2*xi,w*r*xi,r^2*xi,w*xi^2,r*xi^2,xi^3,w^2,w*r,r^2,w*xi,r*xi,xi^2,w,r,xi,1
+PASS Case I lucky reduction: mapped core and specialized ideal have the same 52 standard monomials
+PASS Case I multiplication matrix: shape 52 by 52
+multiplication_rank_mod_67=52
+PASS Case I structural lucky-reduction full-rank witness
+PASS Case I A1=0 chart: direct characteristic-zero lift identity
+PASS Case I structural core: basis=23 quotient=52
+PASS Case I structural direct characteristic-zero standard basis {1}

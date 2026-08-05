@@ -1,0 +1,67 @@
+% Human-readable certificate specification for Case II.
+% This file is supplementary material and is not input by the main article.
+
+\section*{Exact certificate for Case II}
+
+All arithmetic takes place in
+\[
+ K=\mathbb Q(\theta),\qquad
+ \theta^5-\theta^4-9\theta^3+\theta^2+24\theta-18=0.
+\]
+The power basis is ordered as
+\(1,\theta,\theta^2,\theta^3,\theta^4\).
+The file \texttt{data/exact\_certificate\_data.txt} is the normative exact
+coefficient table.  It contains no floating-point number.
+
+\subsection*{First-layer input}
+
+The table lists the coefficients of
+\[
+ a(t)=\sum_{i=0}^{7}a_it^i,
+ \qquad
+ b(t)=\sum_{j=0}^{10}b_jt^j,
+ \]
+with \(a_0=a_1=b_0=1\).  Direct multiplication in \(K[t]\) verifies
+\[
+ ab+t(2ab'-3a'b)=1.
+\]
+It also verifies \(a_7b_{10}\ne0\).  The primitive polynomial for \(\theta\)
+is irreducible over \(\mathbb Q\) by the two factorizations modulo \(5\) and
+\(23\) given in the article.
+
+\subsection*{Linear propagation}
+
+With the top coefficients normalized as in the article, exact row reduction
+over \(K\) gives ranks
+\[
+ 16,\qquad 17,\qquad 11
+\]
+for the three successive linear systems.  The final system has seven
+compatibility polynomials
+\[
+ q_i(u,w)=A_i(u)w+B_i(u)\qquad(1\leq i\leq7).
+\]
+Every monomial belongs to
+\(\{1,u,u^2,u^3,w,uw\}\).  The coefficient table lists all seven
+polynomials.
+
+\subsection*{Terminal identity}
+
+Define
+\[
+ h_{12}=A_1B_2-A_2B_1,
+ \qquad
+ h_{13}=A_1B_3-A_3B_1.
+\]
+The table lists these two quartics and two cubics \(S,T\in K[u]\).  The
+terminal certificate is
+\[
+ S h_{12}+T h_{13}=1.
+\]
+A source-independent check expands the left-hand side in
+\(\mathbb Q[\theta,u]\), replaces every \(\theta^5\) by
+\(\theta^4+9\theta^3-\theta^2-24\theta+18\), and compares the five
+power-basis coefficients.  The result is the constant polynomial \(1\).
+Thus \(h_{12}\) and \(h_{13}\) have no common zero, so the seven
+compatibility conditions cannot vanish simultaneously.  This excludes Case
+II before the last layer equation is used.

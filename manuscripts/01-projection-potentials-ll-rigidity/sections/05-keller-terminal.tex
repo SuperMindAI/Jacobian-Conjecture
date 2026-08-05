@@ -1,0 +1,153 @@
+\section{The root cover and the Keller terminal}
+\label{sec:keller-terminal}
+
+\subsection{Weighted resultant and cover identification}
+
+We complete the proof of Theorem~\ref{thm:ll-replacement}.  For the
+resultant convention used here,
+\begin{equation}
+ \Res_w(Q_w,Y-Q)
+ =d^d\prod_{Q_w(c)=0}(Y-Q(c)),
+\end{equation}
+where critical points are counted with their multiplicities as roots of
+\(Q_w\).  Indeed \(Q_w\) has leading coefficient \(d\) and
+\(Y-Q\) has \(w\)-degree \(d\).  Over \(X^\circ\), construction of the
+LL section gives the critical-value multiset prescribed by \(D\).
+Both
+\begin{equation}
+ d^{-d}\Res_w(Q_w,Y-Q)
+ \quad\text{and}\quad D(X,Y)
+\end{equation}
+are monic of \(Y\)-degree \(d-1\).  They agree on the dense open
+\(X^\circ\), hence agree in \(\C[X,Y]\).  This proves
+\eqref{eq:weighted-resultant}, including all multiplicities at special
+collisions.
+
+The map \(\Phi(X,w)=(X,Q(X,w))\) is finite of degree \(d\), because
+\(Q(X,w)-Y\) is monic in \(w\), and
+\begin{equation}
+ J\Phi=Q_w.
+\end{equation}
+Equation~\eqref{eq:weighted-resultant} shows that its branch-value support
+is
+\begin{equation}
+ T_+=\bigcup_{\rho_i>0}T_i.
+\end{equation}
+Thus \(\Phi^{-1}(U)\to U\) is finite étale.
+
+At \(X_*\), the positive-inertia meridian tuple of the root cover is the
+polynomial constellation selected from the actual tuple.  It agrees
+entry-by-entry with the nonidentity part of \(\boldsymbol g\).  When
+\(\rho_i=0\), the actual meridian has permutation index zero and is the
+identity.  The root map is unramified across \(T_i\), so the corresponding
+meridian is also the identity after \(T_i\) is removed from the base.
+Hence the two covers have the same images of every standard vertical
+meridian.  Presentation \eqref{eq:affine-zvk} says that those
+meridians generate \(\pi_1(U)\).  The two labeled monodromy
+representations therefore agree, and the classification of connected
+finite étale covers gives
+\begin{equation}
+ \Phi^{-1}(U)\simeq V
+\end{equation}
+over \(U\).  This proves \eqref{eq:cover-replacement} and
+Theorem~\ref{thm:ll-replacement}.
+
+\begin{corollary}[Minimal simple branching]\label{cor:minimal-simple}
+Suppose \(T\to\A^1_X\) is finite of reduced degree \(d-1\), and the
+\(d-1\) standard vertical meridians of a connected degree-\(d\) complement
+cover are transpositions.  Then the cover is the restriction of a
+polynomial root map \((X,w)\mapsto(X,Q(X,w))\).
+\end{corollary}
+
+\begin{proof}
+Every transposition has index one, so \eqref{eq:minimal-index} holds.
+\end{proof}
+
+\subsection{Exclusion of zero potential}
+
+\begin{theorem}[Zero-potential replacement and contradiction]
+\label{thm:zero-potential-replacement}
+Let
+\begin{equation}
+ F:\A^2\longrightarrow\A^2
+\end{equation}
+be a hypothetical nonproper plane Keller map of generic degree \(d>1\).
+For every nonzero target-linear coordinate \(X\),
+\begin{equation}
+ q(X)\geq1.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Assume \(q(X)=0\), and choose a determinant-one target mate \(Y\).
+Every component \(T_i\to\A^1_X\) is finite by
+Section~\ref{sec:leaf-topology}.  The proper-locus cover is connected of
+degree \(d\), and Corollary~\ref{cor:potential-identity} gives
+\begin{equation}
+ \sum_i n_i(X)\rho_i=d-1.
+\end{equation}
+Theorem~\ref{thm:ll-replacement} therefore constructs a root map
+\begin{equation}
+ \Phi:\A^2_{X,w}\to\A^2_{X,Y}
+\end{equation}
+whose restriction over \(U=\A^2\setminus\cS_F\) is the proper-locus
+cover of \(F\).
+
+Let \(L\) be the common function field of these covers, and let \(B\) be
+the integral closure of \(\C[X,Y]\) in \(L\).  The ring
+\(\C[X,w]\) is finite over \(\C[X,Y]\), by the monic equation
+\begin{equation}
+ Q(X,w)-Y=0,
+\end{equation}
+and is integrally closed.  It has fraction field \(L\) by the cover
+identification, and hence
+\begin{equation}
+ B\simeq\C[X,w].
+\end{equation}
+Zariski Main factors \(F\) as
+\begin{equation}
+ \A^2_S
+ \mathop{\lhook\joinrel\longrightarrow}^{j}
+ \Spec B\simeq\A^2_{X,w}
+ \mathop{\longrightarrow}^{\Phi}
+ \A^2_{X,Y},
+\end{equation}
+where \(j\) is an open immersion.  In particular \(j\) is an injective
+polynomial self-map of \(\A^2\).  The Ax--Grothendieck theorem makes
+\(j\) an automorphism \cite{Ax1968}.  The chain rule now gives
+\begin{equation}
+ JF=(Q_w\circ j)Jj.
+\end{equation}
+Here \(Jj\in\C^\times\), whereas \(Q_w\) has positive \(w\)-degree
+\(d-1\).  Thus the right side is nonconstant, contradicting the Keller
+equation.
+\end{proof}
+
+\begin{corollary}[Coordinate-minimized potential]
+\label{cor:coordinate-potential}
+For a hypothetical nonproper plane Keller map,
+\begin{equation}
+ q_{\mathrm{coord}}(F)=
+ \min_{X\ \mathrm{a\ polynomial\ target\ coordinate}}q(X)\geq1.
+ \label{eq:q-coordinate}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+If \(\Psi\) is a polynomial automorphism of the target, then
+\(\Psi\circ F\) is again Keller, up to a nonzero constant rescaling of
+the Jacobian.  Apply Theorem~\ref{thm:zero-potential-replacement} to every
+linear coordinate in the \(\Psi\)-frame.  Conversely, a polynomial target
+coordinate is by definition a component of some target automorphism.
+The number \(q(X)\) is independent of the chosen mate: two mates differ,
+on each \(X\)-fibre, by a nonzero affine rescaling and addition of a
+function of \(X\), which preserves the pole ends.
+\end{proof}
+
+\begin{remark}\label{rem:positive-gate}
+Theorem~\ref{thm:zero-potential-replacement} is a terminal theorem, not a
+descent theorem.  It shows that a coordinate of potential zero cannot
+occur; it does not show that a hypothetical counterexample can be
+transformed to such a coordinate.  In particular, the minimum in
+\eqref{eq:q-coordinate} can be a positive integer.
+\end{remark}

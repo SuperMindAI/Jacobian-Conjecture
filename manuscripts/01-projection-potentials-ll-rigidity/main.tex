@@ -1,0 +1,64 @@
+\documentclass{aomart}
+
+\input{preamble}
+
+\title[Projection potentials for Keller maps]{Projection potentials and Lyashko--Looijenga rigidity for plane Keller maps}
+\input{author-metadata}
+
+\subject{primary}{msc2020}{14R15}
+\subject{secondary}{msc2020}{14H30}
+\subject{secondary}{msc2020}{57M12}
+\keyword{Jacobian conjecture}
+\keyword{nonproper value set}
+\keyword{Lyashko--Looijenga map}
+\keyword{braid monodromy}
+\keyword{finite étale cover}
+
+\begin{document}
+
+\begin{abstract}
+Let \(F:\mathbb A^2_{\mathbb C}\to\mathbb A^2_{\mathbb C}\) be a
+polynomial map with nonzero constant Jacobian and generic degree \(d>1\).
+For every target-linear coordinate \(H\), we define a nonnegative
+projection potential \(q(H)\) from the genus and pole ends of a general
+\(H\)-leaf.  In terms of the inertia excesses \(\rho_i\) of the deleted
+divisors over the nonproper value set, we prove the exact identity
+\[
+ q(H)=\sum_i\deg(H|_{T_i})\rho_i-(d-1).
+\]
+It equals the cycle rank of an inertia incidence hypergraph and satisfies
+an exact wall-crossing formula under change of target direction.  We then
+prove that \(q(H)=0\) is impossible.  The proof reconstructs the
+proper-locus cover as a polynomial root cover by a weighted, stratified
+Lyashko--Looijenga argument retaining arbitrary inertia profiles and exact
+sheet markings; Zariski Main, Ax--Grothendieck, and the chain rule give the
+contradiction.  Consequently every polynomial target coordinate has
+positive potential.  Combining this with a common direction at infinity,
+the known generic-degree-at-most-five theorem, and two exhaustive finite
+Hurwitz calculations yields \(b_1(H^{-1}(h))\geq9\) for a general linear
+leaf.  These are necessary conditions only; the positive-potential sector
+remains uncontrolled and the plane Jacobian conjecture remains open.
+\end{abstract}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-leaf-topology}
+\input{sections/03-projection-potential}
+\input{sections/04-stratified-ll-replacement}
+\input{sections/05-keller-terminal}
+\input{sections/06-low-betti-atlas}
+\input{sections/07-computation-and-scope}
+
+\subsection*{AI-assistance disclosure}
+
+\begingroup\footnotesize
+This manuscript was completed autonomously by GPT-5.6-Sol Max with
+computer-assisted formalization, proof development, and verification.  Human
+involvement was limited to intermediate feedback.
+\par\endgroup
+
+\bibliographystyle{aomplain}
+\bibliography{references}
+
+\end{document}

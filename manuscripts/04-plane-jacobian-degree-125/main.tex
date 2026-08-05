@@ -1,0 +1,64 @@
+\documentclass{aomart}
+
+\input{preamble}
+
+\title[Degree of a possible counterexample]{The degree of a possible counterexample to the plane Jacobian conjecture is at least 125}
+\input{author-metadata}
+
+\subject{primary}{msc2020}{14R15}
+\subject{secondary}{msc2020}{13P10}
+\subject{secondary}{msc2020}{14Q20}
+\keyword{Jacobian conjecture}
+\keyword{Keller map}
+\keyword{Newton polygon}
+\keyword{Gröbner basis}
+\keyword{computer-assisted proof}
+
+\begin{document}
+
+\begin{abstract}
+Guccione, Guccione, Horruitiner, and Valqui proved that a hypothetical
+counterexample to the plane Jacobian conjecture has maximum component degree
+at least \(125\), with the possible exceptions of the degree pairs
+\((72,108)\) and \((108,72)\).  They reduced the remaining pair to two
+explicit Newton-support configurations in \(\Bbbk[x,x^{-1},y]\) with
+Jacobian bracket \(x^2\).  We exclude both.  After \(t=xy^2\), the bracket
+equation becomes an exact triangular system of ordinary differential
+equations.  Its first layer has exactly five normalized solutions, conjugate
+over \(\mathbb Q(\theta)\), where
+\(\theta^5-\theta^4-9\theta^3+\theta^2+24\theta-18=0\).
+In one support, two quartic compatibility polynomials have an exact Bézout
+identity.  In the other, a square relation among nine polynomials forces a
+hyperplane.  A direct characteristic-zero identity closes one chart.  On the
+other, four special-fibre equations factor as four pairwise nonproportional
+affine-linear forms times one common quadratic.  Three residual generators
+define a 52-dimensional quotient; checked lucky reduction modulo 67 makes
+multiplication by the fourth invertible and proves characteristic-zero unit
+membership.  Thus every noninvertible plane Keller map over an algebraically
+closed field of characteristic zero has maximum component degree at least
+\(125\).  This exact finite exclusion does not settle the conjecture in
+higher degrees.
+\end{abstract}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-small-degree-reduction}
+\input{sections/03-layer-equations}
+\input{sections/04-first-layer-quintic}
+\input{sections/05-case-ii}
+\input{sections/06-case-i}
+\input{sections/07-certification-and-scope}
+
+\subsection*{AI-assistance disclosure}
+
+\begingroup\footnotesize
+This manuscript was completed autonomously by GPT-5.6-Sol Max with
+computer-assisted formalization, proof development, and verification.  Human
+involvement was limited to intermediate feedback.
+\par\endgroup
+
+\bibliographystyle{aomplain}
+\bibliography{references}
+
+\end{document}

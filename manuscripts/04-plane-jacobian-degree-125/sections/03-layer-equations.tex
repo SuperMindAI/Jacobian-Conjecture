@@ -1,0 +1,158 @@
+\section{The one-variable layer equations}
+\label{sec:layers}
+
+All calculations in the proof come from one coefficient formula.  We derive
+it before making any normalization.
+
+\begin{lemma}[Layer convolution]
+\label{lem:layer-convolution}
+Put \(t=xy^2\), and let
+\[
+ P=\sum_r y^rP_r(t),\qquad
+ Q=\sum_s y^sQ_s(t)
+\]
+be finite Laurent sums.  Then the coefficient polynomial attached to
+\(y^{r+s+1}\) in \([P,Q]\) is
+\[
+ sP_r'(t)Q_s(t)-rP_r(t)Q_s'(t).
+\]
+\end{lemma}
+
+\begin{proof}
+For a one-variable polynomial \(H\),
+\[
+ \partial_x\bigl(y^rH(t)\bigr)=y^{r+2}H'(t),\qquad
+ \partial_y\bigl(y^rH(t)\bigr)
+ =y^{r-1}\bigl(rH(t)+2tH'(t)\bigr).
+\]
+Substitution in the Jacobian bracket cancels the two terms containing
+\(2tP_r'Q_s'\), leaving the displayed expression.
+\end{proof}
+
+Since
+\[
+ x^\alpha y^\beta=t^\alpha y^{\beta-2\alpha},
+\]
+the \(t\)-degree range of a slice is obtained simply by intersecting its
+Newton polygon with the corresponding lattice line
+\(\beta-2\alpha=\text{constant}\).  This gives all the ranges used below.
+
+For Case II, the polygon slices give
+\[
+\begin{aligned}
+ P&=y^{-2}A(t)+y^{-1}C(t)+D(t),\\
+ Q&=y^{-3}B(t)+y^{-2}E(t)+y^{-1}F(t)+G(t),
+\end{aligned}
+\tag{3.1}\label{eq:case-II-slices}
+\]
+with degree intervals
+\[
+\begin{array}{c|ccccccc}
+ &A&C&D&B&E&F&G\\ \hline
+\text{least \(t\)-degree}&1&1&0&2&2&1&0\\
+\text{greatest \(t\)-degree}&8&8&8&12&12&12&12.
+\end{array}
+\tag{3.2}\label{eq:case-II-ranges}
+\]
+
+\begin{proposition}[Case-II differential system]
+\label{prop:case-II-ODE}
+Under \eqref{eq:case-II-ranges}, the equation \([P,Q]=x^2\) is equivalent
+to
+\begin{align}
+ 2AB'-3A'B&=t^2, \tag{E0}\label{eq:E0}\\
+ 2(AE'-A'E)+CB'-3C'B&=0, \tag{E1}\label{eq:E1}\\
+ 2AF'-A'F+CE'-2C'E-3D'B&=0, \tag{E2}\label{eq:E2}\\
+ 2AG'+CF'-C'F-2D'E&=0, \tag{E3}\label{eq:E3}\\
+ CG'-D'F&=0. \tag{E4}\label{eq:E4}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Apply Lemma~\ref{lem:layer-convolution} to the seven slices in
+\eqref{eq:case-II-slices}.  The five possible output powers are
+\(y^{-4},\ldots,y^0\).  Since \(x^2=t^2y^{-4}\), their coefficients are
+respectively \eqref{eq:E0}--\eqref{eq:E4}.
+\end{proof}
+
+There is a useful compact form.  With a formal slice variable \(z\), put
+\[
+ p(t,z)=A+zC+z^2D,\qquad
+ q(t,z)=B+zE+z^2F+z^3G.
+\]
+Then \eqref{eq:E0}--\eqref{eq:E4} are exactly the coefficients of
+\[
+ 2pq_t-3p_tq+z(p_tq_z-p_zq_t)=t^2.
+\tag{3.3}\label{eq:compact}
+\]
+
+\begin{lemma}[Top-edge normalization]
+\label{lem:top-edge}
+Every solution with either Newton polygon in
+Proposition~\ref{prop:residual-supports} may be normalized so that
+\[
+\begin{aligned}
+ (A_8,C_8,D_8)&=A_8(1,2,1),\\
+ (B_{12},E_{12},F_{12},G_{12})&=B_{12}(1,3,3,1),
+\end{aligned}
+\tag{3.4}\label{eq:top-normalization}
+\]
+where \(A_8B_{12}\ne0\).
+\end{lemma}
+
+\begin{proof}
+Take the coefficient of the highest \(t\)-degree in
+\eqref{eq:compact}.  If \(p_8(z)\) and \(q_{12}(z)\) denote the leading
+coefficient polynomials, then
+\[
+ 2p_8q_{12}'-3p_8'q_{12}=0.
+\]
+Unique factorization in \(\K[z]\) gives
+\[
+ p_8=\kappa h^2,\qquad q_{12}=\lambda h^3.
+\]
+The polygon vertices imply that \(p_8\) has degree two and nonzero constant
+and leading coefficients; hence \(h=u+vz\) with \(uv\ne0\).
+A transparent form of the remaining scaling is
+\[
+ x\longmapsto c^{-2}x,\qquad y\longmapsto cy.
+\]
+It fixes \(t=xy^2\).  Multiplying the transformed \(P\) by \(c^2\) and the
+transformed \(Q\) by \(c^3\) leaves the lowest slices \(A,B\) unchanged and
+restores the bracket \(x^2\); it multiplies the \(i\)-th positive slice by
+\(c^i\).  Choosing
+\(c=u/v\) therefore sets \(v/u=1\) without changing the normalized first
+layer.  Expanding \((1+z)^2\) and \((1+z)^3\) gives
+\eqref{eq:top-normalization}.
+\end{proof}
+
+For Case I it is convenient to number slices from the lowest edge:
+\[
+ P=y^{-2}\sum_{i=0}^{10}p_i(t)y^i,\qquad
+ Q=y^{-3}\sum_{j=0}^{15}q_j(t)y^j.
+\tag{3.5}\label{eq:case-I-slices}
+\]
+The integer slices of the two polygons are
+\[
+\begin{array}{c|c}
+\text{slice}&\text{\(t\)-degrees}\\ \hline
+p_0,p_1&1,\ldots,8\\
+p_2&0,\ldots,8\\
+p_i,\ 3\le i\le10&0,\ldots,10-i\\ \hline
+q_0,q_1&2,\ldots,12\\
+q_2&1,\ldots,12\\
+q_3&0,\ldots,12\\
+q_j,\ 4\le j\le15&0,\ldots,15-j.
+\end{array}
+\tag{3.6}\label{eq:case-I-ranges}
+\]
+Lemma~\ref{lem:layer-convolution} now says that the coefficient at total
+slice \(m=i+j\) is
+\[
+ L_m:=\sum_{i+j=m}
+ \bigl((2-i)p_iq_j'+(j-3)p_i'q_j\bigr).
+\tag{3.7}\label{eq:Lm}
+\]
+Once slices below \(m\) are known, \(L_m=0\) is linear in the new pair
+\((p_m,q_m)\).  This triangularity is the basis of the Case-I
+certificate.

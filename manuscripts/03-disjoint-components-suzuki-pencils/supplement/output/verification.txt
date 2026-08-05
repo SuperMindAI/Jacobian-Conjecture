@@ -1,0 +1,9 @@
+Paper 3 finite-certificate verification: PASS
+retained relation rows d=2,...,9: 0,0,8,0,0,0,16,162
+degree 4 normalized/raw/peripheral/coherent: 8/72/8/0
+degree 8 normalized/raw/peripheral/coherent: 16/3600/16/0
+degree 9 normalized relation tuples: 162
+degree 9 fixed pages / Euler minimum: 6 / 8
+certified finite degree range: 2 through 9
+all-degree theorem certified by this program: no
+JC2 conclusion: none

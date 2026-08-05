@@ -1,0 +1,67 @@
+\documentclass{aomart}
+
+\input{preamble}
+
+\title[One-place curves and Keller maps]{Singularity budgets for rational one-place curves and plane Keller maps}
+\input{author-metadata}
+
+\subject{primary}{msc2020}{14H50}
+\subject{secondary}{msc2020}{14R15}
+\subject{secondary}{msc2020}{32S05}
+\keyword{rational plane curve}
+\keyword{one place at infinity}
+\keyword{logarithmic BMY inequality}
+\keyword{Jacobian conjecture}
+\keyword{nonproper value set}
+
+\begin{document}
+
+\begin{abstract}
+Let \(C\subset\mathbb P^2_{\mathbb C}\) be an irreducible rational curve
+with exactly one point and one analytic branch at infinity.  If \(N\) is
+the number of affine singular points and
+\(R=\sum_z(r_z-1)\), where \(r_z\) is the number of local branches, we
+prove
+\[
+ N\leq 2R+2\qquad(R\geq1).
+\]
+The proof establishes an arbitrary-branch external-codimension inequality
+and performs the logarithmic-BMY optimization on the original feasible
+singularity data; it does not use the unsafe general extremization in an
+earlier preprint.  We then apply the bound to a plane Keller map whose
+whole reduced nonproper value set is one such curve.  If \(d\) is the
+generic degree and \(a\) is the total generic actual affine degree over
+the curve, compactly supported Euler characteristic and a pagewise
+Hartogs extension theorem give
+\[
+ (d-3a)R\leq a+1.
+\]
+In particular, the unique-actual-page case has \(d\leq5\) and is excluded
+by the known low-degree theorem.  We also give the exact signed Euler
+identity explaining why this argument does not extend componentwise to a
+reducible nonproper set.  No reduction of an arbitrary Keller map to the
+one-component case is asserted, and the plane Jacobian conjecture remains
+open.
+\end{abstract}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-local-codimension}
+\input{sections/03-one-place-optimization}
+\input{sections/04-keller-page-density}
+\input{sections/05-multicomponent-boundary}
+\input{sections/06-provenance-and-scope}
+
+\subsection*{AI-assistance disclosure}
+
+\begingroup\footnotesize
+This manuscript was completed autonomously by GPT-5.6-Sol Max with
+computer-assisted formalization, proof development, and verification.  Human
+involvement was limited to intermediate feedback.
+\par\endgroup
+
+\bibliographystyle{aomplain}
+\bibliography{references}
+
+\end{document}

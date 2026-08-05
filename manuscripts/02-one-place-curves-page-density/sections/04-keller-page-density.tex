@@ -1,0 +1,118 @@
+\section{Page density over one nonproper component}
+\label{sec:page-density}
+
+We now prove Theorem~\ref{thm:intro-page-density}.  The distinction between
+an actual affine page and a sheet in a finite normalization is essential.
+A normalization sheet may be unramified, and therefore inertia-fixed, while
+its generic point is absent from the affine source.
+
+Let \(C\) be the whole reduced nonproper value set and put
+\[
+ E=F^{-1}(C).
+\]
+For \(c\in C\), let \(n_c=\#F^{-1}(c)\).  If \(a\) is the total generic
+actual residue degree of \(E\to C\), then
+\[
+ 0\leq n_c\leq a,
+ \qquad
+ \lambda_c=a-n_c,
+ \qquad
+ \Lambda=\sum_{c\in C}\lambda_c.
+\]
+Only finitely many \(\lambda_c\) are nonzero.  Since the normalization of
+\(C\) is \(\A^1\), normalization gluing gives
+\begin{equation}
+ \chi_c(C)=1-R,
+ \qquad
+ R=\sum_{c\in C}(r_c-1)=b_1(C).                    \label{eq:curve-euler-R}
+\end{equation}
+Constructible integration of the fibres of \(E\to C\) therefore gives
+\begin{equation}
+ \chi_c(E)=a(1-R)-\Lambda.                            \label{eq:E-euler}
+\end{equation}
+On the proper locus, the map
+\[
+ \A^2\setminus E\longrightarrow\A^2\setminus C
+\]
+is finite étale of degree \(d\).  Additivity and multiplicativity of
+compactly supported Euler characteristic yield
+\begin{equation}
+ 1-\chi_c(E)=d\bigl(1-\chi_c(C)\bigr)=dR.             \label{eq:proper-euler}
+\end{equation}
+Combining \eqref{eq:E-euler} and \eqref{eq:proper-euler} gives the exact
+loss identity
+\begin{equation}
+ \Lambda=(d-a)R+a-1.                                  \label{eq:sheet-loss}
+\end{equation}
+
+The support of this loss is controlled page by page.
+
+\begin{lemma}[Smooth-support extension]
+\label{lem:smooth-support-extension}
+If \(c\) is a smooth point of the whole support \(C\), then
+\(n_c=a\).  Equivalently, no actual geometric residue sheet is lost at a
+smooth point of \(C\).
+\end{lemma}
+
+\begin{proof}
+Work over the strict Henselization \(T\) of the regular local target at
+\(c\), and choose a parameter \(h\) cutting out \(C\).  Take the finite
+normalization in the function-field cover.  After a tame Kummer base change
+\(h=s^M\), with \(M\) divisible by every local inertia order, normalize
+again.  Abhyankar's lemma and purity make the resulting cover finite étale
+over a strictly Henselian regular two-dimensional local scheme; hence it is
+a disjoint union of copies of \(\operatorname{Spec}T\).
+
+Consider one geometric copy belonging generically to an actual unramified
+page.  Its intersection with the inverse image of the affine source is
+clopen and affine.  It contains both the generic open \(D(h)\) and the
+generic point of \(V(h)\).  If it omitted the closed point, it would be
+exactly the punctured spectrum
+\(\operatorname{Spec}T\setminus\{\mathfrak m_T\}\).  Normal depth-two
+Hartogs gives
+\[
+ \Gamma(\operatorname{Spec}T\setminus\{\mathfrak m_T\},\mathcal O)=T.
+\]
+Were the punctured spectrum affine, it would consequently be
+\(\operatorname{Spec}T\), contradicting the missing closed point.  Thus the copy also
+contains the closed point.  Applying this argument to every geometric
+residue sheet proves \(n_c=a\).
+\end{proof}
+
+It follows that every nonzero \(\lambda_c\) is supported at an affine
+singularity of \(C\).  Since \(\lambda_c\leq a\),
+\begin{equation}
+ \Lambda\leq aN.                                        \label{eq:loss-supported}
+\end{equation}
+If \(F\) is noninvertible, Chau's theorem that the whole nonproper value
+set is not simply connected gives \(R\geq1\)
+\cite{Chau2003Remarks}.  Theorem~\ref{thm:intro-branch-budget},
+\eqref{eq:sheet-loss}, and \eqref{eq:loss-supported} now imply
+\[
+ (d-a)R+a-1=\Lambda\leq aN\leq a(2R+2).
+\]
+Rearrangement proves
+\[
+ (d-3a)R\leq a+1,
+ \qquad
+ d\leq3a+\left\lfloor\frac{a+1}{R}\right\rfloor.
+\]
+This proves Theorem~\ref{thm:intro-page-density}.
+
+\begin{corollary}[Unique actual page]
+\label{cor:unique-page}
+Under the hypotheses of Theorem~\ref{thm:intro-page-density}, if \(a=1\)
+then \(d\leq5\).  Consequently no noninvertible Keller map lies in this
+sector.
+\end{corollary}
+
+\begin{proof}
+The density inequality becomes \((d-3)R\leq2\), and \(R\geq1\), so
+\(d\leq5\).  The last assertion is the degree-at-most-five theorem of
+\.{Z}o\l{}\k{a}dek \cite{Zoladek2008}.
+\end{proof}
+
+The integer \(a\) is not the size of an inertia fixed set.  It counts only
+those residue sheets whose corresponding height-one primes are present in
+the affine source.  Deleted unramified pages contribute fixed letters to
+local monodromy but do not contribute to \(a\).

@@ -1,0 +1,172 @@
+% Human-readable certificate specification for Case I.
+% This file is supplementary material and is not input by the main article.
+
+\section*{Exact certificate for Case I}
+
+Put
+\[
+ K=\mathbb Q(\theta),\qquad
+ \theta^5-\theta^4-9\theta^3+\theta^2+24\theta-18=0.
+\]
+The file \texttt{data/case\_i\_compatibility\_data.txt} records the original
+\(a_1=1\) normalization, while
+\texttt{data/case\_i\_structural\_data.txt} records the losslessly
+height-reduced normalization used by the terminal proof.  The latter is the
+normative exact sparse table below.  A row
+\[
+ (e_1,\ldots,e_n):c
+\]
+denotes the term \(cX_1^{e_1}\cdots X_n^{e_n}\), with \(c\) written in the
+power basis \(1,\theta,\ldots,\theta^4\).  The table contains no
+floating-point number.
+
+\subsection*{Nine necessary equations}
+
+After the source scaling described below, exact left-kernel propagation from
+the layer convolution through total slices \(m=1,\ldots,7\) gives
+\[
+ F_1,\ldots,F_9\in K[u,w,r,s,v].
+\]
+The parameter order in the structural sparse table is exactly
+\((u,w,r,s,v)\), and the monomial order is degree reverse lexicographic.
+Their degree and support-size pairs are
+\[
+ (5,22),(6,35),(6,35),(5,23),(7,52),
+ (7,52),(7,52),(6,45),(5,23).
+\]
+Every full Case-I solution specializes the five parameters to a common zero
+of these nine polynomials.  No parameter polynomial is inverted in their
+construction.
+
+The original first-layer coefficients satisfy \(a_6a_7\ne0\).  The lossless
+source rescaling \(t\mapsto(a_6/a_7)t\) makes \(a_6=a_7\).  The nine
+polynomials above are regenerated after this rescaling; all subsequent
+generator normalizations and their nonzero divisors are recorded there
+exactly.
+
+\subsection*{Square and hyperplane}
+
+The table records \(c,\alpha,\lambda_3,\lambda_6\in K\), with \(c\ne0\),
+for which
+\[
+ F_9-\frac49F_1
+ =c\left(u-\frac23w+\frac13s+\alpha\right)^2.
+\]
+Set
+\[
+ \widehat F_3=F_3-\lambda_3F_2,
+ \qquad
+ \widehat F_6=F_6-\lambda_6F_5,
+\]
+and substitute \(s=-3u+2w-3\alpha\) in
+\((F_1,F_2,\widehat F_3,F_5,\widehat F_6)\).  Substitution removes \(s\)
+from the coefficient ring, which is then \(K[u,w,r,v]\).  The resulting
+polynomials \(H_i=A_iv+B_i\) are linear in \(v\), and
+\[
+ A_1=a(u-u_0),\qquad a\in K^\times.
+\]
+All constants in these transformations are printed in the exact sparse
+table.
+
+\subsection*{Closed chart}
+
+On \(A_1=0\), set \(u=u_0\) and
+\[
+ J_i(w,r,v)=H_i(u_0,w,r,v).
+\]
+The table lists the five \(J_i\), with degree and support-size pairs
+\[
+ (2,5),(3,9),(3,9),(3,11),(3,11).
+\]
+The direct lifting certificate is a column
+\((C_1,\ldots,C_5)^{\mathsf T}\) over \(K[w,r,v]\) satisfying
+\[
+ \sum_{i=1}^{5}C_iJ_i=1.
+\]
+
+\subsection*{Open chart}
+
+For \(2\leq i\leq5\), put
+\[
+ R_i=A_1B_i-A_iB_1.
+\]
+After the two exact scalar row operations recorded in the table, translate
+\(\xi=u-u_0\).  The resulting four polynomials
+\(\widetilde S_2,\ldots,\widetilde S_5\in K[\xi,w,r]\) are listed in the
+table and have degree and support-size pairs
+\[
+ (7,30),(6,29),(8,40),(7,39).
+\]
+
+After multiplication by the four nonzero field scalars recorded in the
+structural table, exact specialization at \(\xi=0\) gives
+\[
+ \widetilde S_i(0,w,r)=\ell_i(w,r)g(w,r)
+ \qquad(2\leq i\leq5),
+\]
+where \(g\) is a five-term quadratic and the four \(\ell_i\) are pairwise
+nonproportional affine-linear forms.  Their degree and support-size pairs are
+\[
+ (2,5)\quad\hbox{for }g,
+ \qquad
+ (1,2),(1,2),(1,3),(1,3)\quad\hbox{for the }\ell_i.
+\]
+The sparse table prints one exact nonzero coefficient minor for each of the
+six pairs of affine-linear forms.
+
+Write
+\[
+ \ell_2=a_2'w+b_2',\qquad
+ \ell_3=a_3'w+b_3',\qquad
+ \delta=a_3'b_2'-a_2'b_3'.
+\]
+The structural table records the exact nonzero coefficient \(\delta\).  Set
+\[
+ G=\frac{a_3'\widetilde S_2-a_2'\widetilde S_3}{\delta},
+ \qquad
+ V_i=\frac{\widetilde S_i-\ell_iG}{\xi}.
+\]
+All four numerators are exactly divisible by \(\xi\), and direct expansion
+checks
+\[
+ \widetilde S_i=\ell_iG+\xi V_i,
+ \qquad a_3'V_2=a_2'V_3.
+\]
+Thus the four polynomials \(G,V_2,V_4,V_5\) suffice for the structural
+terminal.  Their degree and support-size pairs are
+\[
+ (7,28),(6,35),(7,47),(6,46).
+\]
+Let \(T_1,T_2,T_3,T_4\) be the four nonzero scalar normalizations of
+\(G,V_2,V_4,V_5\) recorded in the table.  The closed chart uses degree
+reverse lexicographic order on \((w,r,v)\), and the open structural terminal
+uses the same order on \((w,r,\xi)\).  The exact reduced standard basis of
+\((T_1,T_2,T_3)\) has 23 elements; its quotient has dimension 52 over \(K\),
+with the 52 standard monomials printed by the self-checking input.
+
+The quintic remains irreducible modulo 67.  Every coefficient of the exact
+core basis and of \(T_4\) is 67-integral.  After reduction, both the leading
+monomial ideal of the mapped 23-element basis and the recomputed specialized
+initial ideal have exactly the same 52 standard monomials.  Thus the mapped
+basis remains a standard basis, and the associated integral model is free on
+those monomials.  The \(52\)-by-\(52\) matrix of multiplication by
+\(\overline T_4\) has exact rank 52.  Therefore the characteristic-zero
+multiplication determinant is nonzero, \(T_4\) is a unit in the core
+quotient, and
+\[
+ 1\in(T_1,T_2,T_3,T_4)=(G,V_2,V_4,V_5).
+\]
+A separate direct characteristic-zero standard-basis computation returns
+\(\{1\}\); the optional direct lift is retained only as a resource-intensive
+redundant audit.
+
+Multiplication of this unit-ideal membership by \(\xi\), followed by the four
+displayed division identities, proves
+\[
+ \xi\in(\widetilde S_2,\widetilde S_3,
+          \widetilde S_4,\widetilde S_5).
+\]
+Consequently the open chart \(\xi\ne0\) is empty.  The two charts exhaust
+\(A_1=0\) and \(A_1\ne0\).  Hence the nine compatibility polynomials have no
+geometric common zero, and the weak Nullstellensatz gives
+\((F_1,\ldots,F_9)=K[u,w,r,s,v]\).
