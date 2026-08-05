@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An English research essay explaining the exact exclusion that raises the degree frontier for a plane Jacobian counterexample to 125.">
+  <meta name="theme-color" content="#182322">
+  <link rel="canonical" href="https://supermindai.github.io/Jacobian-Conjecture/papers/04-degree-125.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <title>The Degree-125 Frontier · SuperMind</title>
+</head>
+<body class="essay-page">
+  <a class="skip-link" href="#essay-content">Skip to the essay</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../" target="_blank" rel="noopener noreferrer" aria-label="Open the SuperMind manuscript collection">
+        <span class="wordmark-symbol" aria-hidden="true">J</span>
+        <span>SuperMind</span>
+      </a>
+      <nav aria-label="Essay navigation">
+        <a href="../" target="_blank" rel="noopener noreferrer">Collection <span aria-hidden="true">↗</span></a>
+        <a href="../publication/04-plane-jacobian-degree-125.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/04-plane-jacobian-degree-125" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="essay-content">
+    <article>
+      <header class="essay-hero">
+        <div class="shell essay-hero-inner">
+          <p class="eyebrow">Paper IV · Newton polygons and exact algebra</p>
+          <h1>The degree of a possible counterexample is <em>at least 125</em></h1>
+          <p class="essay-deck">
+            Two explicit Newton-support configurations were the only
+            exceptions below 125. Exact layer equations, a Bézout identity,
+            and a characteristic-zero determinant close both.
+          </p>
+          <div class="essay-meta">
+            <span>SuperMind</span>
+            <span>3 August 2026</span>
+            <span>Research essay</span>
+          </div>
+          <div class="hero-actions essay-actions">
+            <a class="button button-primary" href="../publication/04-plane-jacobian-degree-125.pdf" target="_blank" rel="noopener noreferrer">Open the paper <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/04-plane-jacobian-degree-125" target="_blank" rel="noopener noreferrer">Inspect the source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </header>
+
+      <div class="shell essay-layout">
+        <aside class="essay-toc" aria-label="On this page">
+          <p class="section-kicker">On this page</p>
+          <ol>
+            <li><a href="#frontier">The remaining frontier</a></li>
+            <li><a href="#result">The theorem</a></li>
+            <li><a href="#layers">Layer reduction</a></li>
+            <li><a href="#certificates">Exact certificates</a></li>
+            <li><a href="#boundary">Truth boundary</a></li>
+          </ol>
+        </aside>
+
+        <div class="essay-content">
+          <section id="frontier">
+            <p class="section-kicker">The remaining frontier</p>
+            <h2>Two degree pairs, two Laurent supports</h2>
+            <p>
+              Earlier Newton-polygon work proved that a hypothetical plane
+              Keller counterexample must have maximum component degree at
+              least 125, except possibly for the ordered pairs
+              <span class="math">(72,108)</span> and
+              <span class="math">(108,72)</span>. The first pair was reduced
+              losslessly to two explicit Laurent-polynomial support
+              configurations with bracket
+              <span class="math">[P,Q]=x<sup>2</sup></span>; transposition
+              covers the second.
+            </p>
+            <p>
+              The paper begins exactly at this finite residual frontier. It
+              does not assume that arbitrary degree can be returned to those
+              supports.
+            </p>
+          </section>
+
+          <section id="result">
+            <p class="section-kicker">The theorem</p>
+            <h2>The last exceptions below 125 do not exist</h2>
+            <div class="theorem-box">
+              <p class="theorem-label">Maximum component degree</p>
+              <p class="display-math">F noninvertible Keller
+                &nbsp;⟹&nbsp; max{deg P, deg Q} ≥ 125.</p>
+              <p>
+                The statement holds over every algebraically closed field of
+                characteristic zero. In particular, neither
+                <span class="math">(72,108)</span> nor its transpose can be
+                the degree pair of a counterexample.
+              </p>
+            </div>
+          </section>
+
+          <section id="layers">
+            <p class="section-kicker">Layer reduction</p>
+            <h2>A two-variable bracket becomes a triangular ODE system</h2>
+            <p>
+              Set <span class="math">t=xy<sup>2</sup></span>. In each residual
+              support, the Laurent pair decomposes into finitely many
+              one-variable slices. Direct differentiation turns the bracket
+              equation into a triangular sequence of polynomial ordinary
+              differential equations.
+            </p>
+            <ol class="proof-steps">
+              <li>
+                <strong>Classify the first layer.</strong>
+                It defines a degree-21 Belyi map. An exact Hurwitz count gives
+                five normalized solutions, precisely the conjugates of a
+                point over the quintic field defined by
+                <span class="math">θ<sup>5</sup>−θ<sup>4</sup>−9θ<sup>3</sup>+θ<sup>2</sup>+24θ−18=0</span>.
+              </li>
+              <li>
+                <strong>Propagate the triangular layers.</strong>
+                Once a first-layer conjugate is fixed, subsequent equations
+                are solved exactly over <span class="math">Q(θ)</span> until
+                only finite compatibility polynomials remain.
+              </li>
+              <li>
+                <strong>Close Case II.</strong>
+                Two terminal quartics admit explicit cubic Bézout
+                multipliers. Their polynomial identity proves that they have
+                no common zero.
+              </li>
+              <li>
+                <strong>Split Case I into exhaustive charts.</strong>
+                A square identity among nine compatibility polynomials forces
+                a hyperplane. The closed coefficient chart has a direct
+                characteristic-zero unit identity; the open chart has a
+                smaller structural certificate.
+              </li>
+            </ol>
+          </section>
+
+          <section id="certificates">
+            <p class="section-kicker">Exact certificates</p>
+            <h2>What the rank-52 calculation actually proves</h2>
+            <p>
+              On the open chart at the special fibre, four equations factor
+              as four pairwise nonproportional affine-linear forms times one
+              common five-term quadratic. Dividing out that common part gives
+              four residual generators. The first three have a 23-element
+              characteristic-zero standard basis and a 52-dimensional
+              quotient.
+            </p>
+            <p>
+              Reduction modulo 67 is first checked to preserve the same 52
+              standard monomials. Multiplication by the fourth residual then
+              has full rank 52. Therefore a specified characteristic-zero
+              multiplication determinant has nonzero reduction and was
+              already nonzero before reduction. The argument does
+              <em>not</em> infer a characteristic-zero unit ideal merely from
+              a modular unit ideal.
+            </p>
+            <p>
+              All inputs use exact rational, algebraic-number, or finite-field
+              arithmetic. The supplement fixes the coefficient fields,
+              monomial order, sparse polynomials, Bézout identities, standard
+              monomials, matrix-rank witness, and independent replay steps.
+            </p>
+          </section>
+
+          <section class="truth-callout" id="boundary">
+            <p class="section-kicker">Truth boundary</p>
+            <h2>A lower bound is not an arbitrary-degree proof.</h2>
+            <p>
+              The theorem closes the only degree-pair exceptions below 125.
+              It does not classify Keller pairs of degree at least 125,
+              provide an upper bound for a counterexample, or reduce
+              arbitrary degree to the two residual supports. The
+              two-dimensional Jacobian conjecture remains open.
+            </p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <nav class="essay-pagination shell" aria-label="Other essays">
+      <a href="03-common-pencils.html" target="_blank" rel="noopener noreferrer"><span>Previous · Paper III</span>Common pencils</a>
+      <a href="../" target="_blank" rel="noopener noreferrer"><span>Collection</span>All four manuscripts</a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <p>SuperMind · Paper IV · 2026</p>
+      <p><a href="https://github.com/SuperMindAI/Jacobian-Conjecture" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>

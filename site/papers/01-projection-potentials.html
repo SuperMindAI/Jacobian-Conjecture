@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An English research essay on projection potentials, inertia hypergraphs, and Lyashko–Looijenga rigidity for plane Keller maps.">
+  <meta name="theme-color" content="#182322">
+  <link rel="canonical" href="https://supermindai.github.io/Jacobian-Conjecture/papers/01-projection-potentials.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <title>Projection Potentials and LL Rigidity · SuperMind</title>
+</head>
+<body class="essay-page">
+  <a class="skip-link" href="#essay-content">Skip to the essay</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../" target="_blank" rel="noopener noreferrer" aria-label="Open the SuperMind manuscript collection">
+        <span class="wordmark-symbol" aria-hidden="true">J</span>
+        <span>SuperMind</span>
+      </a>
+      <nav aria-label="Essay navigation">
+        <a href="../" target="_blank" rel="noopener noreferrer">Collection <span aria-hidden="true">↗</span></a>
+        <a href="../publication/01-projection-potentials-and-ll-rigidity.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/01-projection-potentials-ll-rigidity" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="essay-content">
+    <article>
+      <header class="essay-hero">
+        <div class="shell essay-hero-inner">
+          <p class="eyebrow">Paper I · Topology and finite covers</p>
+          <h1>Projection potentials and <em>Lyashko–Looijenga rigidity</em></h1>
+          <p class="essay-deck">
+            A numerical potential attached to every target coordinate turns
+            the topology of a general leaf into an exact inertia ledger—and
+            shows that the entire zero-potential wall is impossible for a
+            noninvertible plane Keller map.
+          </p>
+          <div class="essay-meta">
+            <span>SuperMind</span>
+            <span>3 August 2026</span>
+            <span>Research essay</span>
+          </div>
+          <div class="hero-actions essay-actions">
+            <a class="button button-primary" href="../publication/01-projection-potentials-and-ll-rigidity.pdf" target="_blank" rel="noopener noreferrer">Open the paper <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/01-projection-potentials-ll-rigidity" target="_blank" rel="noopener noreferrer">Inspect the source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </header>
+
+      <div class="shell essay-layout">
+        <aside class="essay-toc" aria-label="On this page">
+          <p class="section-kicker">On this page</p>
+          <ol>
+            <li><a href="#question">The question</a></li>
+            <li><a href="#result">The exact result</a></li>
+            <li><a href="#proof">Proof architecture</a></li>
+            <li><a href="#verification">Verification</a></li>
+            <li><a href="#boundary">Truth boundary</a></li>
+          </ol>
+        </aside>
+
+        <div class="essay-content">
+          <section id="question">
+            <p class="section-kicker">The question</p>
+            <h2>Can topology detect nonproperness in every direction?</h2>
+            <p>
+              Let <span class="math">F=(P,Q): A<sup>2</sup> → A<sup>2</sup></span>
+              have nonzero constant Jacobian and generic sheet number
+              <span class="math">d&gt;1</span>. If such a map were not proper,
+              its nonproper value set would be a union of polynomial curves.
+              A general target-linear coordinate <span class="math">H</span>
+              cuts the source into smooth connected affine leaves. Their
+              genus and their ends at infinity record how sheets disappear
+              along those curves.
+            </p>
+            <p>
+              The paper packages this information into
+              <span class="math">q(H)=2g(H)+r<sub>∞</sub>(H)−1</span>.
+              This is not merely a complexity estimate. It is exactly the
+              cycle rank of an inertia incidence hypergraph built from the
+              deleted divisors in the finite normalization.
+            </p>
+          </section>
+
+          <section id="result">
+            <p class="section-kicker">The exact result</p>
+            <h2>A potential identity, a forbidden wall, and a Betti floor</h2>
+            <div class="theorem-box">
+              <p class="theorem-label">Projection-potential identity</p>
+              <p class="display-math">q(H) = Σ<sub>i</sub> n<sub>i</sub>(H)ρ<sub>i</sub> − (d−1) ≥ 0.</p>
+              <p>
+                Here <span class="math">n<sub>i</sub>(H)</span> is the degree
+                of the projection of the <span class="math">i</span>th
+                nonproper component, and
+                <span class="math">ρ<sub>i</sub></span> is its total inertia
+                excess. Changing direction gives an exact wall-crossing
+                formula, not an inequality.
+              </p>
+            </div>
+            <p>
+              The central rigidity theorem strengthens nonnegativity to
+              <span class="math">q(H)≥1</span> for every nonzero linear target
+              coordinate—and even after any polynomial target automorphism.
+              Combining this with the common direction at infinity and a
+              complete low-complexity atlas yields
+              <span class="math">b<sub>1</sub>≥9</span> for a general linear
+              leaf of any hypothetical counterexample.
+            </p>
+          </section>
+
+          <section id="proof">
+            <p class="section-kicker">Proof architecture</p>
+            <h2>From deleted pages to a polynomial root cover</h2>
+            <ol class="proof-steps">
+              <li>
+                <strong>Count every moving sheet and every end.</strong>
+                Finite normalization separates actual affine pages from
+                deleted divisors and gives exact formulae for the leaf's
+                first Betti number and pole ends.
+              </li>
+              <li>
+                <strong>Interpret the defect combinatorially.</strong>
+                Vertical inertia cycles form a connected hypergraph. Its
+                nullity is precisely <span class="math">q(H)</span>, making
+                positivity a structural topological condition.
+              </li>
+              <li>
+                <strong>Assume the zero wall.</strong>
+                If <span class="math">q(H)=0</span>, the generic slice is a
+                genus-zero cover with one point above infinity, hence a
+                polynomial cover of degree <span class="math">d</span>.
+              </li>
+              <li>
+                <strong>Reconstruct the family.</strong>
+                A weighted, stratified Lyashko–Looijenga argument retains
+                arbitrary inertia profiles and exact sheet markings. It
+                identifies the proper-locus cover with a polynomial root
+                cover over the target.
+              </li>
+              <li>
+                <strong>Reach the Keller contradiction.</strong>
+                Zariski Main and Ax–Grothendieck identify the normalization
+                with an affine plane, while the Jacobian chain rule retains
+                a nonconstant derivative factor. These statements cannot
+                coexist.
+              </li>
+            </ol>
+            <p>
+              The final Betti floor is obtained by listing every integer
+              packet with <span class="math">b<sub>1</sub>≤8</span>, then
+              removing the remaining rows using curve budgets, braid
+              fixedness, the zero-wall theorem, exact Hurwitz enumeration,
+              and the known theorem in generic degree at most five.
+            </p>
+          </section>
+
+          <section id="verification">
+            <p class="section-kicker">Verification</p>
+            <h2>Finite where finite; geometric where general</h2>
+            <p>
+              The computer-assisted portion is confined to explicitly
+              bounded integer atlases and finite permutation tuples. It uses
+              exact cycle composition, transitivity tests, and symbolic
+              resultants—never floating-point continuation or random
+              sampling. The general exclusion of
+              <span class="math">q(H)=0</span> is a geometric theorem and does
+              not depend on a finite search.
+            </p>
+          </section>
+
+          <section class="truth-callout" id="boundary">
+            <p class="section-kicker">Truth boundary</p>
+            <h2>The positive-potential sector remains open.</h2>
+            <p>
+              The paper proves necessary conditions for a counterexample.
+              It supplies neither an upper bound on positive potential nor a
+              lossless polynomial-coordinate descent from positive potential
+              to zero. It does not reduce arbitrary Keller maps to one
+              component or to bounded degree. The plane Jacobian conjecture
+              therefore remains open.
+            </p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <nav class="essay-pagination shell" aria-label="Other essays">
+      <a href="../" target="_blank" rel="noopener noreferrer"><span>Collection</span>All four manuscripts</a>
+      <a href="02-singularity-budgets.html" target="_blank" rel="noopener noreferrer"><span>Next · Paper II</span>Singularity budgets</a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <p>SuperMind · Paper I · 2026</p>
+      <p><a href="https://github.com/SuperMindAI/Jacobian-Conjecture" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>

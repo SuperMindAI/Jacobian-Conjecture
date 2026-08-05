@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An English research essay on common pencils, Suzuki saturation, and affine-disjoint nonproper components of plane Keller maps.">
+  <meta name="theme-color" content="#182322">
+  <link rel="canonical" href="https://supermindai.github.io/Jacobian-Conjecture/papers/03-common-pencils.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <title>Common Pencils and Suzuki Saturation · SuperMind</title>
+</head>
+<body class="essay-page">
+  <a class="skip-link" href="#essay-content">Skip to the essay</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../" target="_blank" rel="noopener noreferrer" aria-label="Open the SuperMind manuscript collection">
+        <span class="wordmark-symbol" aria-hidden="true">J</span>
+        <span>SuperMind</span>
+      </a>
+      <nav aria-label="Essay navigation">
+        <a href="../" target="_blank" rel="noopener noreferrer">Collection <span aria-hidden="true">↗</span></a>
+        <a href="../publication/03-disjoint-components-and-suzuki-pencils.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/03-disjoint-components-suzuki-pencils" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="essay-content">
+    <article>
+      <header class="essay-hero">
+        <div class="shell essay-hero-inner">
+          <p class="eyebrow">Paper III · Polynomial pencils and monodromy</p>
+          <h1>Common pencils and <em>Suzuki saturation</em></h1>
+          <p class="essay-deck">
+            Two nonproper components that never meet in the affine plane are
+            forced into one polynomial pencil. In the smallest nodal case,
+            the full decomposition data closes that exact support in every
+            degree.
+          </p>
+          <div class="essay-meta">
+            <span>SuperMind</span>
+            <span>3 August 2026</span>
+            <span>Research essay</span>
+          </div>
+          <div class="hero-actions essay-actions">
+            <a class="button button-primary" href="../publication/03-disjoint-components-and-suzuki-pencils.pdf" target="_blank" rel="noopener noreferrer">Open the paper <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/03-disjoint-components-suzuki-pencils" target="_blank" rel="noopener noreferrer">Inspect the source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </header>
+
+      <div class="shell essay-layout">
+        <aside class="essay-toc" aria-label="On this page">
+          <p class="section-kicker">On this page</p>
+          <ol>
+            <li><a href="#geometry">The geometry</a></li>
+            <li><a href="#saturation">Suzuki saturation</a></li>
+            <li><a href="#cubic">The cubic support</a></li>
+            <li><a href="#proof">Proof architecture</a></li>
+            <li><a href="#boundary">Truth boundary</a></li>
+          </ol>
+        </aside>
+
+        <div class="essay-content">
+          <section id="geometry">
+            <p class="section-kicker">The geometry</p>
+            <h2>Affine disjointness is much stronger than it appears</h2>
+            <p>
+              Suppose two irreducible components of the nonproper value set
+              of a plane Keller map do not meet in the affine target. The
+              paper proves that their defining functions differ by an affine
+              change of value. Consequently they are not unrelated curves:
+              they are complete, reduced, irreducible fibres
+              <span class="math">H<sup>−1</sup>(c<sub>0</sub>)</span> and
+              <span class="math">H<sup>−1</sup>(c<sub>1</sub>)</span> of one
+              primitive polynomial <span class="math">H</span>.
+            </p>
+            <p>
+              Every third component must be horizontal for this pencil and
+              meet both distinguished fibres. Globally, the graph joining
+              affine-disjoint nonproper components is therefore a matching.
+            </p>
+          </section>
+
+          <section id="saturation">
+            <p class="section-kicker">Suzuki saturation</p>
+            <h2>The global bifurcation budget has no slack</h2>
+            <div class="theorem-box">
+              <p class="theorem-label">Common-pencil theorem</p>
+              <p class="display-math">R<sub>0</sub> = R<sub>1</sub> = N ≥ 1,
+                &nbsp;&nbsp; 2g + n<sub>∞</sub> − 1 = 2N.</p>
+              <p>
+                Each special fibre has exactly <span class="math">N</span>
+                ordinary affine nodes and no other affine singularity. The
+                two values have zero jump at infinity and exhaust Suzuki's
+                global bifurcation mass.
+              </p>
+            </div>
+            <p>
+              This target-side theorem is sharp for every
+              <span class="math">N</span>: the Chebyshev pencil
+              <span class="math">y<sup>2</sup>−T<sub>2N+1</sub>(x)</span> has
+              precisely such a pair of critical fibres. Sharp target
+              geometry alone, however, does not mean that the pencil comes
+              from a Keller map.
+            </p>
+          </section>
+
+          <section id="cubic">
+            <p class="section-kicker">The rank-one case</p>
+            <h2>A unique nodal-cubic pencil—and an all-degree obstruction</h2>
+            <p>
+              For <span class="math">N=1</span>, affine equivalence leaves one
+              model:
+            </p>
+            <p class="display-math">H = y<sup>2</sup> − x(x−1)<sup>2</sup>,
+              &nbsp;&nbsp; H<sup>−1</sup>(0),
+              H<sup>−1</sup>(−4/27).</p>
+            <p>
+              The complement is a punctured elliptic fibration over a
+              twice-punctured line. Its two Picard–Lefschetz operators,
+              vertical monodromies, and actual affine pages can be kept as
+              exact finite permutation data. Under the hypothesis that this
+              pair is the whole reduced nonproper set, the paper proves that
+              no degree <span class="math">d&gt;1</span> Keller map exists.
+            </p>
+          </section>
+
+          <section id="proof">
+            <p class="section-kicker">Proof architecture</p>
+            <h2>Decomposition invariance closes what fixed-point counts cannot</h2>
+            <ol class="proof-steps">
+              <li>
+                <strong>Promote disjointness to a common pencil.</strong>
+                Unit rigidity makes the two components complete fibres, and
+                Suzuki's formula forces equality in every local and global
+                contribution.
+              </li>
+              <li>
+                <strong>Separate actual pages from merely fixed sheets.</strong>
+                An inertia-fixed sheet may still be deleted. Actual pages
+                instead form finite étale local systems and are invariant
+                under the full decomposition groups.
+              </li>
+              <li>
+                <strong>Use exact nodal specialization.</strong>
+                Strict-Henselian Hartogs identifies common actual labels with
+                genuine affine source points at the two ordinary nodes.
+              </li>
+              <li>
+                <strong>Compress the braid alternatives.</strong>
+                Disjoint actual-page sets are impossible. A common page
+                forces the braid relation, after which four translated
+                copies reduce the Euler ledger to one-node or zero-node
+                tails. Fixed-set injections and conjugacy exclude them all.
+              </li>
+            </ol>
+            <p>
+              An independent exact enumeration verifies the weaker
+              peripheral packet for degrees <span class="math">2≤d≤9</span>.
+              Only that finite-range calibration is computer assisted; the
+              all-degree cubic-support theorem does not depend on it. A
+              further theorem shows that the induced action on infinity ends
+              always has at least two orbits under the stated packet.
+            </p>
+          </section>
+
+          <section class="truth-callout" id="boundary">
+            <p class="section-kicker">Truth boundary</p>
+            <h2>The theorem closes one exact support stratum.</h2>
+            <p>
+              No argument here forces an arbitrary hypothetical Keller map
+              to contain an affine-disjoint pair. Higher nodal rank,
+              nonclean meeting supports, horizontal extra components, and
+              the survival of the independent infinity obstruction remain
+              outside the all-degree cubic theorem. The plane Jacobian
+              conjecture remains open.
+            </p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <nav class="essay-pagination shell" aria-label="Other essays">
+      <a href="02-singularity-budgets.html" target="_blank" rel="noopener noreferrer"><span>Previous · Paper II</span>Singularity budgets</a>
+      <a href="04-degree-125.html" target="_blank" rel="noopener noreferrer"><span>Next · Paper IV</span>The degree-125 frontier</a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <p>SuperMind · Paper III · 2026</p>
+      <p><a href="https://github.com/SuperMindAI/Jacobian-Conjecture" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>

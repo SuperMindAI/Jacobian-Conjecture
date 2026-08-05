@@ -17,24 +17,28 @@ counterexample.
    maps.**  Develops projection-potential identities, excludes the
    zero-potential wall, and obtains the bounded consequence
    \(b_1\geq 9\).
-   [PDF](publication/01-projection-potentials-and-ll-rigidity.pdf) ·
+   [PDF](https://supermindai.github.io/Jacobian-Conjecture/publication/01-projection-potentials-and-ll-rigidity.pdf) ·
+   [essay](https://supermindai.github.io/Jacobian-Conjecture/papers/01-projection-potentials.html) ·
    [source](manuscripts/01-projection-potentials-ll-rigidity/)
 2. **Singularity budgets for rational one-place curves and plane Keller
    maps.**  Proves \(N\leq 2R+2\) and the page-density inequality
    \((d-3a)R\leq a+1\) under the stated one-component hypothesis.
-   [PDF](publication/02-one-place-curves-and-page-density.pdf) ·
+   [PDF](https://supermindai.github.io/Jacobian-Conjecture/publication/02-one-place-curves-and-page-density.pdf) ·
+   [essay](https://supermindai.github.io/Jacobian-Conjecture/papers/02-singularity-budgets.html) ·
    [source](manuscripts/02-one-place-curves-page-density/)
 3. **Common pencils and Suzuki saturation for affine-disjoint nonproper
    components of plane Keller maps.**  Establishes the common-pencil and
    Suzuki-saturation structure and excludes the exact clean nodal-cubic
    support considered in the paper.
-   [PDF](publication/03-disjoint-components-and-suzuki-pencils.pdf) ·
+   [PDF](https://supermindai.github.io/Jacobian-Conjecture/publication/03-disjoint-components-and-suzuki-pencils.pdf) ·
+   [essay](https://supermindai.github.io/Jacobian-Conjecture/papers/03-common-pencils.html) ·
    [source](manuscripts/03-disjoint-components-suzuki-pencils/)
 4. **The degree of a possible counterexample to the plane Jacobian conjecture
    is at least 125.**  Closes the two remaining degree-pair exceptions in the
    cited reduction through exact characteristic-zero and finite-field
    certificates.
-   [PDF](publication/04-plane-jacobian-degree-125.pdf) ·
+   [PDF](https://supermindai.github.io/Jacobian-Conjecture/publication/04-plane-jacobian-degree-125.pdf) ·
+   [essay](https://supermindai.github.io/Jacobian-Conjecture/papers/04-degree-125.html) ·
    [source](manuscripts/04-plane-jacobian-degree-125/)
 
 ## Repository layout

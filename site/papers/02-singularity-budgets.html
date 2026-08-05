@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An English research essay on singularity budgets for rational one-place curves and page density for plane Keller maps.">
+  <meta name="theme-color" content="#182322">
+  <link rel="canonical" href="https://supermindai.github.io/Jacobian-Conjecture/papers/02-singularity-budgets.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <title>Singularity Budgets and Page Density · SuperMind</title>
+</head>
+<body class="essay-page">
+  <a class="skip-link" href="#essay-content">Skip to the essay</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../" target="_blank" rel="noopener noreferrer" aria-label="Open the SuperMind manuscript collection">
+        <span class="wordmark-symbol" aria-hidden="true">J</span>
+        <span>SuperMind</span>
+      </a>
+      <nav aria-label="Essay navigation">
+        <a href="../" target="_blank" rel="noopener noreferrer">Collection <span aria-hidden="true">↗</span></a>
+        <a href="../publication/02-one-place-curves-and-page-density.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/02-one-place-curves-page-density" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="essay-content">
+    <article>
+      <header class="essay-hero">
+        <div class="shell essay-hero-inner">
+          <p class="eyebrow">Paper II · Plane curves and singularity theory</p>
+          <h1>Singularity budgets for <em>rational one-place curves</em></h1>
+          <p class="essay-deck">
+            A branch-sensitive bound for rational curves with one place at
+            infinity becomes a density obstruction for affine pages over a
+            one-component Keller nonproper set.
+          </p>
+          <div class="essay-meta">
+            <span>SuperMind</span>
+            <span>3 August 2026</span>
+            <span>Research essay</span>
+          </div>
+          <div class="hero-actions essay-actions">
+            <a class="button button-primary" href="../publication/02-one-place-curves-and-page-density.pdf" target="_blank" rel="noopener noreferrer">Open the paper <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://github.com/SuperMindAI/Jacobian-Conjecture/tree/main/manuscripts/02-one-place-curves-page-density" target="_blank" rel="noopener noreferrer">Inspect the source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </header>
+
+      <div class="shell essay-layout">
+        <aside class="essay-toc" aria-label="On this page">
+          <p class="section-kicker">On this page</p>
+          <ol>
+            <li><a href="#curve">The curve problem</a></li>
+            <li><a href="#result">Two exact bounds</a></li>
+            <li><a href="#proof">Proof architecture</a></li>
+            <li><a href="#ledger">Why components matter</a></li>
+            <li><a href="#boundary">Truth boundary</a></li>
+          </ol>
+        </aside>
+
+        <div class="essay-content">
+          <section id="curve">
+            <p class="section-kicker">The curve problem</p>
+            <h2>How many finite singular points can one branch inventory support?</h2>
+            <p>
+              Let <span class="math">C</span> be an irreducible rational plane
+              curve with exactly one point and one analytic branch at
+              infinity. Write <span class="math">N</span> for the number of
+              affine singular points and
+              <span class="math">R=Σ<sub>z</sub>(r<sub>z</sub>−1)</span>, where
+              <span class="math">r<sub>z</sub></span> is the number of local
+              branches at <span class="math">z</span>.
+            </p>
+            <p>
+              The quantity <span class="math">R</span> measures excess local
+              branching, but it remembers neither multiplicities nor
+              tangencies by itself. The proof therefore keeps the full local
+              branch inventory until the final global optimization.
+            </p>
+          </section>
+
+          <section id="result">
+            <p class="section-kicker">Two exact bounds</p>
+            <h2>From singularities to actual affine pages</h2>
+            <div class="theorem-box">
+              <p class="theorem-label">One-place branch budget</p>
+              <p class="display-math">N ≤ 2R + 2 &nbsp;&nbsp; (R ≥ 1).</p>
+              <p>
+                No assumption of ordinary singularities is made. For
+                <span class="math">R=1</span>, the curve has one two-branch
+                singularity and otherwise unibranch singularities, and the
+                bound gives <span class="math">N≤4</span>.
+              </p>
+            </div>
+            <p>
+              Now suppose the whole reduced nonproper value set of a plane
+              Keller map is one such curve. Let
+              <span class="math">d</span> be the generic degree and
+              <span class="math">a</span> the total generic actual affine
+              degree over the curve. The paper proves
+            </p>
+            <p class="display-math">(d − 3a)R ≤ a + 1.</p>
+            <p>
+              Equivalently,
+              <span class="math">d≤3a+⌊(a+1)/R⌋</span>. In the unique-actual-page
+              sector <span class="math">a=1</span>, this forces
+              <span class="math">d≤5</span>, which is excluded by the known
+              theorem for generic topological degree at most five.
+            </p>
+          </section>
+
+          <section id="proof">
+            <p class="section-kicker">Proof architecture</p>
+            <h2>A local inequality, a global BMY budget, and Hartogs rigidity</h2>
+            <ol class="proof-steps">
+              <li>
+                <strong>Retain arbitrary local branches.</strong>
+                Published one-branch, two-branch, and external-codimension
+                estimates are combined into a many-branch inequality without
+                replacing the singularity by an ordinary model.
+              </li>
+              <li>
+                <strong>Optimize only the curve that actually exists.</strong>
+                The logarithmic-BMY inequalities are evaluated on the
+                original feasible singularity data. This avoids an unsafe
+                extremization that would change the branch inventory.
+              </li>
+              <li>
+                <strong>Compute total sheet loss.</strong>
+                Compactly supported Euler characteristic gives the exact
+                identity
+                <span class="math">Λ=(d−a)R+a−1</span>.
+              </li>
+              <li>
+                <strong>Localize that loss.</strong>
+                At a smooth point of the whole support, a tame local factor
+                cannot lose an actual geometric page. A two-dimensional
+                Hartogs argument forces the loss to occur at singular
+                points, so <span class="math">Λ≤aN</span>.
+              </li>
+              <li>
+                <strong>Combine the ledgers.</strong>
+                Substituting <span class="math">N≤2R+2</span> into the page
+                inequality gives the stated density bound.
+              </li>
+            </ol>
+          </section>
+
+          <section id="ledger">
+            <p class="section-kicker">The multicomponent ledger</p>
+            <h2>Why the one-component hypothesis cannot be silently dropped</h2>
+            <p>
+              With several nonproper components, Euler characteristic is no
+              longer a sum of independent positive budgets. Open strata,
+              component intersections, actual-page overlaps, and conductor
+              specialization enter with signs. The paper writes the exact
+              signed identity precisely to show where the single-component
+              argument stops. There is no numerical search in either main
+              theorem; the remaining optimization is explicit integer and
+              rational arithmetic.
+            </p>
+          </section>
+
+          <section class="truth-callout" id="boundary">
+            <p class="section-kicker">Truth boundary</p>
+            <h2>No irreducibility reduction is claimed.</h2>
+            <p>
+              The paper does not prove that the nonproper value set of an
+              arbitrary Keller map is irreducible, that its generic actual
+              degree equals one, or that the multicomponent overlap term has
+              a favorable sign. It proves a general theorem about one-place
+              curves and a conditional Keller consequence. It neither
+              constructs a counterexample nor proves the Jacobian conjecture.
+            </p>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <nav class="essay-pagination shell" aria-label="Other essays">
+      <a href="01-projection-potentials.html" target="_blank" rel="noopener noreferrer"><span>Previous · Paper I</span>Projection potentials</a>
+      <a href="03-common-pencils.html" target="_blank" rel="noopener noreferrer"><span>Next · Paper III</span>Common pencils</a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <p>SuperMind · Paper II · 2026</p>
+      <p><a href="https://github.com/SuperMindAI/Jacobian-Conjecture" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>
